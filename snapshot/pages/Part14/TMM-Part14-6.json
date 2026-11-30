@@ -4,29 +4,39 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "The need for a clear and unambiguous specification of the goods and services covered by an application has been referred to in 14.3. The requirements under the legislation are clearly prescribed in regulation 4.4 and applicants should comply with these requirements when filing applications. The primary requirement however is for clarity. Bearing in mind the matters raised in paragraphs 6.2 and 6.3, if it is clear what the application covers, and if the goods or services as specified can be classified, the specification should not be questioned."
+          "text": "The need for a clear and unambiguous specification of the goods and services covered by an application has been referred to in 14.3. The requirements under the legislation are clearly prescribed in regulation 4.4 and applicants should comply with these requirements when filing applications. While more clarity is desirable, unclear claims can only be objected to where the lack of clarity means that the scope cannot be adequately determined and/or the goods or services cannot be properly classified. Bearing in mind the matters raised in paragraphs 6.2 and 6.3, if it is clear what the application covers, and if the goods or services as specified can be classified, the specification should not be questioned."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Terms taken from the IP Australia Picklist as in force at the time of filing will always be acceptable. The exception is in the rare circumstance that the term is contrary to the Nice Classification as in force at the time."
         }
       ],
       "cases": [],
       "chunk_ref": "TMM/Part14/6/6/1",
-      "content_hash": "sha256:45b598aad9e0771152301715a4a9760eb04380f284d10163c3982bf0161ce6ef",
+      "content_hash": "sha256:04856d3c5199f5396c0f0b3aa55f4619a14b00b8916bc969823d2896cd7983e3",
       "emphasis": [
         {
-          "end": 549,
+          "end": 234,
+          "kind": "u",
+          "start": 127,
+          "text": "14.3. The requirements under the legislation are clearly prescribed in regulation 4.4 and applicants should"
+        },
+        {
+          "end": 712,
           "kind": "i",
-          "start": 402,
+          "start": 565,
           "text": "if it is clear what the application covers, and if the goods or services as specified can be classified, the specification should not be questioned"
         },
         {
-          "end": 549,
+          "end": 712,
           "kind": "strong",
-          "start": 402,
+          "start": 565,
           "text": "if it is clear what the application covers, and if the goods or services as specified can be classified, the specification should not be questioned"
         },
         {
-          "end": 550,
+          "end": 713,
           "kind": "strong",
-          "start": 549,
+          "start": 712,
           "text": "."
         }
       ],
@@ -44,64 +54,33 @@
           "source": "markup"
         }
       ],
-      "internal_refs": [
-        {
-          "extraction": "href",
-          "mention": "14.3",
-          "ref": "TMM/Part14/3"
-        }
-      ],
+      "internal_refs": [],
       "kind": "body",
-      "links": [
-        {
-          "end": 131,
-          "href": "/trademark/3.-requirement-for-a-clear-specification-and-for-correct-classification",
-          "start": 127,
-          "text": "14.3"
-        },
-        {
-          "end": 212,
-          "href": "http://www.austlii.edu.au/cgi-bin/viewdb/au/legis/cth/consol_reg/tmr1995230/s4.4.html",
-          "start": 198,
-          "text": "regulation 4.4"
-        }
-      ],
+      "links": [],
       "ordinal": 1,
       "page_ref": "TMM/Part14/6",
       "provisions": [
         {
-          "extraction": "href",
+          "certainty": "default",
+          "extraction": "regex",
           "id": "TMR1995/r4.4",
           "mention": "regulation 4.4"
         }
       ],
       "tables": [],
-      "text": "The need for a clear and unambiguous specification of the goods and services covered by an application has been referred to in 14.3. The requirements under the legislation are clearly prescribed in regulation 4.4 and applicants should comply with these requirements when filing applications. The primary requirement however is for clarity. Bearing in mind the matters raised in paragraphs 6.2 and 6.3, if it is clear what the application covers, and if the goods or services as specified can be classified, the specification should not be questioned."
+      "text": "The need for a clear and unambiguous specification of the goods and services covered by an application has been referred to in 14.3. The requirements under the legislation are clearly prescribed in regulation 4.4 and applicants should comply with these requirements when filing applications. While more clarity is desirable, unclear claims can only be objected to where the lack of clarity means that the scope cannot be adequately determined and/or the goods or services cannot be properly classified. Bearing in mind the matters raised in paragraphs 6.2 and 6.3, if it is clear what the application covers, and if the goods or services as specified can be classified, the specification should not be questioned. Terms taken from the IP Australia Picklist as in force at the time of filing will always be acceptable. The exception is in the rare circumstance that the term is contrary to the Nice Classification as in force at the time."
     },
     {
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "The following expressions which commonly occur in specifications may lead to ambiguity if they are used inappropriately. If there is no other reason to issue a report, problems with a specification should only be raised when there is a real likelihood that it may be misconstrued. If however a report is to issue on other matters, then amendments to clarify the specification should be suggested."
+          "text": "The following expressions which commonly occur in specifications may lead to ambiguity if they are used inappropriately."
         }
       ],
       "cases": [],
       "chunk_ref": "TMM/Part14/6/6/2",
-      "content_hash": "sha256:028c0c7c2fb6fff7d12d694c844c89c1ab286f52c53bf3b63fb3a41a9481e37b",
-      "emphasis": [
-        {
-          "end": 279,
-          "kind": "i",
-          "start": 121,
-          "text": "If there is no other reason to issue a report, problems with a specification should only be raised when there is a real likelihood that it may be misconstrued"
-        },
-        {
-          "end": 279,
-          "kind": "strong",
-          "start": 121,
-          "text": "If there is no other reason to issue a report, problems with a specification should only be raised when there is a real likelihood that it may be misconstrued"
-        }
-      ],
+      "content_hash": "sha256:5280c60eaeafebffe7afb84cb9be9dd7693fc2bdd64f890a67b427d5bf533929",
+      "emphasis": [],
       "fragment": null,
       "heading_path": [
         "Part 14 Classification of Goods and Services",
@@ -123,13 +102,27 @@
       "page_ref": "TMM/Part14/6",
       "provisions": [],
       "tables": [],
-      "text": "The following expressions which commonly occur in specifications may lead to ambiguity if they are used inappropriately. If there is no other reason to issue a report, problems with a specification should only be raised when there is a real likelihood that it may be misconstrued. If however a report is to issue on other matters, then amendments to clarify the specification should be suggested."
+      "text": "The following expressions which commonly occur in specifications may lead to ambiguity if they are used inappropriately."
     },
     {
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "The following comments relate also to claims for accessories. Parts and fittings should relate to specific goods and should not be accepted without qualification. For example:"
+          "text": "The following Nice General Remarks apply to parts, fittings and accessories:"
+        },
+        {
+          "depth": 1,
+          "kind": "list_item",
+          "text": "Goods intended to form part of another product are in principle classified in the same class as that product only in cases where the same type of goods cannot normally be used for another purpose. In all other cases [they should be classified according to function or purpose, by analogy, or if necessary by material or mode of operation]."
+        },
+        {
+          "depth": 1,
+          "kind": "list_item",
+          "text": "Cases adapted to the product they are intended to contain are in principle classified in the same class as the product."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Parts and fittings should relate to specific goods and should not be accepted without qualification. For example:"
         },
         {
           "kind": "paragraph",
@@ -170,38 +163,147 @@
         {
           "kind": "paragraph",
           "text": "leaves no ambiguity that the parts and fittings must relate to all the preceding goods."
+        },
+        {
+          "kind": "paragraph",
+          "text": "However:"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Class 5: chemical preparations for medical purposes; parts and fittings for all the aforementioned goods"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Is not acceptable because chemical preparations cannot properly be said to incorporate parts or fittings."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Claims for accessories should usually be dealt with in the same way as claims for parts or fittings. That is, they will usually be acceptable where the wording clearly ties the claim for accessories to goods which are properly classified in that class. Examples of acceptable claims are:"
+        },
+        {
+          "depth": 1,
+          "kind": "list_item",
+          "text": "Badminton racquets; racquet strings and grips, and other accessories for the aforementioned"
+        },
+        {
+          "depth": 1,
+          "kind": "list_item",
+          "text": "Badminton racquets; and other racquet accessories in this class"
+        },
+        {
+          "depth": 1,
+          "kind": "list_item",
+          "text": "Badminton racquets; Accessories for racquets"
+        },
+        {
+          "depth": 1,
+          "kind": "list_item",
+          "text": "Sporting equipment and accessories"
+        },
+        {
+          "depth": 1,
+          "kind": "list_item",
+          "text": "Sporting equipment and accessories therefor"
+        },
+        {
+          "depth": 1,
+          "kind": "list_item",
+          "text": "Accessories and parts for sporting equipment"
         }
       ],
       "cases": [],
-      "chunk_ref": "TMM/Part14/6/6/2/1",
-      "content_hash": "sha256:c6eb5161dde2cc57c20500d90999f9c77b13620cbc6c35ed77b709ec5b56b129",
+      "chunk_ref": "TMM/Part14/6/6/2/1~1",
+      "content_hash": "sha256:37035a10a83f456ddc65c49fde22e2248f96bd064ac525d7e65cbe70dc833693",
       "emphasis": [
         {
-          "end": 204,
+          "end": 416,
           "kind": "i",
-          "start": 186,
+          "start": 77,
+          "text": "Goods intended to form part of another product are in principle classified in the same class as that product only in cases where the same type of goods cannot normally be used for another purpose. In all other cases [they should be classified according to function or purpose, by analogy, or if necessary by material or mode of operation]."
+        },
+        {
+          "end": 536,
+          "kind": "i",
+          "start": 417,
+          "text": "Cases adapted to the product they are intended to contain are in principle classified in the same class as the product."
+        },
+        {
+          "end": 679,
+          "kind": "i",
+          "start": 661,
           "text": "Parts and fittings"
         },
         {
-          "end": 353,
+          "end": 828,
           "kind": "i",
-          "start": 316,
+          "start": 791,
           "text": "Parts and fittings for motor vehicles"
         },
         {
-          "end": 716,
+          "end": 1191,
           "kind": "i",
-          "start": 675,
+          "start": 1150,
           "text": "Computers and parts and fittings therefor"
         },
         {
-          "end": 867,
+          "end": 1342,
           "kind": "i",
-          "start": 818,
+          "start": 1293,
           "text": "Computers and modems; parts and fittings therefor"
+        },
+        {
+          "end": 1544,
+          "kind": "i",
+          "start": 1449,
+          "text": "chemical preparations for medical purposes; parts and fittings for all the aforementioned goods"
+        },
+        {
+          "end": 1650,
+          "kind": "u",
+          "start": 1545,
+          "text": "Is not acceptable because chemical preparations cannot properly be said to incorporate parts or fittings."
+        },
+        {
+          "end": 2030,
+          "kind": "i",
+          "start": 1939,
+          "text": "Badminton racquets; racquet strings and grips, and other accessories for the aforementioned"
+        },
+        {
+          "end": 2094,
+          "kind": "i",
+          "start": 2031,
+          "text": "Badminton racquets; and other racquet accessories in this class"
+        },
+        {
+          "end": 2139,
+          "kind": "i",
+          "start": 2095,
+          "text": "Badminton racquets; Accessories for racquets"
+        },
+        {
+          "end": 2174,
+          "kind": "i",
+          "start": 2140,
+          "text": "Sporting equipment and accessories"
+        },
+        {
+          "end": 2218,
+          "kind": "i",
+          "start": 2175,
+          "text": "Sporting equipment and accessories therefor"
+        },
+        {
+          "end": 2263,
+          "kind": "i",
+          "start": 2219,
+          "text": "Accessories and parts for sporting equipment"
         }
       ],
-      "fragment": null,
+      "fragment": {
+        "count": 2,
+        "index": 1
+      },
       "heading_path": [
         "Part 14 Classification of Goods and Services",
         "14.6. Wording of the specification",
@@ -217,7 +319,7 @@
         },
         {
           "level": 4,
-          "ref": "TMM/Part14/6/6/2/1",
+          "ref": "TMM/Part14/6/6/2/1~1",
           "source": "emphasis"
         }
       ],
@@ -228,50 +330,47 @@
       "page_ref": "TMM/Part14/6",
       "provisions": [],
       "tables": [],
-      "text": "The following comments relate also to claims for accessories. Parts and fittings should relate to specific goods and should not be accepted without qualification. For example: Class 12: Parts and fittings does not adequately identify the goods to be covered, but the following wording would be acceptable: Class 12: Parts and fittings for motor vehicles. Punctuation can be important in ensuring that the parts and fittings relate to the goods intended by the applicant. It is also important to ensure that any claim for “parts and fittings” is applied sensibly and logically, and only to goods which would in a practical sense have parts and fittings. For example: Class 9: Computers and parts and fittings therefor makes it clear that both the “parts” and the “fittings” relate to the computers, Similarly: Class 9: Computers and modems; parts and fittings therefor leaves no ambiguity that the parts and fittings must relate to all the preceding goods."
+      "text": "The following Nice General Remarks apply to parts, fittings and accessories: Goods intended to form part of another product are in principle classified in the same class as that product only in cases where the same type of goods cannot normally be used for another purpose. In all other cases [they should be classified according to function or purpose, by analogy, or if necessary by material or mode of operation]. Cases adapted to the product they are intended to contain are in principle classified in the same class as the product. Parts and fittings should relate to specific goods and should not be accepted without qualification. For example: Class 12: Parts and fittings does not adequately identify the goods to be covered, but the following wording would be acceptable: Class 12: Parts and fittings for motor vehicles. Punctuation can be important in ensuring that the parts and fittings relate to the goods intended by the applicant. It is also important to ensure that any claim for “parts and fittings” is applied sensibly and logically, and only to goods which would in a practical sense have parts and fittings. For example: Class 9: Computers and parts and fittings therefor makes it clear that both the “parts” and the “fittings” relate to the computers, Similarly: Class 9: Computers and modems; parts and fittings therefor leaves no ambiguity that the parts and fittings must relate to all the preceding goods. However: Class 5: chemical preparations for medical purposes; parts and fittings for all the aforementioned goods Is not acceptable because chemical preparations cannot properly be said to incorporate parts or fittings. Claims for accessories should usually be dealt with in the same way as claims for parts or fittings. That is, they will usually be acceptable where the wording clearly ties the claim for accessories to goods which are properly classified in that class. Examples of acceptable claims are: Badminton racquets; racquet strings and grips, and other accessories for the aforementioned Badminton racquets; and other racquet accessories in this class Badminton racquets; Accessories for racquets Sporting equipment and accessories Sporting equipment and accessories therefor Accessories and parts for sporting equipment"
     },
     {
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "No question should be raised on the use of these and similar terms where they are suitably qualified, e.g. Heating apparatus, Measuring instruments, Mining equipment, Computer systems"
+          "text": "In some cases however, the normal meaning given to a category of ‘accessory’ will refer mainly to goods which fall in other classes. In these cases a claim for accessories should be queried. For example, clothing accessories is often considered to extend to jewellery, eyewear and bags, which are not classified in class 25. If clothing accessories or similar claims are made in class 25, the applicant should be asked for more information about their accessories of interest. An example of an acceptable amendment would be ‘clothing accessories being scarves, belts, headwear, footwear and gloves’."
         }
       ],
       "cases": [],
-      "chunk_ref": "TMM/Part14/6/6/2/2",
-      "content_hash": "sha256:124ac5ed78c02b1b08a5917c076fad658ee78b1801baed0ba3eb069cd72aaf66",
+      "chunk_ref": "TMM/Part14/6/6/2/1~2",
+      "content_hash": "sha256:fbc1bb1cd507daebc7de6a1299f33931f7ff79bc5c66c6bc226562327d1a169c",
       "emphasis": [
         {
-          "end": 124,
+          "end": 224,
           "kind": "i",
-          "start": 107,
-          "text": "Heating apparatus"
+          "start": 204,
+          "text": "clothing accessories"
         },
         {
-          "end": 147,
+          "end": 348,
           "kind": "i",
-          "start": 126,
-          "text": "Measuring instruments"
+          "start": 328,
+          "text": "clothing accessories"
         },
         {
-          "end": 165,
+          "end": 597,
           "kind": "i",
-          "start": 149,
-          "text": "Mining equipment"
-        },
-        {
-          "end": 183,
-          "kind": "i",
-          "start": 167,
-          "text": "Computer systems"
+          "start": 525,
+          "text": "clothing accessories being scarves, belts, headwear, footwear and gloves"
         }
       ],
-      "fragment": null,
+      "fragment": {
+        "count": 2,
+        "index": 2
+      },
       "heading_path": [
         "Part 14 Classification of Goods and Services",
         "14.6. Wording of the specification",
         "6.2 Words and phrases which should be avoided or qualified",
-        "6.2.2 Apparatus, instruments, equipment, systems"
+        "6.2.1 Parts and fittings (or accessories)"
       ],
       "heading_source": "emphasis",
       "headings": [
@@ -282,7 +381,7 @@
         },
         {
           "level": 4,
-          "ref": "TMM/Part14/6/6/2/2",
+          "ref": "TMM/Part14/6/6/2/1~1",
           "source": "emphasis"
         }
       ],
@@ -293,7 +392,7 @@
       "page_ref": "TMM/Part14/6",
       "provisions": [],
       "tables": [],
-      "text": "No question should be raised on the use of these and similar terms where they are suitably qualified, e.g. Heating apparatus, Measuring instruments, Mining equipment, Computer systems"
+      "text": "In some cases however, the normal meaning given to a category of ‘accessory’ will refer mainly to goods which fall in other classes. In these cases a claim for accessories should be queried. For example, clothing accessories is often considered to extend to jewellery, eyewear and bags, which are not classified in class 25. If clothing accessories or similar claims are made in class 25, the applicant should be asked for more information about their accessories of interest. An example of an acceptable amendment would be ‘clothing accessories being scarves, belts, headwear, footwear and gloves’."
     },
     {
       "blocks": [
@@ -307,7 +406,7 @@
         }
       ],
       "cases": [],
-      "chunk_ref": "TMM/Part14/6/6/2/3",
+      "chunk_ref": "TMM/Part14/6/6/2/2",
       "content_hash": "sha256:b53d2c3df3afc9f0f8950dee3b7a985e5e57196123cd70442ee5ed0d303a5a55",
       "emphasis": [
         {
@@ -322,7 +421,7 @@
         "Part 14 Classification of Goods and Services",
         "14.6. Wording of the specification",
         "6.2 Words and phrases which should be avoided or qualified",
-        "6.2.3 Goods, services"
+        "6.2.2 Goods, services"
       ],
       "heading_source": "emphasis",
       "headings": [
@@ -333,7 +432,7 @@
         },
         {
           "level": 4,
-          "ref": "TMM/Part14/6/6/2/3",
+          "ref": "TMM/Part14/6/6/2/2",
           "source": "emphasis"
         }
       ],
@@ -362,6 +461,10 @@
         },
         {
           "kind": "paragraph",
+          "text": "Class 42: Software programming, diagnosis, repair, etc."
+        },
+        {
+          "kind": "paragraph",
           "text": "In all such cases the goods or services should be fully specified."
         },
         {
@@ -378,12 +481,12 @@
         },
         {
           "kind": "paragraph",
-          "text": "In both of these examples the primary goods or services are clearly defined."
+          "text": "In both examples the primary goods or services are clearly defined."
         }
       ],
       "cases": [],
-      "chunk_ref": "TMM/Part14/6/6/2/4",
-      "content_hash": "sha256:177fee77d15ee5f2619c9c5ce659b45a9da8ef00afebe049f9e87c5c650d9ac3",
+      "chunk_ref": "TMM/Part14/6/6/2/3",
+      "content_hash": "sha256:6766df1331005dc1f4d66074a96813731a20a693233fb549f47c607c117df605",
       "emphasis": [
         {
           "end": 121,
@@ -398,15 +501,21 @@
           "text": "Advertising and related services"
         },
         {
-          "end": 469,
+          "end": 222,
           "kind": "i",
-          "start": 366,
+          "start": 177,
+          "text": "Software programming, diagnosis, repair, etc."
+        },
+        {
+          "end": 525,
+          "kind": "i",
+          "start": 422,
           "text": "Sports and casual shirts, tee shirts and polo shirts, for use in games and the like leisure activities."
         },
         {
-          "end": 547,
+          "end": 603,
           "kind": "i",
-          "start": 480,
+          "start": 536,
           "text": "Training of personnel in data processing and related office skills."
         }
       ],
@@ -415,7 +524,78 @@
         "Part 14 Classification of Goods and Services",
         "14.6. Wording of the specification",
         "6.2 Words and phrases which should be avoided or qualified",
-        "6.2.4 And the like, ancillary, related"
+        "6.2.3 And the like, ancillary, related, etcetera, and so on"
+      ],
+      "heading_source": "emphasis",
+      "headings": [
+        {
+          "level": 3,
+          "ref": "TMM/Part14/6/6/2",
+          "source": "markup"
+        },
+        {
+          "level": 4,
+          "ref": "TMM/Part14/6/6/2/3",
+          "source": "emphasis"
+        }
+      ],
+      "internal_refs": [],
+      "kind": "body",
+      "links": [],
+      "ordinal": 6,
+      "page_ref": "TMM/Part14/6",
+      "provisions": [],
+      "tables": [],
+      "text": "These terms are too vague if used as descriptions of goods or services as in: Class 28: Bats and balls and the like goods. Class 35: Advertising and related services. Class 42: Software programming, diagnosis, repair, etc. In all such cases the goods or services should be fully specified. However, where the goods or services are clearly stated, the terms may be accepted as a secondary qualifier, for example: Class 25: Sports and casual shirts, tee shirts and polo shirts, for use in games and the like leisure activities. Class 41: Training of personnel in data processing and related office skills. In both examples the primary goods or services are clearly defined."
+    },
+    {
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "This phrase may be acceptable if the nature of the services being provided are sufficiently identified and correctly classified. For example, if the applicant were to claim consultancy services in relation to financial affairs in class 36, this claim would be taken as acceptable on the basis that the applicant has specified the service provided -“consultancy services”- and described the nature of the consultancy services -“in relation to financial affairs”. However, a claim such as services in relation to water in any class is not acceptable because the services which are being claimed have not been stated, only the topic to which the unspecified services relate. These services could conceivably fall in a number of different classes (e.g. water testing in class 42, water supply in class 39, installation of water supply systems in class 37 etc.)."
+        }
+      ],
+      "cases": [],
+      "chunk_ref": "TMM/Part14/6/6/2/4",
+      "content_hash": "sha256:51f8ba69cf69e0cc1fe20fa0347bce455353dd80cd4760c1e5dc3ac21968e0f8",
+      "emphasis": [
+        {
+          "end": 226,
+          "kind": "i",
+          "start": 173,
+          "text": "consultancy services in relation to financial affairs"
+        },
+        {
+          "end": 516,
+          "kind": "i",
+          "start": 487,
+          "text": "services in relation to water"
+        },
+        {
+          "end": 762,
+          "kind": "i",
+          "start": 749,
+          "text": "water testing"
+        },
+        {
+          "end": 788,
+          "kind": "i",
+          "start": 776,
+          "text": "water supply"
+        },
+        {
+          "end": 838,
+          "kind": "i",
+          "start": 802,
+          "text": "installation of water supply systems"
+        }
+      ],
+      "fragment": null,
+      "heading_path": [
+        "Part 14 Classification of Goods and Services",
+        "14.6. Wording of the specification",
+        "6.2 Words and phrases which should be avoided or qualified",
+        "6.2.4 Services in relation to..."
       ],
       "heading_source": "emphasis",
       "headings": [
@@ -433,66 +613,29 @@
       "internal_refs": [],
       "kind": "body",
       "links": [],
-      "ordinal": 6,
+      "ordinal": 7,
       "page_ref": "TMM/Part14/6",
       "provisions": [],
       "tables": [],
-      "text": "These terms are too vague if used as descriptions of goods or services as in: Class 28: Bats and balls and the like goods. Class 35: Advertising and related services. In all such cases the goods or services should be fully specified. However, where the goods or services are clearly stated, the terms may be accepted as a secondary qualifier, for example: Class 25: Sports and casual shirts, tee shirts and polo shirts, for use in games and the like leisure activities. Class 41: Training of personnel in data processing and related office skills. In both of these examples the primary goods or services are clearly defined."
+      "text": "This phrase may be acceptable if the nature of the services being provided are sufficiently identified and correctly classified. For example, if the applicant were to claim consultancy services in relation to financial affairs in class 36, this claim would be taken as acceptable on the basis that the applicant has specified the service provided -“consultancy services”- and described the nature of the consultancy services -“in relation to financial affairs”. However, a claim such as services in relation to water in any class is not acceptable because the services which are being claimed have not been stated, only the topic to which the unspecified services relate. These services could conceivably fall in a number of different classes (e.g. water testing in class 42, water supply in class 39, installation of water supply systems in class 37 etc.)."
     },
     {
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "It will depend on the manner in which this term is used as to whether a specification is acceptable. For example, if the applicant were to claim consultancy services in relation to financial affairs in class 36, this claim would be taken as acceptable on the basis that the applicant has specified the service provided -“consultancy services”- and described the nature of the consultancy services -“in relation to financial affairs”. These types of claims are also acceptable where the services have been clearly defined and are in the class claimed. For example, a claim for services in relation to education claimed in class 41 would be acceptable as education services clearly fall in class 41. However, a claim for services in relation to water in any class is not acceptable because the services which are being claimed have not been stated, only the topic to which the unspecified services relate. These services could conceivably fall in a number of different classes (e.g. water testing in class 42, water supply in class 39, installation of water supply systems in class 37 etc.)."
+          "text": "When goods which are normally classified by material consist of more than one material, it is up to the applicant to advise the principal material of which the goods are made. Phrases along the lines of “all made wholly or principally of plastic” or “made predominantly of metal” are usually used for such descriptions. Qualifications along these lines should only be requested if the nature of the goods is unclear and they cannot be classified."
         }
       ],
       "cases": [],
       "chunk_ref": "TMM/Part14/6/6/2/5",
-      "content_hash": "sha256:92674dc0e4c6a5bc994384c1b0ddf533a7a913a1cf4e241d1d5ba5bd7b8eaa0f",
-      "emphasis": [
-        {
-          "end": 198,
-          "kind": "i",
-          "start": 145,
-          "text": "consultancy services in relation to financial affairs"
-        },
-        {
-          "end": 609,
-          "kind": "i",
-          "start": 576,
-          "text": "services in relation to education"
-        },
-        {
-          "end": 748,
-          "kind": "i",
-          "start": 719,
-          "text": "services in relation to water"
-        },
-        {
-          "end": 994,
-          "kind": "i",
-          "start": 981,
-          "text": "water testing"
-        },
-        {
-          "end": 1020,
-          "kind": "i",
-          "start": 1008,
-          "text": "water supply"
-        },
-        {
-          "end": 1070,
-          "kind": "i",
-          "start": 1034,
-          "text": "installation of water supply systems"
-        }
-      ],
+      "content_hash": "sha256:fb182055acce6a56345e672c36ad65844e9268eb3b5b97218d5998c81f986191",
+      "emphasis": [],
       "fragment": null,
       "heading_path": [
         "Part 14 Classification of Goods and Services",
         "14.6. Wording of the specification",
         "6.2 Words and phrases which should be avoided or qualified",
-        "6.2.5 Services in relation to..."
+        "6.2.5 Principally or Predominantly (in relation to goods classified by material)"
       ],
       "heading_source": "emphasis",
       "headings": [
@@ -510,29 +653,33 @@
       "internal_refs": [],
       "kind": "body",
       "links": [],
-      "ordinal": 7,
+      "ordinal": 8,
       "page_ref": "TMM/Part14/6",
       "provisions": [],
       "tables": [],
-      "text": "It will depend on the manner in which this term is used as to whether a specification is acceptable. For example, if the applicant were to claim consultancy services in relation to financial affairs in class 36, this claim would be taken as acceptable on the basis that the applicant has specified the service provided -“consultancy services”- and described the nature of the consultancy services -“in relation to financial affairs”. These types of claims are also acceptable where the services have been clearly defined and are in the class claimed. For example, a claim for services in relation to education claimed in class 41 would be acceptable as education services clearly fall in class 41. However, a claim for services in relation to water in any class is not acceptable because the services which are being claimed have not been stated, only the topic to which the unspecified services relate. These services could conceivably fall in a number of different classes (e.g. water testing in class 42, water supply in class 39, installation of water supply systems in class 37 etc.)."
+      "text": "When goods which are normally classified by material consist of more than one material, it is up to the applicant to advise the principal material of which the goods are made. Phrases along the lines of “all made wholly or principally of plastic” or “made predominantly of metal” are usually used for such descriptions. Qualifications along these lines should only be requested if the nature of the goods is unclear and they cannot be classified."
     },
     {
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "When goods which are normally classified by material consist of more than one material, it is up to the applicant to advise the principal material of which the goods are made. Phrases along the lines of “all made wholly or principally of plastic” or “made predominantly of metal” are usually used for such descriptions. Qualifications along these lines should only be requested if the nature of the goods is unclear and they cannot be classified."
+          "text": "Abbreviations should generally be avoided in specifications. While the meaning of many abbreviations and acronyms may be well known today, it is difficult to know how some of them may be interpreted in the future. Some abbreviations tend to drop from current use, e.g. the LP and EP (long playing and extended play records) have been overtaken by CD (compact disc). Other abbreviations may have more than one meaning, e.g. VCR means both “video cassette recorder” and “visual control room”, and its use in a specification could result in an ambiguous claim. Other abbreviations may be so recently coined or so specialised that their use in a statement of goods or services will mean that the specification is not clear. However, if the meaning of the abbreviation is clear and/or the abbreviation is in common use, there is no need to propose its replacement."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Specialised trade terms not found in general dictionaries will be acceptable where the meaning is clear in the context of the surrounding claim, or where internet research shows that the term is common and well understood in the relevant trade. Very specialised terms that do not have an obvious meaning, or may have one of various meanings, should be queried. The applicant should be asked to add a very brief explanation of the term immediately following its use in the specification."
         }
       ],
       "cases": [],
       "chunk_ref": "TMM/Part14/6/6/2/6",
-      "content_hash": "sha256:fb182055acce6a56345e672c36ad65844e9268eb3b5b97218d5998c81f986191",
+      "content_hash": "sha256:8c82746a5184ad7b41981fd5285324e39f5a755eed8225029a74334b42a0c988",
       "emphasis": [],
       "fragment": null,
       "heading_path": [
         "Part 14 Classification of Goods and Services",
         "14.6. Wording of the specification",
         "6.2 Words and phrases which should be avoided or qualified",
-        "6.2.6 Principally or Predominantly (in relation to goods classified by material)"
+        "6.2.6 Abbreviations and specialised trade terms"
       ],
       "heading_source": "emphasis",
       "headings": [
@@ -550,29 +697,158 @@
       "internal_refs": [],
       "kind": "body",
       "links": [],
-      "ordinal": 8,
+      "ordinal": 9,
       "page_ref": "TMM/Part14/6",
       "provisions": [],
       "tables": [],
-      "text": "When goods which are normally classified by material consist of more than one material, it is up to the applicant to advise the principal material of which the goods are made. Phrases along the lines of “all made wholly or principally of plastic” or “made predominantly of metal” are usually used for such descriptions. Qualifications along these lines should only be requested if the nature of the goods is unclear and they cannot be classified."
+      "text": "Abbreviations should generally be avoided in specifications. While the meaning of many abbreviations and acronyms may be well known today, it is difficult to know how some of them may be interpreted in the future. Some abbreviations tend to drop from current use, e.g. the LP and EP (long playing and extended play records) have been overtaken by CD (compact disc). Other abbreviations may have more than one meaning, e.g. VCR means both “video cassette recorder” and “visual control room”, and its use in a specification could result in an ambiguous claim. Other abbreviations may be so recently coined or so specialised that their use in a statement of goods or services will mean that the specification is not clear. However, if the meaning of the abbreviation is clear and/or the abbreviation is in common use, there is no need to propose its replacement. Specialised trade terms not found in general dictionaries will be acceptable where the meaning is clear in the context of the surrounding claim, or where internet research shows that the term is common and well understood in the relevant trade. Very specialised terms that do not have an obvious meaning, or may have one of various meanings, should be queried. The applicant should be asked to add a very brief explanation of the term immediately following its use in the specification."
     },
     {
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Abbreviations should generally be avoided in specifications. While the meaning of many abbreviations and acronyms may be well known today, it is difficult to know how some of them may be interpreted in the future. Some abbreviations tend to drop from current use, e.g. the LP and EP (long playing and extended play records) have been overtaken by CD (compact disc). Other abbreviations may have more than one meaning, e.g. VCR means both “video cassette recorder” and “visual control room”, and its use in a specification could result in an ambiguous claim. Other abbreviations may be so recently coined or so specialised that their use in a statement of goods or services will mean that the specification is not clear. However, if the meaning of the abbreviation is clear and/or the abbreviation is in common use, there is no need to propose its replacement."
+          "text": "Claims for unspecified goods made of a particular material are generally not acceptable, even when limited to goods falling within the given class (e.g. Class 6: goods of common metal not included in other classes)."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Such claims were included in the Nice Class Headings until 2016, but are now considered too vague. Generally, claims for finished goods should indicate the function or nature of the goods, not merely the material."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Examples of materials claims which should be queried as being too vague:"
+        },
+        {
+          "depth": 1,
+          "kind": "list_item",
+          "text": "Goods of common metal"
+        },
+        {
+          "depth": 1,
+          "kind": "list_item",
+          "text": "Goods of common metal in this class"
+        },
+        {
+          "depth": 1,
+          "kind": "list_item",
+          "text": "Paper goods"
+        },
+        {
+          "depth": 1,
+          "kind": "list_item",
+          "text": "Rubber goods not included in other classes"
+        },
+        {
+          "depth": 1,
+          "kind": "list_item",
+          "text": "Goods made from cork"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Examples of claims which are ok:"
+        },
+        {
+          "depth": 1,
+          "kind": "list_item",
+          "text": "Unwrought or semi-wrought common metals in class 6"
+        },
+        {
+          "depth": 1,
+          "kind": "list_item",
+          "text": "Padding materials of paper in class 16"
+        },
+        {
+          "depth": 1,
+          "kind": "list_item",
+          "text": "Rubber in class 17"
+        },
+        {
+          "depth": 1,
+          "kind": "list_item",
+          "text": "Leather in class 18"
+        },
+        {
+          "depth": 1,
+          "kind": "list_item",
+          "text": "Works of art made of cork in class 20"
         }
       ],
       "cases": [],
       "chunk_ref": "TMM/Part14/6/6/2/7",
-      "content_hash": "sha256:fa16755b01f004282d71a9f0942881f4a9c933bdd9d4079d6676ea24ab825a38",
-      "emphasis": [],
+      "content_hash": "sha256:e0a55d4b39a049b24d82e33113d93e5e7ed961c678eaa6669707007f699e3c36",
+      "emphasis": [
+        {
+          "end": 213,
+          "kind": "i",
+          "start": 162,
+          "text": "goods of common metal not included in other classes"
+        },
+        {
+          "end": 524,
+          "kind": "i",
+          "start": 503,
+          "text": "Goods of common metal"
+        },
+        {
+          "end": 560,
+          "kind": "i",
+          "start": 525,
+          "text": "Goods of common metal in this class"
+        },
+        {
+          "end": 572,
+          "kind": "i",
+          "start": 561,
+          "text": "Paper goods"
+        },
+        {
+          "end": 615,
+          "kind": "i",
+          "start": 573,
+          "text": "Rubber goods not included in other classes"
+        },
+        {
+          "end": 636,
+          "kind": "i",
+          "start": 616,
+          "text": "Goods made from cork"
+        },
+        {
+          "end": 709,
+          "kind": "i",
+          "start": 670,
+          "text": "Unwrought or semi-wrought common metals"
+        },
+        {
+          "end": 747,
+          "kind": "i",
+          "start": 721,
+          "text": "Padding materials of paper"
+        },
+        {
+          "end": 766,
+          "kind": "i",
+          "start": 760,
+          "text": "Rubber"
+        },
+        {
+          "end": 786,
+          "kind": "i",
+          "start": 779,
+          "text": "Leather"
+        },
+        {
+          "end": 824,
+          "kind": "i",
+          "start": 799,
+          "text": "Works of art made of cork"
+        }
+      ],
       "fragment": null,
       "heading_path": [
         "Part 14 Classification of Goods and Services",
         "14.6. Wording of the specification",
         "6.2 Words and phrases which should be avoided or qualified",
-        "6.2.7 Abbreviations"
+        "6.2.7 Goods of certain materials"
       ],
       "heading_source": "emphasis",
       "headings": [
@@ -590,17 +866,17 @@
       "internal_refs": [],
       "kind": "body",
       "links": [],
-      "ordinal": 9,
+      "ordinal": 10,
       "page_ref": "TMM/Part14/6",
       "provisions": [],
       "tables": [],
-      "text": "Abbreviations should generally be avoided in specifications. While the meaning of many abbreviations and acronyms may be well known today, it is difficult to know how some of them may be interpreted in the future. Some abbreviations tend to drop from current use, e.g. the LP and EP (long playing and extended play records) have been overtaken by CD (compact disc). Other abbreviations may have more than one meaning, e.g. VCR means both “video cassette recorder” and “visual control room”, and its use in a specification could result in an ambiguous claim. Other abbreviations may be so recently coined or so specialised that their use in a statement of goods or services will mean that the specification is not clear. However, if the meaning of the abbreviation is clear and/or the abbreviation is in common use, there is no need to propose its replacement."
+      "text": "Claims for unspecified goods made of a particular material are generally not acceptable, even when limited to goods falling within the given class (e.g. Class 6: goods of common metal not included in other classes). Such claims were included in the Nice Class Headings until 2016, but are now considered too vague. Generally, claims for finished goods should indicate the function or nature of the goods, not merely the material. Examples of materials claims which should be queried as being too vague: Goods of common metal Goods of common metal in this class Paper goods Rubber goods not included in other classes Goods made from cork Examples of claims which are ok: Unwrought or semi-wrought common metals in class 6 Padding materials of paper in class 16 Rubber in class 17 Leather in class 18 Works of art made of cork in class 20"
     },
     {
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Applications are sometimes filed with a specification in which a registered trade mark is used to specify the goods which the applicant wishes to cover. A list of trade marks which must not be used in specifications is provided in Annex A3 (this list is not exhaustive). The registered trade marks, including some certification trade marks, are usually well known in respect of particular products and the applicant incorrectly uses them as the name of the same or similar products. This may have the effect of prejudicing the trade mark owner’s registration rights. There are however some instances where trade marks may be acceptable in a specification for services. In such circumstances the specialised services may be applied to, or are in relation to another traders goods. For instance:"
+          "text": "Generally, registered trade marks should not be used in specifications. A list of trade marks which must not be used in specifications is provided in Annex A3 (this list is not exhaustive). The registered trade marks, including some certification trade marks, are usually well known in respect of particular products and the applicant incorrectly uses them as the name of the same or similar products. This may have the effect of prejudicing the trade mark owner’s registration rights. There are however some instances where trade marks may be acceptable in a specification. In such circumstances the specialised services may be applied to, or are in relation to, another trader’s goods. For instance, the following claim would be acceptable:"
         },
         {
           "kind": "paragraph",
@@ -609,30 +885,36 @@
       ],
       "cases": [],
       "chunk_ref": "TMM/Part14/6/6/3/1",
-      "content_hash": "sha256:d7e1a3721d285dbf1aede504f51d7c589f10a6bbfee690e775980913182aa50a",
+      "content_hash": "sha256:c7482ed5278890a99cbd187f970ff8b0da7457502c262ac805fd50e90adfdaf5",
       "emphasis": [
         {
-          "end": 257,
+          "end": 158,
+          "kind": "u",
+          "start": 150,
+          "text": "Annex A3"
+        },
+        {
+          "end": 176,
           "kind": "i",
-          "start": 254,
+          "start": 173,
           "text": "not"
         },
         {
-          "end": 257,
+          "end": 176,
           "kind": "strong",
-          "start": 254,
+          "start": 173,
           "text": "not"
         },
         {
-          "end": 802,
+          "end": 751,
           "kind": "strong",
-          "start": 794,
+          "start": 743,
           "text": "Class 37"
         },
         {
-          "end": 854,
+          "end": 803,
           "kind": "i",
-          "start": 804,
+          "start": 753,
           "text": "Repair and maintenance of Carrier air conditioners"
         }
       ],
@@ -666,30 +948,44 @@
       "kind": "body",
       "links": [
         {
-          "end": 239,
+          "end": 158,
           "href": "/trademark/annex-a3---registered-words-which-are-not-acceptable-in-specifications-of-goods-and-services",
-          "start": 231,
+          "start": 150,
           "text": "Annex A3"
         }
       ],
-      "ordinal": 10,
+      "ordinal": 11,
       "page_ref": "TMM/Part14/6",
       "provisions": [],
       "tables": [],
-      "text": "Applications are sometimes filed with a specification in which a registered trade mark is used to specify the goods which the applicant wishes to cover. A list of trade marks which must not be used in specifications is provided in Annex A3 (this list is not exhaustive). The registered trade marks, including some certification trade marks, are usually well known in respect of particular products and the applicant incorrectly uses them as the name of the same or similar products. This may have the effect of prejudicing the trade mark owner’s registration rights. There are however some instances where trade marks may be acceptable in a specification for services. In such circumstances the specialised services may be applied to, or are in relation to another traders goods. For instance: Class 37: Repair and maintenance of Carrier air conditioners"
+      "text": "Generally, registered trade marks should not be used in specifications. A list of trade marks which must not be used in specifications is provided in Annex A3 (this list is not exhaustive). The registered trade marks, including some certification trade marks, are usually well known in respect of particular products and the applicant incorrectly uses them as the name of the same or similar products. This may have the effect of prejudicing the trade mark owner’s registration rights. There are however some instances where trade marks may be acceptable in a specification. In such circumstances the specialised services may be applied to, or are in relation to, another trader’s goods. For instance, the following claim would be acceptable: Class 37: Repair and maintenance of Carrier air conditioners"
     },
     {
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Examiners should familiarise themselves with the list in Annex A3 and if these, or other, trade marks appear in a specification, the applicant should be requested to delete them and provide a generic description of the goods or services, along the lines of the alternative descriptions given in Annex 3. For example, WINDCHEATER would not be acceptable in a class 25 specification where the applicant intends to cover close fitting garments for wind protection. WALKMAN would not be acceptable in a class 9 specification to cover portable audio equipment. Any amendment to the specification must not have the effect of extending the goods or services claimed as this is not allowed under section 65."
+          "text": "Examiners should familiarise themselves with the list in Annex A3 and if these, or other, trade marks appear in a specification, the applicant should be requested to delete them and provide a generic description of the goods or services, along the lines of the alternative descriptions given in Annex 3. For example, WINDCHEATER would not be acceptable in a class 25 specification where the applicant intends to cover close fitting garments for wind protection. WALKMAN would not be acceptable in a class 9 specification to cover portable audio equipment. Any amendment to the specification must not have the effect of extending the goods or services claimed as this is not allowed under section 65. However, it will not be an expansion of the scope to replace the trade mark term with a suitably narrow generic term that reflects how the trade mark term would be understood in the context of the claim. For example, amending the term MEMORY STICK, a registered trade mark, to portable USB data storage device would be allowable."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Where the registered trade mark in the specification ivs a certification trade mark, the applicant should be given the option to delete or amend the wording to an appropriately specific generic term. However, if the applicant confirms that they do in fact use the trade mark in relation to goods or services which are certified under the relevant certification mark, they may alternatively rephrase their specification to make it clear that they are using the term as a reference to the certification mark."
+        },
+        {
+          "kind": "paragraph",
+          "text": "For example, for a claim for Scotch whisky, appropriate generic wording would be whisky distilled and produced in Scotland. Appropriate wording for authorised users of the certification trade mark would be Scotch Whisky produced in compliance with the specifications of the PGI Scotch Whisky.2"
         }
       ],
       "cases": [],
       "chunk_ref": "TMM/Part14/6/6/3/2",
-      "content_hash": "sha256:dcd054bec406f9e646670a1d4cb39964a00292b5cdd9379736a445cb65fcb94c",
+      "content_hash": "sha256:bad4248aa2ca408630ead081f16829b599dc40a4e188cf3598632a08894251bb",
       "emphasis": [
         {
+          "end": 79,
+          "kind": "u",
+          "start": 57,
+          "text": "Annex A3 and if these,"
+        },
+        {
           "end": 88,
           "kind": "i",
           "start": 80,
@@ -712,6 +1008,30 @@
           "kind": "strong",
           "start": 556,
           "text": "Any amendment to the specification must not have the effect of extending the goods or services claimed"
+        },
+        {
+          "end": 699,
+          "kind": "u",
+          "start": 688,
+          "text": "section 65."
+        },
+        {
+          "end": 1009,
+          "kind": "i",
+          "start": 977,
+          "text": "portable USB data storage device"
+        },
+        {
+          "end": 1659,
+          "kind": "i",
+          "start": 1618,
+          "text": "whisky distilled and produced in Scotland"
+        },
+        {
+          "end": 1828,
+          "kind": "i",
+          "start": 1743,
+          "text": "Scotch Whisky produced in compliance with the specifications of the PGI Scotch Whisky"
         }
       ],
       "fragment": null,
@@ -734,45 +1054,27 @@
           "source": "emphasis"
         }
       ],
-      "internal_refs": [
-        {
-          "extraction": "href",
-          "mention": "Annex A3",
-          "ref": "TMM/Part14/x-annex-a3---registered-words-which-are-not-acceptable-in-specifications-of-goods-and-services"
-        }
-      ],
+      "internal_refs": [],
       "kind": "body",
-      "links": [
-        {
-          "end": 65,
-          "href": "/trademark/annex-a3---registered-words-which-are-not-acceptable-in-specifications-of-goods-and-services",
-          "start": 57,
-          "text": "Annex A3"
-        },
-        {
-          "end": 698,
-          "href": "https://austlii.edu.au/cgi-bin/viewdb/au/legis/cth/consol_act/tma1995121/s65.html",
-          "start": 688,
-          "text": "section 65"
-        }
-      ],
-      "ordinal": 11,
+      "links": [],
+      "ordinal": 12,
       "page_ref": "TMM/Part14/6",
       "provisions": [
         {
-          "extraction": "href",
+          "certainty": "default",
+          "extraction": "regex",
           "id": "TMA1995/s65",
           "mention": "section 65"
         }
       ],
       "tables": [],
-      "text": "Examiners should familiarise themselves with the list in Annex A3 and if these, or other, trade marks appear in a specification, the applicant should be requested to delete them and provide a generic description of the goods or services, along the lines of the alternative descriptions given in Annex 3. For example, WINDCHEATER would not be acceptable in a class 25 specification where the applicant intends to cover close fitting garments for wind protection. WALKMAN would not be acceptable in a class 9 specification to cover portable audio equipment. Any amendment to the specification must not have the effect of extending the goods or services claimed as this is not allowed under section 65."
+      "text": "Examiners should familiarise themselves with the list in Annex A3 and if these, or other, trade marks appear in a specification, the applicant should be requested to delete them and provide a generic description of the goods or services, along the lines of the alternative descriptions given in Annex 3. For example, WINDCHEATER would not be acceptable in a class 25 specification where the applicant intends to cover close fitting garments for wind protection. WALKMAN would not be acceptable in a class 9 specification to cover portable audio equipment. Any amendment to the specification must not have the effect of extending the goods or services claimed as this is not allowed under section 65. However, it will not be an expansion of the scope to replace the trade mark term with a suitably narrow generic term that reflects how the trade mark term would be understood in the context of the claim. For example, amending the term MEMORY STICK, a registered trade mark, to portable USB data storage device would be allowable. Where the registered trade mark in the specification ivs a certification trade mark, the applicant should be given the option to delete or amend the wording to an appropriately specific generic term. However, if the applicant confirms that they do in fact use the trade mark in relation to goods or services which are certified under the relevant certification mark, they may alternatively rephrase their specification to make it clear that they are using the term as a reference to the certification mark. For example, for a claim for Scotch whisky, appropriate generic wording would be whisky distilled and produced in Scotland. Appropriate wording for authorised users of the certification trade mark would be Scotch Whisky produced in compliance with the specifications of the PGI Scotch Whisky.2"
     },
     {
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Exclusions in a specification are intended to exclude items which would otherwise fall within the specification claimed. This is usually done in order to overcome grounds for rejection. For example if there are grounds for rejection under section 44 the applicant may seek to exclude items from the specification which are the same as, or similar to, the goods or services of the cited application. Goods or services may also be excluded to overcome an objection under section 41 by removing from the specification those items which the trade mark is not capable of distinguishing."
+          "text": "Exclusions are intended to exclude items which would otherwise fall within the scope of the specification. This is usually done to overcome grounds for rejection. For example if there are grounds for rejection under section 44 the applicant may seek to exclude items from the specification which are the same as, or similar to, the goods or services of the cited application. Goods or services may also be excluded to overcome an objection under section 41 by removing from the specification those items which the trade mark is not capable of distinguishing."
         },
         {
           "depth": 1,
@@ -787,8 +1089,33 @@
       ],
       "cases": [],
       "chunk_ref": "TMM/Part14/6/6/4/1",
-      "content_hash": "sha256:23585289974e9cf2e37585163c1a57cfb49a30cfddc5a4615575a5178394161d",
-      "emphasis": [],
+      "content_hash": "sha256:c6a89bf3edfc2651071ce35fa29dfa51824fd38992f3055decdb6a3917e9d338",
+      "emphasis": [
+        {
+          "end": 226,
+          "kind": "u",
+          "start": 216,
+          "text": "section 44"
+        },
+        {
+          "end": 456,
+          "kind": "u",
+          "start": 446,
+          "text": "section 41"
+        },
+        {
+          "end": 671,
+          "kind": "u",
+          "start": 619,
+          "text": "2.2 Excluding goods or services from the application"
+        },
+        {
+          "end": 735,
+          "kind": "u",
+          "start": 732,
+          "text": "2.2"
+        }
+      ],
       "fragment": null,
       "heading_path": [
         "Part 14 Classification of Goods and Services",
@@ -824,31 +1151,31 @@
       "kind": "body",
       "links": [
         {
-          "end": 249,
+          "end": 226,
           "href": "https://austlii.edu.au/cgi-bin/viewdb/au/legis/cth/consol_act/tma1995121/s44.html",
-          "start": 239,
+          "start": 216,
           "text": "section 44"
         },
         {
-          "end": 479,
+          "end": 456,
           "href": "https://austlii.edu.au/cgi-bin/viewdb/au/legis/cth/consol_act/tma1995121/s41.html",
-          "start": 469,
+          "start": 446,
           "text": "section 41"
         },
         {
-          "end": 694,
+          "end": 671,
           "href": "/trademark/2.-amending-the-goods-and-or-services-of-the-applicants-specification#2.2-excluding-goods-and-or-services-from-the-application",
-          "start": 642,
+          "start": 619,
           "text": "2.2 Excluding goods or services from the application"
         },
         {
-          "end": 758,
+          "end": 735,
           "href": "/trademark/2.-submissions-in-rebuttal-amendments-and-informal-information#2.2",
-          "start": 755,
+          "start": 732,
           "text": "2.2"
         }
       ],
-      "ordinal": 12,
+      "ordinal": 13,
       "page_ref": "TMM/Part14/6",
       "provisions": [
         {
@@ -863,58 +1190,86 @@
         }
       ],
       "tables": [],
-      "text": "Exclusions in a specification are intended to exclude items which would otherwise fall within the specification claimed. This is usually done in order to overcome grounds for rejection. For example if there are grounds for rejection under section 44 the applicant may seek to exclude items from the specification which are the same as, or similar to, the goods or services of the cited application. Goods or services may also be excluded to overcome an objection under section 41 by removing from the specification those items which the trade mark is not capable of distinguishing. Part 27 Overcoming Grounds for Rejection Under Section 44 - 2.2 Excluding goods or services from the application Part 23 Overcoming Grounds for Rejection under Section 41 – 2.2"
+      "text": "Exclusions are intended to exclude items which would otherwise fall within the scope of the specification. This is usually done to overcome grounds for rejection. For example if there are grounds for rejection under section 44 the applicant may seek to exclude items from the specification which are the same as, or similar to, the goods or services of the cited application. Goods or services may also be excluded to overcome an objection under section 41 by removing from the specification those items which the trade mark is not capable of distinguishing. Part 27 Overcoming Grounds for Rejection Under Section 44 - 2.2 Excluding goods or services from the application Part 23 Overcoming Grounds for Rejection under Section 41 – 2.2"
     },
     {
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "An exclusion is not acceptable if it attempts to exclude goods and/or services which are not actually included in the original specification. The usual form of exclusion uses the words “but not including” or “none being” as in the following examples:"
+          "text": "An exclusion is not acceptable if it attempts to exclude goods and/or services which are not actually included in the original specification. Such exclusions should be queried in the first instance, but may be allowable if they are required to be added in the context 3rd party negotiations, so long as the scope of the resulting claim is unambiguous."
         },
         {
           "kind": "paragraph",
-          "text": "Class 7: Washing machines and spin driers; but not including any such goods for domestic use."
+          "text": "The usual form of exclusion uses the words “but not including” or “none being” as in the following examples of acceptable exclusions:"
         },
         {
           "kind": "paragraph",
-          "text": "Class 16: Articles of stationery, paint brushes, typewriters; but not including adhesives."
+          "text": "Class 7: Washing machines and spin driers; but not including any such goods for domestic use. [Acceptable because the original specification would also include goods for industrial use.]"
         },
         {
           "kind": "paragraph",
-          "text": "Class 30: Pies; flans; pasties; none being foods containing pork."
+          "text": "Class 16: Articles of stationery, paint brushes, typewriters; but not including adhesives. [Acceptable because ‘articles of stationery’ can include various adhesives.]"
         },
         {
           "kind": "paragraph",
-          "text": "Class 41: Providing courses of instruction, examination services and arranging of seminars, all at tertiary level; but not including any such services relating to laboratory research."
+          "text": "Class 30: Pies; flans; pasties; none being foods containing pork. [Acceptable because all the preceding foods could potentially contain pork.]"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Class 41: Providing courses of instruction, examination services and arranging of seminars, all at tertiary level; but not including any such services relating to laboratory research. [Acceptable because all the services could potentially relate to laboratory research.]"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Examples of exclusions that are not acceptable are:"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Class 9: Computer software, excluding keyboards [not acceptable because keyboards are not included in the original specification]"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Class 35: Advertising services; retail services; but not including promotional or marketing services [not acceptable because excluding promotional or marketing services contradicts the claim for advertising services and leaves the scope of the application unclear]"
         }
       ],
       "cases": [],
       "chunk_ref": "TMM/Part14/6/6/4/2",
-      "content_hash": "sha256:198c0995f1448fdf109bee8dd56b12ac644c773e11323f5315ada0c90fa7ea0e",
+      "content_hash": "sha256:e4c43a3c31f560cf5bfd8189d12cd11d445e41db1771119a589aa6d89dd185f8",
       "emphasis": [
         {
-          "end": 344,
+          "end": 579,
           "kind": "i",
-          "start": 260,
+          "start": 495,
           "text": "Washing machines and spin driers; but not including any such goods for domestic use."
         },
         {
-          "end": 434,
+          "end": 762,
           "kind": "i",
-          "start": 355,
+          "start": 683,
           "text": "Articles of stationery, paint brushes, typewriters; but not including adhesives"
         },
         {
-          "end": 501,
+          "end": 906,
           "kind": "i",
-          "start": 446,
+          "start": 851,
           "text": "Pies; flans; pasties; none being foods containing pork."
         },
         {
-          "end": 685,
+          "end": 1167,
           "kind": "i",
-          "start": 512,
+          "start": 994,
           "text": "Providing courses of instruction, examination services and arranging of seminars, all at tertiary level; but not including any such services relating to laboratory research."
+        },
+        {
+          "end": 1354,
+          "kind": "i",
+          "start": 1316,
+          "text": "Computer software, excluding keyboards"
+        },
+        {
+          "end": 1537,
+          "kind": "i",
+          "start": 1447,
+          "text": "Advertising services; retail services; but not including promotional or marketing services"
         }
       ],
       "fragment": null,
@@ -940,17 +1295,17 @@
       "internal_refs": [],
       "kind": "body",
       "links": [],
-      "ordinal": 13,
+      "ordinal": 14,
       "page_ref": "TMM/Part14/6",
       "provisions": [],
       "tables": [],
-      "text": "An exclusion is not acceptable if it attempts to exclude goods and/or services which are not actually included in the original specification. The usual form of exclusion uses the words “but not including” or “none being” as in the following examples: Class 7: Washing machines and spin driers; but not including any such goods for domestic use. Class 16: Articles of stationery, paint brushes, typewriters; but not including adhesives. Class 30: Pies; flans; pasties; none being foods containing pork. Class 41: Providing courses of instruction, examination services and arranging of seminars, all at tertiary level; but not including any such services relating to laboratory research."
+      "text": "An exclusion is not acceptable if it attempts to exclude goods and/or services which are not actually included in the original specification. Such exclusions should be queried in the first instance, but may be allowable if they are required to be added in the context 3rd party negotiations, so long as the scope of the resulting claim is unambiguous. The usual form of exclusion uses the words “but not including” or “none being” as in the following examples of acceptable exclusions: Class 7: Washing machines and spin driers; but not including any such goods for domestic use. [Acceptable because the original specification would also include goods for industrial use.] Class 16: Articles of stationery, paint brushes, typewriters; but not including adhesives. [Acceptable because ‘articles of stationery’ can include various adhesives.] Class 30: Pies; flans; pasties; none being foods containing pork. [Acceptable because all the preceding foods could potentially contain pork.] Class 41: Providing courses of instruction, examination services and arranging of seminars, all at tertiary level; but not including any such services relating to laboratory research. [Acceptable because all the services could potentially relate to laboratory research.] Examples of exclusions that are not acceptable are: Class 9: Computer software, excluding keyboards [not acceptable because keyboards are not included in the original specification] Class 35: Advertising services; retail services; but not including promotional or marketing services [not acceptable because excluding promotional or marketing services contradicts the claim for advertising services and leaves the scope of the application unclear]"
     },
     {
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Exclusion may include goods and/or services which are similar to those which form the primary part of the exclusion. Such an exclusion is not acceptable if it attempts to exclude goods or services which are not actually included in the original specification. Acceptable exclusions of this kind are given in the following examples:"
+          "text": "Exclusions may exclude goods and/or services which are similar to those which form the primary part of the exclusion. Such an exclusion is not acceptable if it makes the scope of the specification unclear or attempts to exclude goods or services which are not actually included in the original specification. An example of an exclusion which is not acceptable is:"
         },
         {
           "kind": "paragraph",
@@ -958,35 +1313,47 @@
         },
         {
           "kind": "paragraph",
+          "text": "In this example, excluding ‘goods similar to bicycles’ results in an unclear specification, because what goods are similar to bicycles is subjective."
+        },
+        {
+          "kind": "paragraph",
+          "text": "An example of an acceptable exclusion is:"
+        },
+        {
+          "kind": "paragraph",
           "text": "Class 16: Office machines and parts and fittings therefor; pens and printed matter; but not including typewriters, stapling machines or addressing machines and not including parts and fittings of any of these excluded goods."
+        },
+        {
+          "kind": "paragraph",
+          "text": "In this claim, the exclusion of parts and fittings for typewriters, stapling machines and addressing machines is sufficiently clear and the scope of the specification can be understood."
         }
       ],
       "cases": [],
       "chunk_ref": "TMM/Part14/6/6/4/3",
-      "content_hash": "sha256:7619c2181d45506f9045be006cc200e1e03a67b56145bcb9a01b9a76c029dc02",
+      "content_hash": "sha256:6fd1bbba511f71a6896373f619f97f292176703ed5ab45e1f4ba4f2c8cf2421f",
       "emphasis": [
         {
-          "end": 258,
+          "end": 307,
           "kind": "i",
-          "start": 117,
-          "text": "Such an exclusion is not acceptable if it attempts to exclude goods or services which are not actually included in the original specification"
+          "start": 118,
+          "text": "Such an exclusion is not acceptable if it makes the scope of the specification unclear or attempts to exclude goods or services which are not actually included in the original specification"
         },
         {
-          "end": 258,
+          "end": 307,
           "kind": "strong",
-          "start": 117,
-          "text": "Such an exclusion is not acceptable if it attempts to exclude goods or services which are not actually included in the original specification"
+          "start": 118,
+          "text": "Such an exclusion is not acceptable if it makes the scope of the specification unclear or attempts to exclude goods or services which are not actually included in the original specification"
         },
         {
-          "end": 416,
+          "end": 448,
           "kind": "i",
-          "start": 342,
+          "start": 374,
           "text": "Road vehicles; but not including bicycles or any goods similar to bicycles"
         },
         {
-          "end": 641,
+          "end": 865,
           "kind": "i",
-          "start": 427,
+          "start": 651,
           "text": "Office machines and parts and fittings therefor; pens and printed matter; but not including typewriters, stapling machines or addressing machines and not including parts and fittings of any of these excluded goods."
         }
       ],
@@ -1013,92 +1380,26 @@
       "internal_refs": [],
       "kind": "body",
       "links": [],
-      "ordinal": 14,
-      "page_ref": "TMM/Part14/6",
-      "provisions": [],
-      "tables": [],
-      "text": "Exclusion may include goods and/or services which are similar to those which form the primary part of the exclusion. Such an exclusion is not acceptable if it attempts to exclude goods or services which are not actually included in the original specification. Acceptable exclusions of this kind are given in the following examples: Class 12: Road vehicles; but not including bicycles or any goods similar to bicycles Class 16: Office machines and parts and fittings therefor; pens and printed matter; but not including typewriters, stapling machines or addressing machines and not including parts and fittings of any of these excluded goods."
-    },
-    {
-      "blocks": [
-        {
-          "kind": "paragraph",
-          "text": "A specification may be restricted, or an endorsement limiting the use of the trade mark may be entered, to ensure that in use the trade mark will not be deceptive or confusing."
-        },
-        {
-          "depth": 1,
-          "kind": "list_item",
-          "text": "Part 29 Trade Marks likely to Deceive or Cause Confusion"
-        }
-      ],
-      "cases": [],
-      "chunk_ref": "TMM/Part14/6/6/4/4",
-      "content_hash": "sha256:6650daa83ccb9fabb957297d99e602406d4ea3abb192b87c0732182f11edc718",
-      "emphasis": [
-        {
-          "end": 33,
-          "kind": "i",
-          "start": 23,
-          "text": "restricted"
-        },
-        {
-          "end": 33,
-          "kind": "strong",
-          "start": 23,
-          "text": "restricted"
-        },
-        {
-          "end": 52,
-          "kind": "i",
-          "start": 41,
-          "text": "endorsement"
-        },
-        {
-          "end": 52,
-          "kind": "strong",
-          "start": 41,
-          "text": "endorsement"
-        }
-      ],
-      "fragment": null,
-      "heading_path": [
-        "Part 14 Classification of Goods and Services",
-        "14.6. Wording of the specification",
-        "6.4 Wording of exclusions and restrictions",
-        "6.4.4"
-      ],
-      "heading_source": "emphasis",
-      "headings": [
-        {
-          "level": 3,
-          "ref": null,
-          "source": "markup"
-        },
-        {
-          "level": 4,
-          "ref": "TMM/Part14/6/6/4/4",
-          "source": "emphasis"
-        }
-      ],
-      "internal_refs": [],
-      "kind": "body",
-      "links": [],
       "ordinal": 15,
       "page_ref": "TMM/Part14/6",
       "provisions": [],
       "tables": [],
-      "text": "A specification may be restricted, or an endorsement limiting the use of the trade mark may be entered, to ensure that in use the trade mark will not be deceptive or confusing. Part 29 Trade Marks likely to Deceive or Cause Confusion"
+      "text": "Exclusions may exclude goods and/or services which are similar to those which form the primary part of the exclusion. Such an exclusion is not acceptable if it makes the scope of the specification unclear or attempts to exclude goods or services which are not actually included in the original specification. An example of an exclusion which is not acceptable is: Class 12: Road vehicles; but not including bicycles or any goods similar to bicycles In this example, excluding ‘goods similar to bicycles’ results in an unclear specification, because what goods are similar to bicycles is subjective. An example of an acceptable exclusion is: Class 16: Office machines and parts and fittings therefor; pens and printed matter; but not including typewriters, stapling machines or addressing machines and not including parts and fittings of any of these excluded goods. In this claim, the exclusion of parts and fittings for typewriters, stapling machines and addressing machines is sufficiently clear and the scope of the specification can be understood."
     },
     {
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Claims for the current class headings are acceptable in their entirety, as are claims for self-contained parts of the class headings. For example, based on the class heading for class 42 which includes industrial analysis, industrial research and industrial design services; a claim for industrial research services would be acceptable in class 42. A claim for research services would not be acceptable."
+          "text": "Claims for the current class headings are acceptable in their entirety, as are claims for self-contained parts of the class headings. For example, based on the class heading for class 42 which includes industrial analysis, industrial research and industrial design services; a claim for industrial research services would be acceptable in class 42."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Claims for incomplete parts of class headings will not be acceptable where they are too vague due to omitting qualifying terms. For example, a claim in class 42 for research services would not be acceptable."
         }
       ],
       "cases": [],
       "chunk_ref": "TMM/Part14/6/6/5",
-      "content_hash": "sha256:6ae3732c6b78e2cff9f4881917dfe2f3e807dbd9b55159512f42ed0d70a68e48",
+      "content_hash": "sha256:b3c75b8de08e3d9e62f9fc936f416a0800df884779bb4e72c77097000f7d0e77",
       "emphasis": [
         {
           "end": 212,
@@ -1119,9 +1420,9 @@
           "text": "industrial research services"
         },
         {
-          "end": 378,
+          "end": 531,
           "kind": "i",
-          "start": 361,
+          "start": 514,
           "text": "research services"
         }
       ],
@@ -1146,13 +1447,13 @@
       "page_ref": "TMM/Part14/6",
       "provisions": [],
       "tables": [],
-      "text": "Claims for the current class headings are acceptable in their entirety, as are claims for self-contained parts of the class headings. For example, based on the class heading for class 42 which includes industrial analysis, industrial research and industrial design services; a claim for industrial research services would be acceptable in class 42. A claim for research services would not be acceptable."
+      "text": "Claims for the current class headings are acceptable in their entirety, as are claims for self-contained parts of the class headings. For example, based on the class heading for class 42 which includes industrial analysis, industrial research and industrial design services; a claim for industrial research services would be acceptable in class 42. Claims for incomplete parts of class headings will not be acceptable where they are too vague due to omitting qualifying terms. For example, a claim in class 42 for research services would not be acceptable."
     },
     {
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "An applicant may not claim as part of the specification of goods and/or services a range of goods or services in a particular class which is unrealistically broad so that in commercial terms it is unlikely that the applicant would deal in or provide that range of goods or services (reg 4.8(3)). For example an application that specified every item listed in NICE for a single class, for instance class 3 would appear to be unrealistically broad. In these circumstances the applicant should be asked to provide a declaration to confirm an intention to use the trade mark on all the goods or services specified, or to propose an amended specification which is limited to the actual range of goods and services in relation to which the trade mark is used or intended to be used."
+          "text": "An applicant may not claim as part of the specification of goods and/or services a range of goods or services in a particular class which is unrealistically broad so that in commercial terms it is unlikely that the applicant would deal in or provide that range of goods or services (reg 4.8(3)). For example an application that specified every item listed in the Nice Classification for a single class, for instance class 3, would appear to be unrealistically broad. In these circumstances the applicant should be asked to provide a declaration to confirm an intention to use the trade mark on all the goods or services specified, or to propose an amended specification which is limited to the actual range of goods and services in relation to which the trade mark is used or intended to be used."
         },
         {
           "depth": 1,
@@ -1162,8 +1463,21 @@
       ],
       "cases": [],
       "chunk_ref": "TMM/Part14/6/6/6",
-      "content_hash": "sha256:f9f7e53f67bf52d799275a5293ca94bc535e28adad954ba0b27e5496e4b8dc45",
-      "emphasis": [],
+      "content_hash": "sha256:51f4437402d0dcd4868d495d1c0d16feb518d134313679cc5cd9b8375e8dc82d",
+      "emphasis": [
+        {
+          "end": 293,
+          "kind": "u",
+          "start": 283,
+          "text": "reg 4.8(3)"
+        },
+        {
+          "end": 878,
+          "kind": "u",
+          "start": 841,
+          "text": "5.2 Restrictions to the specification"
+        }
+      ],
       "fragment": null,
       "heading_path": [
         "Part 14 Classification of Goods and Services",
@@ -1194,9 +1508,9 @@
           "text": "reg 4.8(3)"
         },
         {
-          "end": 858,
+          "end": 878,
           "href": "/trademark/5.-specification-of-goods-and-or-services#5.2-restrictions-on-the-specification",
-          "start": 821,
+          "start": 841,
           "text": "5.2 Restrictions to the specification"
         }
       ],
@@ -1210,25 +1524,43 @@
         }
       ],
       "tables": [],
-      "text": "An applicant may not claim as part of the specification of goods and/or services a range of goods or services in a particular class which is unrealistically broad so that in commercial terms it is unlikely that the applicant would deal in or provide that range of goods or services (reg 4.8(3)). For example an application that specified every item listed in NICE for a single class, for instance class 3 would appear to be unrealistically broad. In these circumstances the applicant should be asked to provide a declaration to confirm an intention to use the trade mark on all the goods or services specified, or to propose an amended specification which is limited to the actual range of goods and services in relation to which the trade mark is used or intended to be used. Part 10 Details of Formality Requirements - 5.2 Restrictions to the specification"
+      "text": "An applicant may not claim as part of the specification of goods and/or services a range of goods or services in a particular class which is unrealistically broad so that in commercial terms it is unlikely that the applicant would deal in or provide that range of goods or services (reg 4.8(3)). For example an application that specified every item listed in the Nice Classification for a single class, for instance class 3, would appear to be unrealistically broad. In these circumstances the applicant should be asked to provide a declaration to confirm an intention to use the trade mark on all the goods or services specified, or to propose an amended specification which is limited to the actual range of goods and services in relation to which the trade mark is used or intended to be used. Part 10 Details of Formality Requirements - 5.2 Restrictions to the specification"
     },
     {
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Under regulation 4.4(2) an applicant must not use the phrases “all goods”, “all services”, “all other goods” or “all other services” in their specification. If the claim is simply for “all goods” or “all services”, the owner must specify the goods or services for which they are seeking coverage, and delete their claim for “all goods” or “all services”. If the owner has specified some goods or services but has also claimed “all other goods” or “all other services”, then they must limit their claim to the goods or services already specified, by deleting the terms “all other goods” or “all other services”. However, should the applicant wish to replace the prohibited term with a reasonable list of goods which does not increase the scope of the claim, they should be allowed to do so. Related expressions such as “all items” are also unacceptable."
+          "text": "Under regulation 4.4(2) an applicant must not use the phrases “all goods”, “all services”, “all other goods” or “all other services” in their specification. If the claim is simply for “all goods” or “all services”, the owner must specify the goods or services for which they are seeking coverage, and delete their claim for “all goods” or “all services”. If the owner has specified some goods or services but has also claimed “all other goods” or “all other services”, then they must limit their claim to the goods or services already specified, by deleting the terms “all other goods” or “all other services”. However, should the applicant wish to replace the prohibited term with a reasonable list of goods which does not increase the scope of the claim, they should be allowed to do so."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Related expressions such as “all items” are also unacceptable, but are not included in the prohibition under regulation 4.4(2). When querying such related expressions which are too vague for classification, examiners should not incorrectly refer to regulation 4.4(2)."
         },
         {
           "depth": 1,
           "kind": "list_item",
           "text": "Part 10 Details of Formality Requirements - 5.2 Restrictions to the specification"
+        },
+        {
+          "kind": "paragraph",
+          "text": "For example:"
         }
       ],
       "cases": [],
-      "chunk_ref": "TMM/Part14/6/6/7",
-      "content_hash": "sha256:dec4d31dd36dac4122abf055479dbb77ad7e4fab653bc3019f455bf1dfddaa99",
-      "emphasis": [],
-      "fragment": null,
+      "chunk_ref": "TMM/Part14/6/6/7~1",
+      "content_hash": "sha256:133af26b2a743150434379b64ef964011aacd66ccd0ade67c1f49f27572f3954",
+      "emphasis": [
+        {
+          "end": 1139,
+          "kind": "u",
+          "start": 1102,
+          "text": "5.2 Restrictions to the specification"
+        }
+      ],
+      "fragment": {
+        "count": 3,
+        "index": 1
+      },
       "heading_path": [
         "Part 14 Classification of Goods and Services",
         "14.6. Wording of the specification",
@@ -1238,7 +1570,7 @@
       "headings": [
         {
           "level": 3,
-          "ref": "TMM/Part14/6/6/7",
+          "ref": "TMM/Part14/6/6/7~1",
           "source": "markup"
         }
       ],
@@ -1252,9 +1584,9 @@
       "kind": "body",
       "links": [
         {
-          "end": 934,
+          "end": 1139,
           "href": "/trademark/5.-specification-of-goods-and-or-services#5.2-restrictions-on-the-specification",
-          "start": 897,
+          "start": 1102,
           "text": "5.2 Restrictions to the specification"
         }
       ],
@@ -1269,12 +1601,367 @@
         }
       ],
       "tables": [],
-      "text": "Under regulation 4.4(2) an applicant must not use the phrases “all goods”, “all services”, “all other goods” or “all other services” in their specification. If the claim is simply for “all goods” or “all services”, the owner must specify the goods or services for which they are seeking coverage, and delete their claim for “all goods” or “all services”. If the owner has specified some goods or services but has also claimed “all other goods” or “all other services”, then they must limit their claim to the goods or services already specified, by deleting the terms “all other goods” or “all other services”. However, should the applicant wish to replace the prohibited term with a reasonable list of goods which does not increase the scope of the claim, they should be allowed to do so. Related expressions such as “all items” are also unacceptable. Part 10 Details of Formality Requirements - 5.2 Restrictions to the specification"
+      "text": "Under regulation 4.4(2) an applicant must not use the phrases “all goods”, “all services”, “all other goods” or “all other services” in their specification. If the claim is simply for “all goods” or “all services”, the owner must specify the goods or services for which they are seeking coverage, and delete their claim for “all goods” or “all services”. If the owner has specified some goods or services but has also claimed “all other goods” or “all other services”, then they must limit their claim to the goods or services already specified, by deleting the terms “all other goods” or “all other services”. However, should the applicant wish to replace the prohibited term with a reasonable list of goods which does not increase the scope of the claim, they should be allowed to do so. Related expressions such as “all items” are also unacceptable, but are not included in the prohibition under regulation 4.4(2). When querying such related expressions which are too vague for classification, examiners should not incorrectly refer to regulation 4.4(2). Part 10 Details of Formality Requirements - 5.2 Restrictions to the specification For example:"
+    },
+    {
+      "blocks": [
+        {
+          "depth": 1,
+          "kind": "list_item",
+          "text": "If the expression is oranges, apples, bananas and all other goods in this class we will ask the applicant to DELETE the words \"and all other goods in this class\" and WILL NOT request further information about what those goods might be. An acceptable claim would then be \"Oranges, apples and bananas\""
+        },
+        {
+          "depth": 1,
+          "kind": "list_item",
+          "text": "If the expression is oranges, apples, bananas and all other goods of fruit we would ask the applicant to DELETE the words and all other goods and suggest an amendment. An acceptable claim would then be \"Oranges, apples, bananas and fruit\""
+        },
+        {
+          "depth": 1,
+          "kind": "list_item",
+          "text": "If the expression is All services in relation to the provision of food and drinks from fruit juice and smoothie bars, we would ask the applicant to delete the words \"All services in relation to\"."
+        },
+        {
+          "depth": 1,
+          "kind": "list_item",
+          "text": "If the expression is Repair and maintenance; painting and all services preparatory to painting; advisory services and provision of information in relation to the foregoing we would ask the applicant to delete the expression all services and to provide more information about what the \"services preparatory to painting\" might be."
+        },
+        {
+          "depth": 1,
+          "kind": "list_item",
+          "text": "If the expression is Newsagency services in this class being the retailing of newspapers and all other goods distributed by newspaper and magazine publishers and/or their associated companies we would need to query this statement of services. The statement uses a term prohibited by regulation 4.4, even though the use of “all other goods” on this occasion relates to the scope of goods being retailed. In this instance we would ask the applicant to delete the “all”. An acceptable claim would be Newsagency services in this class being the retailing of newspapers and other goods distributed by newspaper and magazine publishers and/or their associated companies."
+        },
+        {
+          "depth": 1,
+          "kind": "list_item",
+          "text": "If the expression is Retail of candles and all goods related to candles, the above also applies."
+        },
+        {
+          "depth": 1,
+          "kind": "list_item",
+          "text": "The expression all textile goods is not an acceptable claim in class 24, as not all textile goods fall into class 24. However, it does not use the wording prohibited by regulation 4.4(2), so reference to that regulation should not be made in the report."
+        },
+        {
+          "depth": 1,
+          "kind": "list_item",
+          "text": "The expression all other textiles in this class is acceptable in class 24, because it does not contain the prohibited wording, and textiles are ordinarily classified in class 24."
+        },
+        {
+          "depth": 1,
+          "kind": "list_item",
+          "text": "The expression all book-keeping services is an acceptable claim in class 35, as book-keeping services only fall into class 35."
+        }
+      ],
+      "cases": [],
+      "chunk_ref": "TMM/Part14/6/6/7~2",
+      "content_hash": "sha256:7f3da220864b954f2907c65675e05fcd1f93fb2cc69298de41d590c36510950d",
+      "emphasis": [
+        {
+          "end": 45,
+          "kind": "i",
+          "start": 21,
+          "text": "oranges, apples, bananas"
+        },
+        {
+          "end": 79,
+          "kind": "i",
+          "start": 46,
+          "text": "and all other goods in this class"
+        },
+        {
+          "end": 79,
+          "kind": "strong",
+          "start": 46,
+          "text": "and all other goods in this class"
+        },
+        {
+          "end": 160,
+          "kind": "i",
+          "start": 127,
+          "text": "and all other goods in this class"
+        },
+        {
+          "end": 298,
+          "kind": "i",
+          "start": 271,
+          "text": "Oranges, apples and bananas"
+        },
+        {
+          "end": 349,
+          "kind": "i",
+          "start": 321,
+          "text": "oranges, apples, bananas and"
+        },
+        {
+          "end": 365,
+          "kind": "i",
+          "start": 350,
+          "text": "all other goods"
+        },
+        {
+          "end": 365,
+          "kind": "strong",
+          "start": 350,
+          "text": "all other goods"
+        },
+        {
+          "end": 374,
+          "kind": "i",
+          "start": 366,
+          "text": "of fruit"
+        },
+        {
+          "end": 441,
+          "kind": "i",
+          "start": 426,
+          "text": "all other goods"
+        },
+        {
+          "end": 537,
+          "kind": "i",
+          "start": 503,
+          "text": "Oranges, apples, bananas and fruit"
+        },
+        {
+          "end": 572,
+          "kind": "i",
+          "start": 560,
+          "text": "All services"
+        },
+        {
+          "end": 572,
+          "kind": "strong",
+          "start": 560,
+          "text": "All services"
+        },
+        {
+          "end": 655,
+          "kind": "i",
+          "start": 573,
+          "text": "in relation to the provision of food and drinks from fruit juice and smoothie bars"
+        },
+        {
+          "end": 732,
+          "kind": "i",
+          "start": 705,
+          "text": "All services in relation to"
+        },
+        {
+          "end": 792,
+          "kind": "i",
+          "start": 756,
+          "text": "Repair and maintenance; painting and"
+        },
+        {
+          "end": 805,
+          "kind": "i",
+          "start": 793,
+          "text": "all services"
+        },
+        {
+          "end": 805,
+          "kind": "strong",
+          "start": 793,
+          "text": "all services"
+        },
+        {
+          "end": 906,
+          "kind": "i",
+          "start": 806,
+          "text": "preparatory to painting; advisory services and provision of information in relation to the foregoing"
+        },
+        {
+          "end": 971,
+          "kind": "i",
+          "start": 959,
+          "text": "all services"
+        },
+        {
+          "end": 975,
+          "kind": "strong",
+          "start": 972,
+          "text": "and"
+        },
+        {
+          "end": 1052,
+          "kind": "i",
+          "start": 1020,
+          "text": "services preparatory to painting"
+        },
+        {
+          "end": 1156,
+          "kind": "i",
+          "start": 1085,
+          "text": "Newsagency services in this class being the retailing of newspapers and"
+        },
+        {
+          "end": 1172,
+          "kind": "i",
+          "start": 1157,
+          "text": "all other goods"
+        },
+        {
+          "end": 1172,
+          "kind": "strong",
+          "start": 1157,
+          "text": "all other goods"
+        },
+        {
+          "end": 1255,
+          "kind": "i",
+          "start": 1173,
+          "text": "distributed by newspaper and magazine publishers and/or their associated companies"
+        },
+        {
+          "end": 1632,
+          "kind": "i",
+          "start": 1561,
+          "text": "Newsagency services in this class being the retailing of newspapers and"
+        },
+        {
+          "end": 1644,
+          "kind": "i",
+          "start": 1633,
+          "text": "other goods"
+        },
+        {
+          "end": 1727,
+          "kind": "i",
+          "start": 1645,
+          "text": "distributed by newspaper and magazine publishers and/or their associated companies"
+        },
+        {
+          "end": 1771,
+          "kind": "i",
+          "start": 1750,
+          "text": "Retail of candles and"
+        },
+        {
+          "end": 1781,
+          "kind": "i",
+          "start": 1772,
+          "text": "all goods"
+        },
+        {
+          "end": 1781,
+          "kind": "strong",
+          "start": 1772,
+          "text": "all goods"
+        },
+        {
+          "end": 1800,
+          "kind": "i",
+          "start": 1782,
+          "text": "related to candles"
+        },
+        {
+          "end": 1858,
+          "kind": "i",
+          "start": 1841,
+          "text": "all textile goods"
+        },
+        {
+          "end": 1865,
+          "kind": "strong",
+          "start": 1862,
+          "text": "not"
+        },
+        {
+          "end": 2127,
+          "kind": "i",
+          "start": 2095,
+          "text": "all other textiles in this class"
+        },
+        {
+          "end": 2299,
+          "kind": "i",
+          "start": 2274,
+          "text": "all book-keeping services"
+        }
+      ],
+      "fragment": {
+        "count": 3,
+        "index": 2
+      },
+      "heading_path": [
+        "Part 14 Classification of Goods and Services",
+        "14.6. Wording of the specification",
+        "6.7 Claims for all goods, all other goods or all services, all other services"
+      ],
+      "heading_source": "markup",
+      "headings": [
+        {
+          "level": 3,
+          "ref": "TMM/Part14/6/6/7~1",
+          "source": "markup"
+        }
+      ],
+      "internal_refs": [],
+      "kind": "body",
+      "links": [],
+      "ordinal": 19,
+      "page_ref": "TMM/Part14/6",
+      "provisions": [
+        {
+          "certainty": "default",
+          "extraction": "regex",
+          "id": "TMR1995/r4.4",
+          "mention": "regulation 4.4"
+        },
+        {
+          "certainty": "default",
+          "extraction": "regex",
+          "id": "TMR1995/r4.4(2)",
+          "mention": "regulation 4.4(2)"
+        }
+      ],
+      "tables": [],
+      "text": "If the expression is oranges, apples, bananas and all other goods in this class we will ask the applicant to DELETE the words \"and all other goods in this class\" and WILL NOT request further information about what those goods might be. An acceptable claim would then be \"Oranges, apples and bananas\" If the expression is oranges, apples, bananas and all other goods of fruit we would ask the applicant to DELETE the words and all other goods and suggest an amendment. An acceptable claim would then be \"Oranges, apples, bananas and fruit\" If the expression is All services in relation to the provision of food and drinks from fruit juice and smoothie bars, we would ask the applicant to delete the words \"All services in relation to\". If the expression is Repair and maintenance; painting and all services preparatory to painting; advisory services and provision of information in relation to the foregoing we would ask the applicant to delete the expression all services and to provide more information about what the \"services preparatory to painting\" might be. If the expression is Newsagency services in this class being the retailing of newspapers and all other goods distributed by newspaper and magazine publishers and/or their associated companies we would need to query this statement of services. The statement uses a term prohibited by regulation 4.4, even though the use of “all other goods” on this occasion relates to the scope of goods being retailed. In this instance we would ask the applicant to delete the “all”. An acceptable claim would be Newsagency services in this class being the retailing of newspapers and other goods distributed by newspaper and magazine publishers and/or their associated companies. If the expression is Retail of candles and all goods related to candles, the above also applies. The expression all textile goods is not an acceptable claim in class 24, as not all textile goods fall into class 24. However, it does not use the wording prohibited by regulation 4.4(2), so reference to that regulation should not be made in the report. The expression all other textiles in this class is acceptable in class 24, because it does not contain the prohibited wording, and textiles are ordinarily classified in class 24. The expression all book-keeping services is an acceptable claim in class 35, as book-keeping services only fall into class 35."
+    },
+    {
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Requests for amendment that replace, for example, the expression “all other services in this class” with services that do fall in that class would be acceptable. Replacement suggestions are not, however, appropriate at first report stage."
+        }
+      ],
+      "cases": [],
+      "chunk_ref": "TMM/Part14/6/6/7~3",
+      "content_hash": "sha256:7189950664e584fa4f45cde86d90076726d84f4e0b47a23722b80e262e52e07b",
+      "emphasis": [],
+      "fragment": {
+        "count": 3,
+        "index": 3
+      },
+      "heading_path": [
+        "Part 14 Classification of Goods and Services",
+        "14.6. Wording of the specification",
+        "6.7 Claims for all goods, all other goods or all services, all other services"
+      ],
+      "heading_source": "markup",
+      "headings": [
+        {
+          "level": 3,
+          "ref": "TMM/Part14/6/6/7~1",
+          "source": "markup"
+        }
+      ],
+      "internal_refs": [],
+      "kind": "body",
+      "links": [],
+      "ordinal": 20,
+      "page_ref": "TMM/Part14/6",
+      "provisions": [],
+      "tables": [],
+      "text": "Requests for amendment that replace, for example, the expression “all other services in this class” with services that do fall in that class would be acceptable. Replacement suggestions are not, however, appropriate at first report stage."
     }
   ],
   "page": {
-    "amendment_note": "Accessibility fix - remove empty headings",
+    "amendment_note": "Part 14 has recently been reviewed and updated, including changes to Part 14.6.",
     "amendments": [
+      {
+        "date": "2026-11-25",
+        "reason": "Part 14 has recently been reviewed and updated, including changes to Part 14.6."
+      },
       {
         "date": "2025-10-24",
         "reason": "Accessibility fix - remove empty headings"
@@ -1309,13 +1996,13 @@
       }
     ],
     "archived": false,
-    "content_hash": "sha256:0f1f9759b9eaa8f4df2bbc371f26cc910d039453d95b6dd068d95732adf3303d",
-    "crawled_at": "2026-08-03T09:26:04Z",
-    "date_published": "2025-10-24",
+    "content_hash": "sha256:7a1dfaacd08c221ad511c739639c80fee4e2f032cdecf9b52e8295c6774b7de1",
+    "crawled_at": "2026-11-30T01:08:42Z",
+    "date_published": "2026-11-25",
     "extractor_version": "ingest/0.11.0",
     "h1": "14.6. Wording of the specification",
     "images": [],
-    "last_amended": "2025-10-24",
+    "last_amended": "2026-11-25",
     "nav_title": "6. Wording of the specification",
     "page_ref": "TMM/Part14/6",
     "part_id": "Part14",

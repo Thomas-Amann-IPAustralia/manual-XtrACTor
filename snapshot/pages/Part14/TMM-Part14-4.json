@@ -4,20 +4,13 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "This section sets out general practice for determining whether specifications adequately define the scope of the goods and/or services claimed, for determining whether individual items are correctly classified, and for determining the acceptability of amendments. In applying this practice it should be remembered that classification is not an end in itself. The aim is to ensure that it is clear what goods and/or services are claimed in an application. If there are no other matters needing to be raised in a report, a specification should only be queried when the classification is clearly incorrect, or when part or all of the specification is vague or unclear, or broad in scope to the extent that it cannot be classified. Section 5 of this Part deals with the classification of specific goods or services, and section 6 deals with wording used in specifications."
+          "text": "This section sets out general practice for determining whether specifications adequately define the scope of the goods and/or services claimed, for determining whether individual items are correctly classified, and for determining the acceptability of amendments. Section 5 of this Part deals with the classification of specific goods or services. Section 6 deals with wording used in specifications, including wording and terms that should be avoided. Section 7 deals with the principles of interpreting the meaning and scope of claims and specifications."
         }
       ],
       "cases": [],
       "chunk_ref": "TMM/Part14/4/4/1/1",
-      "content_hash": "sha256:069c0257c27b41d5deeec216239d0a581e1631566c9076c968136ad13d7cf7c5",
-      "emphasis": [
-        {
-          "end": 727,
-          "kind": "i",
-          "start": 455,
-          "text": "If there are no other matters needing to be raised in a report, a specification should only be queried when the classification is clearly incorrect, or when part or all of the specification is vague or unclear, or broad in scope to the extent that it cannot be classified."
-        }
-      ],
+      "content_hash": "sha256:afbde4e02fd564e98577a555db318d96ca6f908e038918deb048542370fdb695",
+      "emphasis": [],
       "fragment": null,
       "heading_path": [
         "Part 14 Classification of Goods and Services",
@@ -54,22 +47,28 @@
           "certainty": "default",
           "extraction": "regex",
           "id": "TMA1995/s6",
-          "mention": "section 6"
+          "mention": "Section 6"
+        },
+        {
+          "certainty": "default",
+          "extraction": "regex",
+          "id": "TMA1995/s7",
+          "mention": "Section 7"
         }
       ],
       "tables": [],
-      "text": "This section sets out general practice for determining whether specifications adequately define the scope of the goods and/or services claimed, for determining whether individual items are correctly classified, and for determining the acceptability of amendments. In applying this practice it should be remembered that classification is not an end in itself. The aim is to ensure that it is clear what goods and/or services are claimed in an application. If there are no other matters needing to be raised in a report, a specification should only be queried when the classification is clearly incorrect, or when part or all of the specification is vague or unclear, or broad in scope to the extent that it cannot be classified. Section 5 of this Part deals with the classification of specific goods or services, and section 6 deals with wording used in specifications."
+      "text": "This section sets out general practice for determining whether specifications adequately define the scope of the goods and/or services claimed, for determining whether individual items are correctly classified, and for determining the acceptability of amendments. Section 5 of this Part deals with the classification of specific goods or services. Section 6 deals with wording used in specifications, including wording and terms that should be avoided. Section 7 deals with the principles of interpreting the meaning and scope of claims and specifications."
     },
     {
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Sometimes help may be needed when classifying difficult items. If items cannot be classified using NICE, the picklist or the other classification resources available, the application should be referred to the Classification Subject Matter Experts for advice."
+          "text": "Sometimes help may be needed when classifying difficult items. If items cannot be classified using the picklist, the Nice Classification General Remarks, or the other classification resources available, the application should be referred to the Classification Subject Matter Experts for advice."
         }
       ],
       "cases": [],
       "chunk_ref": "TMM/Part14/4/4/1/2",
-      "content_hash": "sha256:10d425e949217bf87021770c8f0ecfffc6a2c97efae49e0e534756dbf93113f4",
+      "content_hash": "sha256:f6ec620095031be7ccee653173b9c4f15f02626415dd9c0b3371b416dbd5e464",
       "emphasis": [],
       "fragment": null,
       "heading_path": [
@@ -98,13 +97,13 @@
       "page_ref": "TMM/Part14/4",
       "provisions": [],
       "tables": [],
-      "text": "Sometimes help may be needed when classifying difficult items. If items cannot be classified using NICE, the picklist or the other classification resources available, the application should be referred to the Classification Subject Matter Experts for advice."
+      "text": "Sometimes help may be needed when classifying difficult items. If items cannot be classified using the picklist, the Nice Classification General Remarks, or the other classification resources available, the application should be referred to the Classification Subject Matter Experts for advice."
     },
     {
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Section 64 of the Act applies at the time of filing an application. Under this section of the Act, an amendment can be made to correct a clerical error or an obvious mistake, provided it is requested before the particulars of the application have been published under section 30. Pre-publication amendments that extend the scope of the application are allowable under section 64."
+          "text": "Under Section 64 of the Act, an amendment can be made to correct a clerical error or an obvious mistake, provided it is made before the particulars of the application have been published under section 30. Amendments under section 64 may expand the scope of the application."
         },
         {
           "depth": 1,
@@ -114,13 +113,25 @@
       ],
       "cases": [],
       "chunk_ref": "TMM/Part14/4/4/2/1",
-      "content_hash": "sha256:c1dafb3a0df92e483cd2ad4b42433abbda5bdfab3fee07ef952e48b132cdbfe7",
+      "content_hash": "sha256:4261695cf4fc725cd6d936914ce13d2fcca6ee71cb1458d5ed4161c653f99db4",
       "emphasis": [
         {
-          "end": 261,
+          "end": 27,
+          "kind": "u",
+          "start": 6,
+          "text": "Section 64 of the Act"
+        },
+        {
+          "end": 186,
           "kind": "i",
-          "start": 200,
+          "start": 125,
           "text": "before the particulars of the application have been published"
+        },
+        {
+          "end": 391,
+          "kind": "u",
+          "start": 326,
+          "text": "3. Amendments before particulars of an application are published."
         }
       ],
       "fragment": null,
@@ -153,21 +164,9 @@
       "kind": "body",
       "links": [
         {
-          "end": 10,
-          "href": "https://austlii.edu.au/cgi-bin/viewdb/au/legis/cth/consol_act/tma1995121/s64.html",
-          "start": 0,
-          "text": "Section 64"
-        },
-        {
-          "end": 378,
-          "href": "https://austlii.edu.au/cgi-bin/viewdb/au/legis/cth/consol_act/tma1995121/s64.html",
-          "start": 368,
-          "text": "section 64"
-        },
-        {
-          "end": 497,
+          "end": 391,
           "href": "/trademark/3.-amendment-before-particulars-of-an-application-are-published-section-64",
-          "start": 432,
+          "start": 326,
           "text": "3. Amendments before particulars of an application are published."
         }
       ],
@@ -181,13 +180,14 @@
           "mention": "section 30"
         },
         {
-          "extraction": "href",
+          "certainty": "default",
+          "extraction": "regex",
           "id": "TMA1995/s64",
           "mention": "Section 64"
         }
       ],
       "tables": [],
-      "text": "Section 64 of the Act applies at the time of filing an application. Under this section of the Act, an amendment can be made to correct a clerical error or an obvious mistake, provided it is requested before the particulars of the application have been published under section 30. Pre-publication amendments that extend the scope of the application are allowable under section 64. Part 9 Amendments and Changes to Name and Address - 3. Amendments before particulars of an application are published."
+      "text": "Under Section 64 of the Act, an amendment can be made to correct a clerical error or an obvious mistake, provided it is made before the particulars of the application have been published under section 30. Amendments under section 64 may expand the scope of the application. Part 9 Amendments and Changes to Name and Address - 3. Amendments before particulars of an application are published."
     },
     {
       "blocks": [
@@ -204,7 +204,32 @@
       "cases": [],
       "chunk_ref": "TMM/Part14/4/4/2/2",
       "content_hash": "sha256:84bb2188a988103e35bb9289b5e78af5f32de264842e667d2c9ebf810a98a515",
-      "emphasis": [],
+      "emphasis": [
+        {
+          "end": 119,
+          "kind": "u",
+          "start": 113,
+          "text": "s65(4)"
+        },
+        {
+          "end": 126,
+          "kind": "u",
+          "start": 121,
+          "text": "65(5)"
+        },
+        {
+          "end": 134,
+          "kind": "u",
+          "start": 131,
+          "text": "65A"
+        },
+        {
+          "end": 269,
+          "kind": "u",
+          "start": 199,
+          "text": "4. Amendments after particulars of an application have been published."
+        }
+      ],
       "fragment": null,
       "heading_path": [
         "Part 14 Classification of Goods and Services",
@@ -291,13 +316,20 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Section 65(4) allows amendments to be made to correct an error in the classification of goods or services specified in the application. For example, an owner may apply for clothing in class 2 either as a result of simply entering the wrong number on the application form or being mistaken about the correct class. In considering amendments that are allowable under this subsection it must be remembered that the scope of an application is essentially determined by the specification of goods and/or services, not by the class number(s). Class numbers are simply an administrative tool for the purpose of grouping related goods or services into easily searchable lists. Any section 65(4) amendment made to correct an error in the classification of goods or services specified in the application must not extend the applicants rights."
+          "text": "Section 65(4) allows amendments to be made to correct an error in the classification of goods or services specified in the application. For example, an owner may apply for clothing in class 2 either from simply entering the wrong number on the application form or being mistaken about the correct class. In considering amendments that are allowable under this subsection it must be remembered that the scope of an application is essentially determined by the specification of goods and/or services, not by the class number(s). Class numbers are simply an administrative tool for the purpose of grouping related goods or services into easily searchable lists. Any section 65(4) amendment made to correct an error in the classification of goods or services specified in the application must not extend the applicant’s rights."
         }
       ],
       "cases": [],
       "chunk_ref": "TMM/Part14/4/4/2/3",
-      "content_hash": "sha256:e9de741b26a349b8c184292f60300f34085a5b1cb1de0c1007f31872679a807d",
-      "emphasis": [],
+      "content_hash": "sha256:2a39c3d449b073578458462e120837adee022150a23a76a69a12816468fcba32",
+      "emphasis": [
+        {
+          "end": 13,
+          "kind": "u",
+          "start": 0,
+          "text": "Section 65(4)"
+        }
+      ],
       "fragment": null,
       "heading_path": [
         "Part 14 Classification of Goods and Services",
@@ -338,7 +370,7 @@
         }
       ],
       "tables": [],
-      "text": "Section 65(4) allows amendments to be made to correct an error in the classification of goods or services specified in the application. For example, an owner may apply for clothing in class 2 either as a result of simply entering the wrong number on the application form or being mistaken about the correct class. In considering amendments that are allowable under this subsection it must be remembered that the scope of an application is essentially determined by the specification of goods and/or services, not by the class number(s). Class numbers are simply an administrative tool for the purpose of grouping related goods or services into easily searchable lists. Any section 65(4) amendment made to correct an error in the classification of goods or services specified in the application must not extend the applicants rights."
+      "text": "Section 65(4) allows amendments to be made to correct an error in the classification of goods or services specified in the application. For example, an owner may apply for clothing in class 2 either from simply entering the wrong number on the application form or being mistaken about the correct class. In considering amendments that are allowable under this subsection it must be remembered that the scope of an application is essentially determined by the specification of goods and/or services, not by the class number(s). Class numbers are simply an administrative tool for the purpose of grouping related goods or services into easily searchable lists. Any section 65(4) amendment made to correct an error in the classification of goods or services specified in the application must not extend the applicant’s rights."
     },
     {
       "blocks": [
@@ -363,57 +395,63 @@
         {
           "depth": 1,
           "kind": "list_item",
-          "text": "The addition of a class or classes when the applicant has applied for goods or services using an unqualified general or generic term, and further information (for example information supplied as part of evidence of use) shows the trade mark is used or intended to be used on goods or services clearly within the original description, but falling in a different class or classes. A class or classes can also be added in this situation without evidence, and on the basis of a simple request from the owner or their agent. This covers situations where the applicant had intended and expected coverage wider than or different from the limited coverage provided by the particular class(es) in which they made their unqualified general or generic claim. There are differences in Office practice between first and further reports in relation to this, and these are stated in paragraph 4.3."
+          "text": "The addition of a class or classes when the applicant has applied for goods or services using an unqualified general or generic term, and the trade mark is used or intended to be used on goods or services clearly within the original description, but falling in a different class or classes. A class or classes can be added in this situation without evidence with a simple request from the owner or their agent. This covers situations where the applicant had intended and expected coverage wider than or different from the limited coverage provided by the particular class(es)"
         },
         {
           "kind": "paragraph",
-          "text": "Section 65(5) does not allow for class(es) to be added to an application where specific items have been claimed, and the NICE classification clearly shows that these items fall only in the class(es) applied for. This subsection does allow for amendments where it is clear that it is fair and reasonable in all the circumstances to do so e.g., only one class number has been claimed when two or more were required to cover the nominated goods or services."
+          "text": "Section 65(5) does not allow for class(es) to be added to an application where specific items have been claimed, and the Nice Classification clearly shows that these items fall only in the class(es) applied for. This subsection does allow for amendments where it is clear that it is fair and reasonable in all the circumstances to do so e.g., only one class number has been claimed when two or more were required to cover the nominated goods or services."
         }
       ],
       "cases": [],
       "chunk_ref": "TMM/Part14/4/4/2/4",
-      "content_hash": "sha256:627a6040ce3a0be8fafa4de50fd4c6f7b98e1ebba2e7b8b8c614bbdafaaa5ca1",
+      "content_hash": "sha256:f648ff9e44376ba76e6c2a5135af558dc050544f6ee6cb628be3f4f18f2ab2a0",
       "emphasis": [
         {
-          "end": 980,
+          "end": 13,
+          "kind": "u",
+          "start": 0,
+          "text": "Section 65(5)"
+        },
+        {
+          "end": 892,
           "kind": "i",
-          "start": 941,
+          "start": 853,
           "text": "clearly within the original description"
         },
         {
-          "end": 980,
+          "end": 892,
           "kind": "strong",
-          "start": 941,
+          "start": 853,
           "text": "clearly within the original description"
         },
         {
-          "end": 981,
+          "end": 893,
           "kind": "strong",
-          "start": 980,
+          "start": 892,
           "text": ","
         },
         {
-          "end": 1529,
-          "kind": "i",
-          "start": 1396,
-          "text": "There are differences in Office practice between first and further reports in relation to this, and these are stated in paragraph 4.3"
+          "end": 1237,
+          "kind": "u",
+          "start": 1224,
+          "text": "Section 65(5)"
         },
         {
-          "end": 1559,
+          "end": 1252,
           "kind": "i",
-          "start": 1545,
+          "start": 1238,
           "text": "does not allow"
         },
         {
-          "end": 1559,
+          "end": 1252,
           "kind": "strong",
-          "start": 1545,
+          "start": 1238,
           "text": "does not allow"
         },
         {
-          "end": 1769,
+          "end": 1462,
           "kind": "strong",
-          "start": 1759,
+          "start": 1452,
           "text": "does allow"
         }
       ],
@@ -447,9 +485,9 @@
           "text": "Section 65(5)"
         },
         {
-          "end": 1544,
+          "end": 1237,
           "href": "https://austlii.edu.au/cgi-bin/viewdb/au/legis/cth/consol_act/tma1995121/s65.html",
-          "start": 1531,
+          "start": 1224,
           "text": "Section 65(5)"
         }
       ],
@@ -463,7 +501,7 @@
         }
       ],
       "tables": [],
-      "text": "Section 65(5) specifically allows an amendment to be made to add one or more classes of goods or services to an application, providing that the Registrar believes it is fair and reasonable in all the circumstances to do so. The addition of one or more classes is not an extension to the scope of the application if: the only goods or services which are claimed in the additional class(es) are ones falling within the scope of the original claim, and; the original claim was not limited or specified in a way which restricted it only to the class(es) originally specified. It is Office practice to allow the following amendment under section 65(5): The addition of a class or classes when the applicant has applied for goods or services using an unqualified general or generic term, and further information (for example information supplied as part of evidence of use) shows the trade mark is used or intended to be used on goods or services clearly within the original description, but falling in a different class or classes. A class or classes can also be added in this situation without evidence, and on the basis of a simple request from the owner or their agent. This covers situations where the applicant had intended and expected coverage wider than or different from the limited coverage provided by the particular class(es) in which they made their unqualified general or generic claim. There are differences in Office practice between first and further reports in relation to this, and these are stated in paragraph 4.3. Section 65(5) does not allow for class(es) to be added to an application where specific items have been claimed, and the NICE classification clearly shows that these items fall only in the class(es) applied for. This subsection does allow for amendments where it is clear that it is fair and reasonable in all the circumstances to do so e.g., only one class number has been claimed when two or more were required to cover the nominated goods or services."
+      "text": "Section 65(5) specifically allows an amendment to be made to add one or more classes of goods or services to an application, providing that the Registrar believes it is fair and reasonable in all the circumstances to do so. The addition of one or more classes is not an extension to the scope of the application if: the only goods or services which are claimed in the additional class(es) are ones falling within the scope of the original claim, and; the original claim was not limited or specified in a way which restricted it only to the class(es) originally specified. It is Office practice to allow the following amendment under section 65(5): The addition of a class or classes when the applicant has applied for goods or services using an unqualified general or generic term, and the trade mark is used or intended to be used on goods or services clearly within the original description, but falling in a different class or classes. A class or classes can be added in this situation without evidence with a simple request from the owner or their agent. This covers situations where the applicant had intended and expected coverage wider than or different from the limited coverage provided by the particular class(es) Section 65(5) does not allow for class(es) to be added to an application where specific items have been claimed, and the Nice Classification clearly shows that these items fall only in the class(es) applied for. This subsection does allow for amendments where it is clear that it is fair and reasonable in all the circumstances to do so e.g., only one class number has been claimed when two or more were required to cover the nominated goods or services."
     },
     {
       "blocks": [
@@ -476,6 +514,12 @@
       "chunk_ref": "TMM/Part14/4/4/2/5",
       "content_hash": "sha256:36bc1ee6e8917318f5a1405586c3ab468b93bd141a978dccf183ab240c1e63fb",
       "emphasis": [
+        {
+          "end": 13,
+          "kind": "u",
+          "start": 0,
+          "text": "Section 65(7)"
+        },
         {
           "end": 232,
           "kind": "strong",
@@ -529,12 +573,12 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "There is no provision under section 65 for items or classes to be added to applications where the items initially claimed have been clearly specified or qualified and are correctly classified. Requests from applicants for amendments must therefore sometimes be refused, and Examiners should at all times be careful in suggesting amendments. Paragraphs 4.7 to 4.11 give examples of amendments which would or would not be acceptable under section 65."
+          "text": "There is no provision under section 65 for items or classes to be added to applications where the items initially claimed have been clearly specified or qualified and are correctly classified. Requests from applicants for amendments must therefore sometimes be refused, and examiners should at all times be careful in suggesting amendments. Paragraphs 4.7 to 4.11 give examples of amendments which would or would not be acceptable under section 65."
         }
       ],
       "cases": [],
       "chunk_ref": "TMM/Part14/4/4/2/6",
-      "content_hash": "sha256:76fe21d3a4110f69a507c4b547474006010793dd0bc29b02bd6828198b6df1c4",
+      "content_hash": "sha256:1ebbcee5b85549e012873f7f1a32f64b9ecb922691d1359a64f7e05cb4dab24c",
       "emphasis": [
         {
           "end": 191,
@@ -547,6 +591,12 @@
           "kind": "strong",
           "start": 88,
           "text": "where the items initially claimed have been clearly specified or qualified and are correctly classified"
+        },
+        {
+          "end": 447,
+          "kind": "u",
+          "start": 437,
+          "text": "section 65"
         }
       ],
       "fragment": null,
@@ -589,13 +639,13 @@
         }
       ],
       "tables": [],
-      "text": "There is no provision under section 65 for items or classes to be added to applications where the items initially claimed have been clearly specified or qualified and are correctly classified. Requests from applicants for amendments must therefore sometimes be refused, and Examiners should at all times be careful in suggesting amendments. Paragraphs 4.7 to 4.11 give examples of amendments which would or would not be acceptable under section 65."
+      "text": "There is no provision under section 65 for items or classes to be added to applications where the items initially claimed have been clearly specified or qualified and are correctly classified. Requests from applicants for amendments must therefore sometimes be refused, and examiners should at all times be careful in suggesting amendments. Paragraphs 4.7 to 4.11 give examples of amendments which would or would not be acceptable under section 65."
     },
     {
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Section 65A provides the Registrar with more scope to correct the kind of clerical errors or obvious mistakes in published applications not allowable under section 65. An error or mistake could be in relation to an applicant's specification of goods or services (e.g. a typographical error). The amendment can only be made if it is the Registrars opinion that it is fair and reasonable in all the circumstances of the case to make the amendment. Since the amendment may result in an extension of the applicant's rights it must be published to allow any affected third party an opportunity to oppose."
+          "text": "Section 65A provides the Registrar with more scope to correct the kind of clerical errors or obvious mistakes in published applications not allowable under section 65. An error or mistake could be in relation to an applicant's specification of goods or services (e.g. a typographical error). The amendment can only be made if it is the Registrar’s opinion that it is fair and reasonable in all the circumstances of the case to make the amendment. Since the amendment may result in an extension of the applicant's rights it must be published to allow any affected third party an opportunity to oppose."
         },
         {
           "depth": 1,
@@ -609,8 +659,14 @@
       ],
       "cases": [],
       "chunk_ref": "TMM/Part14/4/4/2/7",
-      "content_hash": "sha256:889e7a7a86fb40294fb0e2759eabc6dff3b4d718ab6ce7bbcb03f4b56b193dd3",
+      "content_hash": "sha256:147580815f4dbd0bb8ce9bea73ee5e1d5dcdf1ce6f2d3c424414dbeecd840530",
       "emphasis": [
+        {
+          "end": 11,
+          "kind": "u",
+          "start": 0,
+          "text": "Section 65A"
+        },
         {
           "end": 166,
           "kind": "i",
@@ -624,10 +680,16 @@
           "text": "not allowable under section 65"
         },
         {
-          "end": 518,
+          "end": 519,
           "kind": "i",
-          "start": 480,
+          "start": 481,
           "text": "an extension of the applicant's rights"
+        },
+        {
+          "end": 668,
+          "kind": "u",
+          "start": 653,
+          "text": "4.7 Section 65A"
         }
       ],
       "fragment": null,
@@ -666,9 +728,9 @@
           "text": "Section 65A"
         },
         {
-          "end": 667,
+          "end": 668,
           "href": "/trademark/4.-amendment-after-particulars-of-an-application-have-been-published-sections-63-65-and-65a#4.7-section-65a-amend-application-to-correct-a-clerical-error-or-an-obvious-mistake-after-publication",
-          "start": 652,
+          "start": 653,
           "text": "4.7 Section 65A"
         }
       ],
@@ -688,19 +750,26 @@
         }
       ],
       "tables": [],
-      "text": "Section 65A provides the Registrar with more scope to correct the kind of clerical errors or obvious mistakes in published applications not allowable under section 65. An error or mistake could be in relation to an applicant's specification of goods or services (e.g. a typographical error). The amendment can only be made if it is the Registrars opinion that it is fair and reasonable in all the circumstances of the case to make the amendment. Since the amendment may result in an extension of the applicant's rights it must be published to allow any affected third party an opportunity to oppose. Part 9 Amendments and Changes to Name and Address - 4.7 Section 65A Examiners should refer any requests relating to a section 65A amendment to their team leader for consideration."
+      "text": "Section 65A provides the Registrar with more scope to correct the kind of clerical errors or obvious mistakes in published applications not allowable under section 65. An error or mistake could be in relation to an applicant's specification of goods or services (e.g. a typographical error). The amendment can only be made if it is the Registrar’s opinion that it is fair and reasonable in all the circumstances of the case to make the amendment. Since the amendment may result in an extension of the applicant's rights it must be published to allow any affected third party an opportunity to oppose. Part 9 Amendments and Changes to Name and Address - 4.7 Section 65A Examiners should refer any requests relating to a section 65A amendment to their team leader for consideration."
     },
     {
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "An Examiner preparing a first report is in a different position from an Examiner preparing a further report. In preparing a first report they will in almost all cases have no additional information in front of them in relation to the goods and/or services being claimed. In preparing a further report they may have to consider additional explanatory material supplied by the owner or their agent. They may also need to respond to requests that have been made to amend the goods and/or services that have been claimed. This may include a request for an additional class or classes. Paragraphs 4.5 onwards provide guidelines to follow, but they should be read in the following context:"
+          "text": "An examiner preparing a first report is in a different position from an examiner preparing a further report. In preparing a first report they will in almost all cases have no additional information in front of them in relation to the goods and/or services being claimed. In preparing a further report they may have to consider additional explanatory material supplied by the owner or their agent. They may also need to respond to requests that have been made to amend the goods and/or services that have been claimed. This may include a request for an additional class or classes. Paragraphs 4.5 onwards provide guidelines to follow, but they should be read in the following context:"
         }
       ],
       "cases": [],
       "chunk_ref": "TMM/Part14/4/4/3",
-      "content_hash": "sha256:5e3c4aaa98a0b65443de6ffc4b9bdd803ab8eccc25876f5951385c849d0eb6a8",
-      "emphasis": [],
+      "content_hash": "sha256:f686301030adda1dbe7d22e1ea34659b4481f3c0d89f081724a4b520870fa735",
+      "emphasis": [
+        {
+          "end": 595,
+          "kind": "u",
+          "start": 592,
+          "text": "4.5"
+        }
+      ],
       "fragment": null,
       "heading_path": [
         "Part 14 Classification of Goods and Services",
@@ -735,7 +804,7 @@
       "page_ref": "TMM/Part14/4",
       "provisions": [],
       "tables": [],
-      "text": "An Examiner preparing a first report is in a different position from an Examiner preparing a further report. In preparing a first report they will in almost all cases have no additional information in front of them in relation to the goods and/or services being claimed. In preparing a further report they may have to consider additional explanatory material supplied by the owner or their agent. They may also need to respond to requests that have been made to amend the goods and/or services that have been claimed. This may include a request for an additional class or classes. Paragraphs 4.5 onwards provide guidelines to follow, but they should be read in the following context:"
+      "text": "An examiner preparing a first report is in a different position from an examiner preparing a further report. In preparing a first report they will in almost all cases have no additional information in front of them in relation to the goods and/or services being claimed. In preparing a further report they may have to consider additional explanatory material supplied by the owner or their agent. They may also need to respond to requests that have been made to amend the goods and/or services that have been claimed. This may include a request for an additional class or classes. Paragraphs 4.5 onwards provide guidelines to follow, but they should be read in the following context:"
     },
     {
       "blocks": [
@@ -746,32 +815,32 @@
         {
           "depth": 1,
           "kind": "list_item",
-          "text": "If the specification includes a claim for goods or services that clearly do not fall in the class applied for, and instead clearly fall in another class. An example would be a claim for detergents for medical purposes made in class 10, when such goods are classified in class 5. The applicant should be asked to delete the misclassified item, OR to pay an additional fee, add the correct class and transfer the item to that class."
+          "text": "If the specification includes a claim for goods or services that clearly do not fall in the class applied for, and instead may fall in another class or classes. An example would be a claim for detergents for medical purposes made in class 10, when such goods are classified in class 5. The applicant should be asked to delete the misclassified item, OR to pay an additional fee, add the correct class and transfer the item to that class."
         },
         {
           "depth": 1,
           "kind": "list_item",
-          "text": "If the specification is unclear to the extent that it can't be understood without further information being supplied. An example would be a complex claim using technical terms not found in standard references, or a vague and imprecise claim where the nature of the claimed goods and/or services is difficult to determine. The applicant should be asked to supply additional information, such as trade pamphlets, brochures or information from the applicant's website, or to reword the specification to clarify the exact nature of the claimed goods and/or services."
+          "text": "If the specification is unclear to the extent that it can't be understood without further information being supplied. An example would be a complex claim using technical terms not found in standard references, a claim with unclear punctuation, or an imprecise claim where the nature of the claimed goods and/or services is difficult to determine. The applicant should be asked to supply additional information, such as trade pamphlets, brochures or information from the applicant's website, or to reword the specification to clarify the exact nature of the claimed goods and/or services."
         },
         {
           "depth": 1,
           "kind": "list_item",
-          "text": "If goods or services applied for are not found in the NICE classification, and the picklist or advice from the Classification Subject Matter Experts has placed them in a different class. The applicant should be asked either to delete the misclassified item, or to pay an additional fee to add the correct class and transfer the item to that class."
+          "text": "If the specification uses the terms ‘all goods’, ‘all services’, ‘all other goods’, or ‘all other services’ which are not allowed under reg 4.4(2), or expressions with the same effect. In these cases, examiners should not take it on themselves to guess which goods or services may be relevant. If there are other specific claims in the class, the applicant should initially be asked to delete the prohibited terms and limit their claim to the items already specified. However, should the applicant wish to replace the prohibited term with a reasonable list of goods or services that do not increase the scope of the claim, they may do so."
         },
         {
           "depth": 1,
           "kind": "list_item",
-          "text": "If the specification uses terms not allowed for under the regulations. An example would be a claim for all goods or all other goods (reg 4.4(2)) or a similar claim such as all products. The applicant should initially be asked to delete the prohibited terms and limit their claim to the items already specified. However, should the applicant wish to replace the prohibited term with a reasonable list of goods that do not increase the scope of the claim, they may do so."
+          "text": "If the specification includes registered trade marks."
         },
         {
           "depth": 1,
           "kind": "list_item",
-          "text": "If the item appears in the List of terms too broad for classification."
+          "text": "If the term appears in the List of terms too broad for classification (see Annex 13). Where the term contains a term from the List together with additional material, examiners may query the term if the additional material does not substantially limit the scope of the broad term to goods or services classified within the relevant class."
         }
       ],
       "cases": [],
       "chunk_ref": "TMM/Part14/4/4/3/1",
-      "content_hash": "sha256:bfb22405b6efd74009fe42b6f5247306870657941dc38a39fb20a06b95f951b0",
+      "content_hash": "sha256:1651d5dc67b0b58a1f228e90a069531a0237ccb65f46c83bff04463833ff1182",
       "emphasis": [
         {
           "end": 74,
@@ -786,34 +855,10 @@
           "text": "classification matters should only be raised in a first report"
         },
         {
-          "end": 1580,
-          "kind": "i",
-          "start": 1552,
-          "text": "all goods or all other goods"
-        },
-        {
-          "end": 1633,
-          "kind": "i",
-          "start": 1621,
-          "text": "all products"
-        },
-        {
-          "end": 1699,
+          "end": 1764,
           "kind": "strong",
-          "start": 1689,
-          "text": "prohibited"
-        },
-        {
-          "end": 1911,
-          "kind": "strong",
-          "start": 1908,
+          "start": 1761,
           "text": "may"
-        },
-        {
-          "end": 1989,
-          "kind": "i",
-          "start": 1946,
-          "text": "List of terms too broad for classification."
         }
       ],
       "fragment": null,
@@ -838,25 +883,19 @@
       ],
       "internal_refs": [],
       "kind": "body",
-      "links": [
-        {
-          "end": 1592,
-          "href": "http://www.austlii.edu.au/cgi-bin/viewdb/au/legis/cth/consol_reg/tmr1995230/s4.4.html",
-          "start": 1582,
-          "text": "reg 4.4(2)"
-        }
-      ],
+      "links": [],
       "ordinal": 11,
       "page_ref": "TMM/Part14/4",
       "provisions": [
         {
-          "extraction": "href",
+          "certainty": "default",
+          "extraction": "regex",
           "id": "TMR1995/r4.4(2)",
           "mention": "reg 4.4(2)"
         }
       ],
       "tables": [],
-      "text": "In general, classification matters should only be raised in a first report in the following circumstances: If the specification includes a claim for goods or services that clearly do not fall in the class applied for, and instead clearly fall in another class. An example would be a claim for detergents for medical purposes made in class 10, when such goods are classified in class 5. The applicant should be asked to delete the misclassified item, OR to pay an additional fee, add the correct class and transfer the item to that class. If the specification is unclear to the extent that it can't be understood without further information being supplied. An example would be a complex claim using technical terms not found in standard references, or a vague and imprecise claim where the nature of the claimed goods and/or services is difficult to determine. The applicant should be asked to supply additional information, such as trade pamphlets, brochures or information from the applicant's website, or to reword the specification to clarify the exact nature of the claimed goods and/or services. If goods or services applied for are not found in the NICE classification, and the picklist or advice from the Classification Subject Matter Experts has placed them in a different class. The applicant should be asked either to delete the misclassified item, or to pay an additional fee to add the correct class and transfer the item to that class. If the specification uses terms not allowed for under the regulations. An example would be a claim for all goods or all other goods (reg 4.4(2)) or a similar claim such as all products. The applicant should initially be asked to delete the prohibited terms and limit their claim to the items already specified. However, should the applicant wish to replace the prohibited term with a reasonable list of goods that do not increase the scope of the claim, they may do so. If the item appears in the List of terms too broad for classification."
+      "text": "In general, classification matters should only be raised in a first report in the following circumstances: If the specification includes a claim for goods or services that clearly do not fall in the class applied for, and instead may fall in another class or classes. An example would be a claim for detergents for medical purposes made in class 10, when such goods are classified in class 5. The applicant should be asked to delete the misclassified item, OR to pay an additional fee, add the correct class and transfer the item to that class. If the specification is unclear to the extent that it can't be understood without further information being supplied. An example would be a complex claim using technical terms not found in standard references, a claim with unclear punctuation, or an imprecise claim where the nature of the claimed goods and/or services is difficult to determine. The applicant should be asked to supply additional information, such as trade pamphlets, brochures or information from the applicant's website, or to reword the specification to clarify the exact nature of the claimed goods and/or services. If the specification uses the terms ‘all goods’, ‘all services’, ‘all other goods’, or ‘all other services’ which are not allowed under reg 4.4(2), or expressions with the same effect. In these cases, examiners should not take it on themselves to guess which goods or services may be relevant. If there are other specific claims in the class, the applicant should initially be asked to delete the prohibited terms and limit their claim to the items already specified. However, should the applicant wish to replace the prohibited term with a reasonable list of goods or services that do not increase the scope of the claim, they may do so. If the specification includes registered trade marks. If the term appears in the List of terms too broad for classification (see Annex 13). Where the term contains a term from the List together with additional material, examiners may query the term if the additional material does not substantially limit the scope of the broad term to goods or services classified within the relevant class."
     },
     {
       "blocks": [
@@ -866,7 +905,7 @@
         },
         {
           "kind": "paragraph",
-          "text": "If additional information has been supplied in response to a request made by the Examiner, or in relation to other matters (e.g. additional information provided as part of evidence of use), the following points must be considered before offering to add an extra class or classes, or before responding to a request for an extra class or classes to be added."
+          "text": "If additional information has been supplied in response to a request made by the examiner, or in relation to other matters (e.g. additional information provided as part of evidence of use), it may be appropriate to raise additional issues where it appears from the additional information that the trade mark is intended to be used for goods or services which fall within the scope of the original application, but in a different class or classes to where they were originally claimed. The following points must be considered before offering to add an extra class or classes, or before responding to a request for an extra class or classes to be added."
         },
         {
           "kind": "paragraph",
@@ -885,12 +924,12 @@
         {
           "depth": 1,
           "kind": "list_item",
-          "text": "If information/clarification provided shows that an unqualified claim for a general or generic item such as valves or accessories or information services or for any items marked with an asterisk in NICE (an asterisk marks a generic item for which there are entries in more than one class - see paragraph 5.1.4 of this Part), was intended to cover specific goods or services encompassed by that term but falling in another class(es). In this case a class or classes can be added, and the claim in the original class only needs to be deleted if the information/clarification shows that the trade mark is not being used or is not intended to be used in relation to that class. An item cannot be transferred to another class if its scope is already qualified as falling in the original class, or not being included in other classes. A class or classes can only be added if the necessary fee has been paid. If the additional classes were not included in the Examiners initial RIO Search a further search must be done in relation to the additional classes and those classes associated with them."
+          "text": "If information/clarification provided shows that an unqualified claim was intended to cover specific goods or services encompassed by that term but falling in another class(es). In this case a class or classes can be added, and the claim in the original class only needs to be deleted if the information/clarification shows that the trade mark is not being used or is not intended to be used in relation to that class. An item cannot be transferred to another class if its scope is already qualified as falling in the original class, or not being included in other classes. A class or classes can only be added if the necessary fee has been paid. If the additional classes were not included in the examiner’s initial RIO Search, a further search must be done in relation to the additional classes and those classes associated with them."
         }
       ],
       "cases": [],
       "chunk_ref": "TMM/Part14/4/4/3/2",
-      "content_hash": "sha256:1f654ede724253f28a8de1e7b5f8f766fb6d5a15d012dc9d443b06c8ffcd8565",
+      "content_hash": "sha256:bf70a3c24c5b785f5f2cd4f7c87a779702a5f09a0e5b04c3efbfd8d03e36a6f5",
       "emphasis": [
         {
           "end": 33,
@@ -905,58 +944,40 @@
           "text": "has"
         },
         {
-          "end": 597,
+          "end": 892,
           "kind": "i",
-          "start": 558,
+          "start": 853,
           "text": "a class or classes should only be added"
         },
         {
-          "end": 760,
+          "end": 1055,
           "kind": "i",
-          "start": 724,
+          "start": 1019,
           "text": "not falling in the class applied for"
         },
         {
-          "end": 1003,
+          "end": 1298,
           "kind": "i",
-          "start": 967,
+          "start": 1262,
           "text": "do not fall in the class applied for"
         },
         {
-          "end": 1213,
+          "end": 1508,
           "kind": "i",
-          "start": 1202,
+          "start": 1497,
           "text": "unqualified"
         },
         {
-          "end": 1264,
+          "end": 1621,
           "kind": "i",
-          "start": 1258,
-          "text": "valves"
-        },
-        {
-          "end": 1279,
-          "kind": "i",
-          "start": 1268,
-          "text": "accessories"
-        },
-        {
-          "end": 1303,
-          "kind": "i",
-          "start": 1283,
-          "text": "information services"
-        },
-        {
-          "end": 1581,
-          "kind": "i",
-          "start": 1524,
+          "start": 1564,
           "text": "encompassed by that term but falling in another class(es)"
         },
         {
-          "end": 2239,
+          "end": 2281,
           "kind": "i",
-          "start": 1824,
-          "text": "An item cannot be transferred to another class if its scope is already qualified as falling in the original class, or not being included in other classes. A class or classes can only be added if the necessary fee has been paid. If the additional classes were not included in the Examiners initial RIO Search a further search must be done in relation to the additional classes and those classes associated with them."
+          "start": 1864,
+          "text": "An item cannot be transferred to another class if its scope is already qualified as falling in the original class, or not being included in other classes. A class or classes can only be added if the necessary fee has been paid. If the additional classes were not included in the examiner’s initial RIO Search, a further search must be done in relation to the additional classes and those classes associated with them."
         }
       ],
       "fragment": null,
@@ -979,22 +1000,9 @@
           "source": "emphasis"
         }
       ],
-      "internal_refs": [
-        {
-          "extraction": "href",
-          "mention": "5.1.4",
-          "ref": "TMM/Part14/5"
-        }
-      ],
+      "internal_refs": [],
       "kind": "body",
-      "links": [
-        {
-          "end": 1459,
-          "href": "/trademark/5.-principles-of-classification-and-finding-the-correct-class-for-specific-items",
-          "start": 1454,
-          "text": "5.1.4"
-        }
-      ],
+      "links": [],
       "ordinal": 12,
       "page_ref": "TMM/Part14/4",
       "provisions": [
@@ -1006,7 +1014,7 @@
         }
       ],
       "tables": [],
-      "text": "If additional information has not been supplied by the owner or their agent, classification matters should be treated as for a first report. If additional information has been supplied in response to a request made by the Examiner, or in relation to other matters (e.g. additional information provided as part of evidence of use), the following points must be considered before offering to add an extra class or classes, or before responding to a request for an extra class or classes to be added. In general (subject to any amendment allowable under s65A), a class or classes should only be added to an application in the following circumstances: If the original specification included claims for goods or services clearly not falling in the class applied for and instead clearly falling in another class or classes. In this case a class or classes can be added, and the claim in the original class must be deleted. If clarification of unclear items shows that they do not fall in the class applied for, and instead fall in another class or classes. In this case a class or classes can be added, and the claim in the original class must be deleted. If information/clarification provided shows that an unqualified claim for a general or generic item such as valves or accessories or information services or for any items marked with an asterisk in NICE (an asterisk marks a generic item for which there are entries in more than one class - see paragraph 5.1.4 of this Part), was intended to cover specific goods or services encompassed by that term but falling in another class(es). In this case a class or classes can be added, and the claim in the original class only needs to be deleted if the information/clarification shows that the trade mark is not being used or is not intended to be used in relation to that class. An item cannot be transferred to another class if its scope is already qualified as falling in the original class, or not being included in other classes. A class or classes can only be added if the necessary fee has been paid. If the additional classes were not included in the Examiners initial RIO Search a further search must be done in relation to the additional classes and those classes associated with them."
+      "text": "If additional information has not been supplied by the owner or their agent, classification matters should be treated as for a first report. If additional information has been supplied in response to a request made by the examiner, or in relation to other matters (e.g. additional information provided as part of evidence of use), it may be appropriate to raise additional issues where it appears from the additional information that the trade mark is intended to be used for goods or services which fall within the scope of the original application, but in a different class or classes to where they were originally claimed. The following points must be considered before offering to add an extra class or classes, or before responding to a request for an extra class or classes to be added. In general (subject to any amendment allowable under s65A), a class or classes should only be added to an application in the following circumstances: If the original specification included claims for goods or services clearly not falling in the class applied for and instead clearly falling in another class or classes. In this case a class or classes can be added, and the claim in the original class must be deleted. If clarification of unclear items shows that they do not fall in the class applied for, and instead fall in another class or classes. In this case a class or classes can be added, and the claim in the original class must be deleted. If information/clarification provided shows that an unqualified claim was intended to cover specific goods or services encompassed by that term but falling in another class(es). In this case a class or classes can be added, and the claim in the original class only needs to be deleted if the information/clarification shows that the trade mark is not being used or is not intended to be used in relation to that class. An item cannot be transferred to another class if its scope is already qualified as falling in the original class, or not being included in other classes. A class or classes can only be added if the necessary fee has been paid. If the additional classes were not included in the examiner’s initial RIO Search, a further search must be done in relation to the additional classes and those classes associated with them."
     },
     {
       "blocks": [
@@ -1027,7 +1035,7 @@
         {
           "depth": 1,
           "kind": "list_item",
-          "text": "Is it clear from the NICE classification list or the picklist which class or classes the goods and/or services fall into? - see section 5."
+          "text": "Is it clear from the Nice Classification or the picklist which class or classes the goods and/or services fall into? - see section 5."
         },
         {
           "depth": 1,
@@ -1047,7 +1055,7 @@
         {
           "depth": 1,
           "kind": "list_item",
-          "text": "Would a proposed amendment widen the scope of the specification as filed? If so it will not be allowed under section 65 - see paragraph 4.8."
+          "text": "Would a proposed amendment widen the scope of the specification as filed? If so, it will not be allowed under section 65 - see paragraph 4.8."
         },
         {
           "depth": 1,
@@ -1057,8 +1065,14 @@
       ],
       "cases": [],
       "chunk_ref": "TMM/Part14/4/4/4",
-      "content_hash": "sha256:02866228a69edc84b626eeaaa1eddc7a7b2e1b384b4aa853953634ea8a05ce0a",
+      "content_hash": "sha256:cbadba4efbda72d67e1595206db702a55bb6b501105a59be85ffb7bcc117d9e6",
       "emphasis": [
+        {
+          "end": 126,
+          "kind": "u",
+          "start": 123,
+          "text": "4.3"
+        },
         {
           "end": 253,
           "kind": "i",
@@ -1076,6 +1090,12 @@
           "kind": "strong",
           "start": 253,
           "text": "?"
+        },
+        {
+          "end": 274,
+          "kind": "u",
+          "start": 271,
+          "text": "4.5"
         },
         {
           "end": 338,
@@ -1096,100 +1116,148 @@
           "text": "?"
         },
         {
-          "end": 658,
+          "end": 495,
+          "kind": "u",
+          "start": 492,
+          "text": "4.6"
+        },
+        {
+          "end": 653,
           "kind": "i",
-          "start": 636,
+          "start": 631,
           "text": "which class or classes"
         },
         {
-          "end": 658,
+          "end": 653,
           "kind": "strong",
-          "start": 636,
+          "start": 631,
           "text": "which class or classes"
         },
         {
-          "end": 807,
+          "end": 706,
+          "kind": "u",
+          "start": 705,
+          "text": "5"
+        },
+        {
+          "end": 802,
           "kind": "i",
-          "start": 742,
+          "start": 737,
           "text": "goods and/or services not included in the class or classes listed"
         },
         {
-          "end": 807,
+          "end": 802,
           "kind": "strong",
-          "start": 742,
+          "start": 737,
           "text": "goods and/or services not included in the class or classes listed"
         },
         {
-          "end": 926,
+          "end": 843,
+          "kind": "u",
+          "start": 840,
+          "text": "4.8"
+        },
+        {
+          "end": 854,
+          "kind": "u",
+          "start": 848,
+          "text": "4.10.2"
+        },
+        {
+          "end": 921,
           "kind": "i",
-          "start": 880,
+          "start": 875,
           "text": "transfer goods and/or services between classes"
         },
         {
-          "end": 926,
+          "end": 921,
           "kind": "strong",
-          "start": 880,
+          "start": 875,
           "text": "transfer goods and/or services between classes"
         },
         {
-          "end": 1026,
+          "end": 942,
+          "kind": "u",
+          "start": 939,
+          "text": "4.9"
+        },
+        {
+          "end": 1021,
           "kind": "i",
-          "start": 997,
+          "start": 992,
           "text": "add an extra class or classes"
         },
         {
-          "end": 1026,
+          "end": 1021,
           "kind": "strong",
-          "start": 997,
+          "start": 992,
           "text": "add an extra class or classes"
         },
         {
-          "end": 1112,
+          "end": 1042,
+          "kind": "u",
+          "start": 1039,
+          "text": "4.8"
+        },
+        {
+          "end": 1107,
           "kind": "i",
-          "start": 1076,
+          "start": 1071,
           "text": "widen the scope of the specification"
         },
         {
-          "end": 1112,
+          "end": 1107,
           "kind": "strong",
-          "start": 1076,
+          "start": 1071,
           "text": "widen the scope of the specification"
         },
         {
-          "end": 1151,
+          "end": 1147,
           "kind": "i",
-          "start": 1129,
+          "start": 1125,
           "text": "it will not be allowed"
         },
         {
-          "end": 1151,
+          "end": 1147,
           "kind": "strong",
-          "start": 1129,
+          "start": 1125,
           "text": "it will not be allowed"
         },
         {
-          "end": 1168,
+          "end": 1164,
           "kind": "i",
-          "start": 1152,
+          "start": 1148,
           "text": "under section 65"
         },
         {
-          "end": 1168,
+          "end": 1164,
           "kind": "strong",
-          "start": 1152,
+          "start": 1148,
           "text": "under section 65"
         },
         {
-          "end": 1246,
+          "end": 1184,
+          "kind": "u",
+          "start": 1181,
+          "text": "4.8"
+        },
+        {
+          "end": 1242,
           "kind": "i",
-          "start": 1222,
+          "start": 1218,
           "text": "correct class or classes"
         },
         {
-          "end": 1246,
+          "end": 1242,
           "kind": "strong",
-          "start": 1222,
+          "start": 1218,
           "text": "correct class or classes"
+        },
+        {
+          "end": 1266,
+          "kind": "u",
+          "start": 1260,
+          "text": "4.10.1"
         }
       ],
       "fragment": null,
@@ -1244,45 +1312,45 @@
           "text": "4.6"
         },
         {
-          "end": 711,
+          "end": 706,
           "href": "/trademark/5.-principles-of-classification-and-finding-the-correct-class-for-specific-items",
-          "start": 710,
+          "start": 705,
           "text": "5"
         },
         {
-          "end": 848,
+          "end": 843,
           "href": "/trademark/4.-classification-procedures-in-examination#4.8-adding-a-class-or-classes-to-an-application",
-          "start": 845,
+          "start": 840,
           "text": "4.8"
         },
         {
-          "end": 859,
+          "end": 854,
           "href": "/trademark/4.-classification-procedures-in-examination#4.10-amendment-of-a-class-incorrectly-nominated-in-the-specification",
-          "start": 853,
+          "start": 848,
           "text": "4.10.2"
         },
         {
-          "end": 947,
+          "end": 942,
           "href": "/trademark/4.-classification-procedures-in-examination#4.9-transfer-of-goods-and-services-where-an-application-covers-more-than-one-class",
-          "start": 944,
+          "start": 939,
           "text": "4.9"
         },
         {
-          "end": 1047,
+          "end": 1042,
           "href": "/trademark/4.-classification-procedures-in-examination#4.8-adding-a-class-or-classes-to-an-application",
-          "start": 1044,
+          "start": 1039,
           "text": "4.8"
         },
         {
-          "end": 1188,
+          "end": 1184,
           "href": "/trademark/4.-classification-procedures-in-examination#4.8-adding-a-class-or-classes-to-an-application",
-          "start": 1185,
+          "start": 1181,
           "text": "4.8"
         },
         {
-          "end": 1270,
+          "end": 1266,
           "href": "/trademark/4.-classification-procedures-in-examination#4.10-amendment-of-a-class-incorrectly-nominated-in-the-specification",
-          "start": 1264,
+          "start": 1260,
           "text": "4.10.1"
         }
       ],
@@ -1303,13 +1371,13 @@
         }
       ],
       "tables": [],
-      "text": "The following questions need to be considered in assessing classification. Some should be considered in light of paragraph 4.3. All are amplified in succeeding paragraphs: In multi-class applications are the goods and/or services grouped by class number? - see paragraph 4.5. Is it clear what the applicant's proposed specification covers? If it is not, and if the specification is not based on a general or generic term, the applicant will have to be asked for clarification - see paragraph 4.6. An extra class or classes should not be offered at the time of this request. Is it clear from the NICE classification list or the picklist which class or classes the goods and/or services fall into? - see section 5. Does the specification claim goods and/or services not included in the class or classes listed on the application? - see paragraphs 4.8 and 4.10.2. Is it necessary to transfer goods and/or services between classes? - see paragraph 4.9. Has a request been made, or is there a need, to add an extra class or classes? - see paragraph 4.8. Would a proposed amendment widen the scope of the specification as filed? If so it will not be allowed under section 65 - see paragraph 4.8. Is the application filed in the correct class or classes? - see paragraph 4.10.1."
+      "text": "The following questions need to be considered in assessing classification. Some should be considered in light of paragraph 4.3. All are amplified in succeeding paragraphs: In multi-class applications are the goods and/or services grouped by class number? - see paragraph 4.5. Is it clear what the applicant's proposed specification covers? If it is not, and if the specification is not based on a general or generic term, the applicant will have to be asked for clarification - see paragraph 4.6. An extra class or classes should not be offered at the time of this request. Is it clear from the Nice Classification or the picklist which class or classes the goods and/or services fall into? - see section 5. Does the specification claim goods and/or services not included in the class or classes listed on the application? - see paragraphs 4.8 and 4.10.2. Is it necessary to transfer goods and/or services between classes? - see paragraph 4.9. Has a request been made, or is there a need, to add an extra class or classes? - see paragraph 4.8. Would a proposed amendment widen the scope of the specification as filed? If so, it will not be allowed under section 65 - see paragraph 4.8. Is the application filed in the correct class or classes? - see paragraph 4.10.1."
     },
     {
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "According to section 27(5) of the Act, an application may be made in more than one class. Such applications are commonly referred to as multi-class applications although this is not a term used in the legislation. Regulation 4.4 prescribes the manner in which the specification of goods and/or services in a multi-class application should be set out:"
+          "text": "Regulation 4.4 prescribes the manner in which the specification of goods and/or services should be set out:"
         },
         {
           "depth": 1,
@@ -1332,7 +1400,7 @@
         },
         {
           "kind": "paragraph",
-          "text": "An additional RIO Search based on the new class(es) and associated classes must be done if those classes were not included in the Examiner's original search."
+          "text": "The Register search strategy should include any additional classes that could be added due to misclassified claims. An additional RIO Search based on the new class(es) and associated classes must be done if those classes were not included in the examiner's original search."
         },
         {
           "depth": 1,
@@ -1342,13 +1410,49 @@
       ],
       "cases": [],
       "chunk_ref": "TMM/Part14/4/4/5/1",
-      "content_hash": "sha256:3cb0ff9a89529fe5e28d071b16dd939d19c048bb007c0ab363cc4921d9bf6acc",
+      "content_hash": "sha256:abac2d9f5017fd99fe2fd4a85988436fc78848008ad6fc858ff98cbcf2fab9d3",
       "emphasis": [
         {
-          "end": 1241,
+          "end": 14,
+          "kind": "u",
+          "start": 0,
+          "text": "Regulation 4.4"
+        },
+        {
+          "end": 192,
+          "kind": "u",
+          "start": 182,
+          "text": "reg 4.4(3)"
+        },
+        {
+          "end": 256,
+          "kind": "u",
+          "start": 246,
+          "text": "reg 4.4(4)"
+        },
+        {
+          "end": 337,
+          "kind": "u",
+          "start": 327,
+          "text": "reg 4.4(5)"
+        },
+        {
+          "end": 838,
+          "kind": "u",
+          "start": 828,
+          "text": "Schedule 9"
+        },
+        {
+          "end": 1114,
           "kind": "i",
-          "start": 1084,
-          "text": "An additional RIO Search based on the new class(es) and associated classes must be done if those classes were not included in the Examiner's original search."
+          "start": 841,
+          "text": "The Register search strategy should include any additional classes that could be added due to misclassified claims. An additional RIO Search based on the new class(es) and associated classes must be done if those classes were not included in the examiner's original search."
+        },
+        {
+          "end": 1192,
+          "kind": "u",
+          "start": 1159,
+          "text": "5.3 Problems with a specification"
         }
       ],
       "fragment": null,
@@ -1381,56 +1485,45 @@
       "kind": "body",
       "links": [
         {
-          "end": 37,
-          "href": "https://austlii.edu.au/cgi-bin/viewdb/au/legis/cth/consol_act/tma1995121/s27.html",
-          "start": 13,
-          "text": "section 27(5) of the Act"
-        },
-        {
-          "end": 228,
+          "end": 14,
           "href": "http://www.austlii.edu.au/cgi-bin/viewdb/au/legis/cth/consol_reg/tmr1995230/s4.4.html",
-          "start": 214,
+          "start": 0,
           "text": "Regulation 4.4"
         },
         {
-          "end": 435,
+          "end": 192,
           "href": "http://www.austlii.edu.au/cgi-bin/viewdb/au/legis/cth/consol_reg/tmr1995230/s4.4.html",
-          "start": 425,
+          "start": 182,
           "text": "reg 4.4(3)"
         },
         {
-          "end": 499,
+          "end": 256,
           "href": "http://www.austlii.edu.au/cgi-bin/viewdb/au/legis/cth/consol_reg/tmr1995230/s4.4.html",
-          "start": 489,
+          "start": 246,
           "text": "reg 4.4(4)"
         },
         {
-          "end": 580,
+          "end": 337,
           "href": "http://www.austlii.edu.au/cgi-bin/viewdb/au/legis/cth/consol_reg/tmr1995230/s4.4.html",
-          "start": 570,
+          "start": 327,
           "text": "reg 4.4(5)"
         },
         {
-          "end": 1081,
+          "end": 838,
           "href": "http://www.timebase.com.au/IPAust/index.cfm?id=tmreg:sch9",
-          "start": 1071,
+          "start": 828,
           "text": "Schedule 9"
         },
         {
-          "end": 1319,
+          "end": 1192,
           "href": "/trademark/5.-principles-of-classification-and-finding-the-correct-class-for-specific-items#5.2-classification-of-some-specific-goods-and-services",
-          "start": 1286,
+          "start": 1159,
           "text": "5.3 Problems with a specification"
         }
       ],
       "ordinal": 14,
       "page_ref": "TMM/Part14/4",
       "provisions": [
-        {
-          "extraction": "href",
-          "id": "TMA1995/s27(5)",
-          "mention": "section 27(5) of the Act"
-        },
         {
           "extraction": "href",
           "id": "TMR1995/r4.4",
@@ -1458,24 +1551,30 @@
         }
       ],
       "tables": [],
-      "text": "According to section 27(5) of the Act, an application may be made in more than one class. Such applications are commonly referred to as multi-class applications although this is not a term used in the legislation. Regulation 4.4 prescribes the manner in which the specification of goods and/or services in a multi-class application should be set out: the goods and services must be grouped together according to their class (reg 4.4(3)); the class number must be nominated for each group (reg 4.4(4)), and; the groups must be listed in the order of their class numbers (reg 4.4(5)). Where the specified goods and/or services are not in line with the class number or numbers in which they are filed, it is possible to transfer them to the correct class number if this class also appears on the application. If misclassified goods or services cannot be transferred in this way, the applicant must either delete them from the application or add an extra class or classes to the application, subject to payment of the appropriate fee for each additional class (fee item 4 of Schedule 9). An additional RIO Search based on the new class(es) and associated classes must be done if those classes were not included in the Examiner's original search. Part 10 Details of Formality Requirements - 5.3 Problems with a specification"
+      "text": "Regulation 4.4 prescribes the manner in which the specification of goods and/or services should be set out: the goods and services must be grouped together according to their class (reg 4.4(3)); the class number must be nominated for each group (reg 4.4(4)), and; the groups must be listed in the order of their class numbers (reg 4.4(5)). Where the specified goods and/or services are not in line with the class number or numbers in which they are filed, it is possible to transfer them to the correct class number if this class also appears on the application. If misclassified goods or services cannot be transferred in this way, the applicant must either delete them from the application or add an extra class or classes to the application, subject to payment of the appropriate fee for each additional class (fee item 4 of Schedule 9). The Register search strategy should include any additional classes that could be added due to misclassified claims. An additional RIO Search based on the new class(es) and associated classes must be done if those classes were not included in the examiner's original search. Part 10 Details of Formality Requirements - 5.3 Problems with a specification"
     },
     {
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "If an item can fall in more than one class it may be nominated in more than one class in a multi-class application. However if only one class is nominated for such an item, this matter should only be raised with the applicant if the item is too vague or unclear to be interpreted, or if it appears on the List of Terms Too Broad for Classification. The application will be treated at the first report stage as only covering the goods or services which fall in that particular class. (See paragraph 4.7.2.)"
+          "text": "If an item can fall in more than one class it may be nominated in more than one class in a multi-class application if limited appropriately. However if only one class is nominated for such an item, this matter should only be raised with the applicant if the item is too vague or unclear to be interpreted, or if it appears on the List of terms too broad for classification. If it is not being queried, the application will generally be treated at the first report stage as only covering the goods or services which fall in that particular class. (See paragraph 4.7.2.)"
         }
       ],
       "cases": [],
       "chunk_ref": "TMM/Part14/4/4/5/2",
-      "content_hash": "sha256:d000cd0f2c60fec7f43ad0a6791ceb6c753cf26137a721609414b179b4ee70f5",
+      "content_hash": "sha256:9c03ba9290cf40907b097771651605cd3dc1aa663da104968e1a61f840314c76",
       "emphasis": [
         {
-          "end": 482,
+          "end": 545,
           "kind": "i",
-          "start": 116,
-          "text": "However if only one class is nominated for such an item, this matter should only be raised with the applicant if the item is too vague or unclear to be interpreted, or if it appears on the List of Terms Too Broad for Classification. The application will be treated at the first report stage as only covering the goods or services which fall in that particular class."
+          "start": 374,
+          "text": "If it is not being queried, the application will generally be treated at the first report stage as only covering the goods or services which fall in that particular class."
+        },
+        {
+          "end": 568,
+          "kind": "u",
+          "start": 547,
+          "text": "See paragraph 4.7.2.)"
         }
       ],
       "fragment": null,
@@ -1498,38 +1597,25 @@
           "source": "emphasis"
         }
       ],
-      "internal_refs": [
-        {
-          "extraction": "href",
-          "mention": "See paragraph 4.7.2",
-          "ref": "TMM/Part14/4/4/7"
-        }
-      ],
+      "internal_refs": [],
       "kind": "body",
-      "links": [
-        {
-          "end": 503,
-          "href": "/trademark/4.-classification-procedures-in-examination#4.7-goods-or-services-incorrectly-classified-by-the-applicant",
-          "start": 484,
-          "text": "See paragraph 4.7.2"
-        }
-      ],
+      "links": [],
       "ordinal": 15,
       "page_ref": "TMM/Part14/4",
       "provisions": [],
       "tables": [],
-      "text": "If an item can fall in more than one class it may be nominated in more than one class in a multi-class application. However if only one class is nominated for such an item, this matter should only be raised with the applicant if the item is too vague or unclear to be interpreted, or if it appears on the List of Terms Too Broad for Classification. The application will be treated at the first report stage as only covering the goods or services which fall in that particular class. (See paragraph 4.7.2.)"
+      "text": "If an item can fall in more than one class it may be nominated in more than one class in a multi-class application if limited appropriately. However if only one class is nominated for such an item, this matter should only be raised with the applicant if the item is too vague or unclear to be interpreted, or if it appears on the List of terms too broad for classification. If it is not being queried, the application will generally be treated at the first report stage as only covering the goods or services which fall in that particular class. (See paragraph 4.7.2.)"
     },
     {
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "All terms used to specify the goods and/or services for which registration is sought must be clear and easily understood. Terms found in the NICE classification or the picklist (reg 4.4(6)) will be accepted without question. Other terms are acceptable if they can be found in mainstream or specialist dictionaries, or are easily understood terms common to particular trades."
+          "text": "All terms used to specify the goods and/or services for which registration is sought must be clear and easily understood. Terms found in the the picklist (which incorporates the Nice Classification) at the time of filing will be accepted without question. Other terms are generally acceptable if they can be found in mainstream or specialist dictionaries, or are easily understood terms common to particular trades."
         }
       ],
       "cases": [],
       "chunk_ref": "TMM/Part14/4/4/6/1",
-      "content_hash": "sha256:9da494baf692bef99d7e43b21d2432a89f887af2639c35bbd3857ae33a4cc61a",
+      "content_hash": "sha256:ac948a0ce66d6d9c3ebf9f2d82d6a87c551add057a644d7a3661f38825a6f957",
       "emphasis": [],
       "fragment": null,
       "heading_path": [
@@ -1553,36 +1639,23 @@
       ],
       "internal_refs": [],
       "kind": "body",
-      "links": [
-        {
-          "end": 188,
-          "href": "http://www.timebase.com.au/IPAust/index.cfm?id=tmreg:4.4",
-          "start": 178,
-          "text": "reg 4.4(6)"
-        }
-      ],
+      "links": [],
       "ordinal": 16,
       "page_ref": "TMM/Part14/4",
-      "provisions": [
-        {
-          "extraction": "href",
-          "id": "TMR1995/r4.4(6)",
-          "mention": "reg 4.4(6)"
-        }
-      ],
+      "provisions": [],
       "tables": [],
-      "text": "All terms used to specify the goods and/or services for which registration is sought must be clear and easily understood. Terms found in the NICE classification or the picklist (reg 4.4(6)) will be accepted without question. Other terms are acceptable if they can be found in mainstream or specialist dictionaries, or are easily understood terms common to particular trades."
+      "text": "All terms used to specify the goods and/or services for which registration is sought must be clear and easily understood. Terms found in the the picklist (which incorporates the Nice Classification) at the time of filing will be accepted without question. Other terms are generally acceptable if they can be found in mainstream or specialist dictionaries, or are easily understood terms common to particular trades."
     },
     {
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "If part or all of the specification is vague or unclear to the extent that it cannot be classified, the Examiner should request further information from the applicant. It should not be suggested to the applicant at this stage that they may be able to add a class or classes. The request should be for further information in the form of information from the applicant's website, or trade brochures or pamphlets published by the applicant, which are directly relevant to the application (reg 4.4(7)). While specifications should name the goods and/or services, the generic description of a range of goods falling in the class may be used if the applicant uses or intends to use the trade mark on that range of goods. For example industrial chemicals, substances for laundry use and computer hardware are all adequate descriptions for goods in classes 1, 3, and 9 respectively. Section 5 of this Part explains the principles applied in determining the classification of specific goods or services, and section 6 deals with wording used in specifications."
+          "text": "If part or all of the specification is vague or unclear to the extent that it cannot be classified, the examiner should request further information from the applicant. The request should be for further information in the form of information from the applicant's website, or trade brochures or pamphlets published by the applicant, which are directly relevant to the application (reg 4.4(7)). The examiner may give examples or general information about where the relevant goods or services might be classified, but should be cautious about suggesting specific amendments where it is uncertain what the applicant’s goods or services of interest are. While specifications should name the goods and/or services, the generic description of a range of goods falling in the class may be used if the applicant uses or intends to use the trade mark on that range of goods. For example, industrial chemicals, substances for laundry use and computer hardware are all adequate descriptions for goods in classes 1, 3, and 9 respectively. Section 5 of this Part explains the principles applied in determining the classification of specific goods or services, and section 6 deals with wording used in specifications."
         }
       ],
       "cases": [],
       "chunk_ref": "TMM/Part14/4/4/6/2",
-      "content_hash": "sha256:6d25090728a020c3b0aa4464132362390a12b8e7738dfa66f9a04ad6a29c85cb",
+      "content_hash": "sha256:615f26bbbb23020e5b76eacbf8b26d83755976ae5af805ae30e79916ba389fd6",
       "emphasis": [
         {
           "end": 98,
@@ -1603,34 +1676,40 @@
           "text": ","
         },
         {
-          "end": 181,
-          "kind": "i",
-          "start": 178,
-          "text": "not"
+          "end": 391,
+          "kind": "u",
+          "start": 379,
+          "text": "reg 4.4(7))."
         },
         {
-          "end": 181,
-          "kind": "strong",
-          "start": 178,
-          "text": "not"
-        },
-        {
-          "end": 747,
+          "end": 897,
           "kind": "i",
-          "start": 727,
+          "start": 877,
           "text": "industrial chemicals"
         },
         {
-          "end": 775,
+          "end": 925,
           "kind": "i",
-          "start": 749,
+          "start": 899,
           "text": "substances for laundry use"
         },
         {
-          "end": 797,
+          "end": 947,
           "kind": "i",
-          "start": 780,
+          "start": 930,
           "text": "computer hardware"
+        },
+        {
+          "end": 1082,
+          "kind": "u",
+          "start": 1025,
+          "text": "Section 5 of this Part explains the principles applied in"
+        },
+        {
+          "end": 1201,
+          "kind": "u",
+          "start": 1149,
+          "text": "section 6 deals with wording used in specifications."
         }
       ],
       "fragment": null,
@@ -1655,26 +1734,7 @@
       ],
       "internal_refs": [],
       "kind": "body",
-      "links": [
-        {
-          "end": 496,
-          "href": "http://www.austlii.edu.au/cgi-bin/viewdb/au/legis/cth/consol_reg/tmr1995230/s4.4.html",
-          "start": 486,
-          "text": "reg 4.4(7)"
-        },
-        {
-          "end": 884,
-          "href": "https://austlii.edu.au/cgi-bin/viewdb/au/legis/cth/consol_act/tma1995121/",
-          "start": 875,
-          "text": "Section 5"
-        },
-        {
-          "end": 1008,
-          "href": "https://austlii.edu.au/cgi-bin/viewdb/au/legis/cth/consol_act/tma1995121/",
-          "start": 999,
-          "text": "section 6"
-        }
-      ],
+      "links": [],
       "ordinal": 17,
       "page_ref": "TMM/Part14/4",
       "provisions": [
@@ -1691,19 +1751,20 @@
           "mention": "section 6"
         },
         {
-          "extraction": "href",
+          "certainty": "default",
+          "extraction": "regex",
           "id": "TMR1995/r4.4(7)",
           "mention": "reg 4.4(7)"
         }
       ],
       "tables": [],
-      "text": "If part or all of the specification is vague or unclear to the extent that it cannot be classified, the Examiner should request further information from the applicant. It should not be suggested to the applicant at this stage that they may be able to add a class or classes. The request should be for further information in the form of information from the applicant's website, or trade brochures or pamphlets published by the applicant, which are directly relevant to the application (reg 4.4(7)). While specifications should name the goods and/or services, the generic description of a range of goods falling in the class may be used if the applicant uses or intends to use the trade mark on that range of goods. For example industrial chemicals, substances for laundry use and computer hardware are all adequate descriptions for goods in classes 1, 3, and 9 respectively. Section 5 of this Part explains the principles applied in determining the classification of specific goods or services, and section 6 deals with wording used in specifications."
+      "text": "If part or all of the specification is vague or unclear to the extent that it cannot be classified, the examiner should request further information from the applicant. The request should be for further information in the form of information from the applicant's website, or trade brochures or pamphlets published by the applicant, which are directly relevant to the application (reg 4.4(7)). The examiner may give examples or general information about where the relevant goods or services might be classified, but should be cautious about suggesting specific amendments where it is uncertain what the applicant’s goods or services of interest are. While specifications should name the goods and/or services, the generic description of a range of goods falling in the class may be used if the applicant uses or intends to use the trade mark on that range of goods. For example, industrial chemicals, substances for laundry use and computer hardware are all adequate descriptions for goods in classes 1, 3, and 9 respectively. Section 5 of this Part explains the principles applied in determining the classification of specific goods or services, and section 6 deals with wording used in specifications."
     },
     {
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Incorrect classification exists when an item of goods or services included in a specification falls totally in a class other than the one nominated in the application. In such instances, the initial search for conflicting trade marks should be based on the class(es) in which the goods and/or services actually fall, and not just on the class(es) in which the application has been made."
+          "text": "Incorrect classification is when a claim falls totally in a class other than the one nominated in the application. In such instances, the initial search for conflicting trade marks should be based on the class(es) in which the goods and/or services actually fall, and not just on the class(es) in which the application has been made."
         },
         {
           "kind": "paragraph",
@@ -1727,24 +1788,24 @@
       ],
       "cases": [],
       "chunk_ref": "TMM/Part14/4/4/7",
-      "content_hash": "sha256:951ec1694c0f13e8846ff51627ec39aca2c95713affb428ea981c63847a52ce4",
+      "content_hash": "sha256:89899b2742ca5da6f502a5030ef8c4f7d50723be32a1aae7cc6e0482d27421aa",
       "emphasis": [
         {
-          "end": 107,
+          "end": 54,
           "kind": "i",
-          "start": 100,
+          "start": 47,
           "text": "totally"
         },
         {
-          "end": 107,
+          "end": 54,
           "kind": "strong",
-          "start": 100,
+          "start": 47,
           "text": "totally"
         },
         {
-          "end": 315,
+          "end": 262,
           "kind": "i",
-          "start": 302,
+          "start": 249,
           "text": "actually fall"
         }
       ],
@@ -1769,7 +1830,7 @@
       "page_ref": "TMM/Part14/4",
       "provisions": [],
       "tables": [],
-      "text": "Incorrect classification exists when an item of goods or services included in a specification falls totally in a class other than the one nominated in the application. In such instances, the initial search for conflicting trade marks should be based on the class(es) in which the goods and/or services actually fall, and not just on the class(es) in which the application has been made. Action to correct incorrect classification will depend on the particular circumstances. Options include: the deletion of the incorrectly classified item(s); the transfer of the misclassified item(s) to the appropriate class(es) if they exist on a multi-class application, or; the addition of a further class or classes to which the misclassified item(s) can be transferred, in which case the appropriate fee must be paid before the class(es) can be added."
+      "text": "Incorrect classification is when a claim falls totally in a class other than the one nominated in the application. In such instances, the initial search for conflicting trade marks should be based on the class(es) in which the goods and/or services actually fall, and not just on the class(es) in which the application has been made. Action to correct incorrect classification will depend on the particular circumstances. Options include: the deletion of the incorrectly classified item(s); the transfer of the misclassified item(s) to the appropriate class(es) if they exist on a multi-class application, or; the addition of a further class or classes to which the misclassified item(s) can be transferred, in which case the appropriate fee must be paid before the class(es) can be added."
     },
     {
       "blocks": [
@@ -1783,12 +1844,12 @@
         },
         {
           "kind": "paragraph",
-          "text": "The Examiner should inform the applicant in the first report that booking of accommodation for travellers is classified in class 43, not class 39. The applicant should then be offered the option of paying an additional fee and adding class 43 to cover this particular service, or deleting the misclassified service from the application. See paragraph 4.8 for further details regarding when classes may and may not be added to an application."
+          "text": "The examiner should inform the applicant in the first report that booking of accommodation for travellers is classified in class 43, not class 39. The applicant should then be offered the option of paying an additional fee and adding class 43 to cover this particular service, or deleting the misclassified service from the application. See paragraph 4.8 for further details regarding when classes may and may not be added to an application."
         }
       ],
       "cases": [],
       "chunk_ref": "TMM/Part14/4/4/7/1",
-      "content_hash": "sha256:47a2b79345aa8773cec681a7e791079555c0573da3e763a5a8bd52d9358968ca",
+      "content_hash": "sha256:0b56c22a5bc78fa82e73582645c72dc4b0262b6685de54fd353f6bba1a26f900",
       "emphasis": [
         {
           "end": 233,
@@ -1854,13 +1915,13 @@
       "page_ref": "TMM/Part14/4",
       "provisions": [],
       "tables": [],
-      "text": "An example of where a class may be added (or an item transferred in a multi-class application) would be where the applicant has specified, in class 39: Arranging of travel; providing car hire; booking of accommodation for travellers. The Examiner should inform the applicant in the first report that booking of accommodation for travellers is classified in class 43, not class 39. The applicant should then be offered the option of paying an additional fee and adding class 43 to cover this particular service, or deleting the misclassified service from the application. See paragraph 4.8 for further details regarding when classes may and may not be added to an application."
+      "text": "An example of where a class may be added (or an item transferred in a multi-class application) would be where the applicant has specified, in class 39: Arranging of travel; providing car hire; booking of accommodation for travellers. The examiner should inform the applicant in the first report that booking of accommodation for travellers is classified in class 43, not class 39. The applicant should then be offered the option of paying an additional fee and adding class 43 to cover this particular service, or deleting the misclassified service from the application. See paragraph 4.8 for further details regarding when classes may and may not be added to an application."
     },
     {
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "In the case of applications where the goods and/or services are correctly classified but could also fall in classes not included in the application, these items should be queried only if they appear in the List of terms too broad for classification."
+          "text": "In the case of broad but clear claims for goods and/or services which can fall within the class they are claimed in, but could also fall in other classes, these claims should be queried only if they appear in the List of Terms Too Broad for Classification."
         },
         {
           "kind": "paragraph",
@@ -1868,11 +1929,15 @@
         },
         {
           "kind": "paragraph",
-          "text": "List of terms too broad for classification"
+          "text": "For example, a broad claim for magazines is acceptable in class 16, even though electronic magazines are classified in class 9 and magazines for firearms are classified in class 13."
         },
         {
           "kind": "paragraph",
-          "text": "The List of terms too broad for classification is a predefined list of common terms that are broad in nature and could be correctly classified in several different classes."
+          "text": "List of Terms Too Broad for Classification"
+        },
+        {
+          "kind": "paragraph",
+          "text": "The List of Terms Too Broad for Classification is a predefined list of common terms that are broad in nature and could be correctly classified in several different classes."
         },
         {
           "kind": "paragraph",
@@ -1881,12 +1946,17 @@
         {
           "depth": 1,
           "kind": "list_item",
-          "text": "better define the scope of protection of a trade mark’s goods or services,"
+          "text": "ensure goods are grouped according to the appropriate classes for the purposes of reg 4.4(3)"
         },
         {
           "depth": 1,
           "kind": "list_item",
-          "text": "prevent cluttering on the register, reducing barriers for new entrants,"
+          "text": "better define the scope of protection of a trade mark’s goods or services"
+        },
+        {
+          "depth": 1,
+          "kind": "list_item",
+          "text": "prevent cluttering on the register, reducing barriers for new entrants"
         },
         {
           "depth": 1,
@@ -1925,65 +1995,57 @@
         {
           "kind": "paragraph",
           "text": "Class 3: Detergents for household cleaning purposes."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Where a term from the list is qualified in some way, it can usually be accepted. The exception is where the additional wording in the claim does not limit the term in any meaningful way. For example, a claim in Class 3 for Detergents, including for cleaning may be queried on the basis that it is essentially a claim for the broad term detergents."
         }
       ],
       "cases": [],
       "chunk_ref": "TMM/Part14/4/4/7/2",
-      "content_hash": "sha256:69291939b3bb557104ea616e1028aec0191a9f724e73fe4063f35401ed5b8769",
+      "content_hash": "sha256:89a975fe5240e3f9949644fc0fba770e81d18229cbc3a640e24beb40d072dd26",
       "emphasis": [
         {
-          "end": 249,
+          "end": 570,
           "kind": "i",
-          "start": 206,
-          "text": "List of terms too broad for classification."
+          "start": 561,
+          "text": "magazines"
         },
         {
-          "end": 565,
+          "end": 630,
           "kind": "i",
-          "start": 523,
-          "text": "List of terms too broad for classification"
+          "start": 610,
+          "text": "electronic magazines"
         },
         {
-          "end": 565,
+          "end": 683,
+          "kind": "i",
+          "start": 661,
+          "text": "magazines for firearms"
+        },
+        {
+          "end": 754,
           "kind": "strong",
-          "start": 523,
-          "text": "List of terms too broad for classification"
+          "start": 712,
+          "text": "List of Terms Too Broad for Classification"
         },
         {
-          "end": 612,
+          "end": 1686,
           "kind": "i",
-          "start": 570,
-          "text": "List of terms too broad for classification"
-        },
-        {
-          "end": 1406,
-          "kind": "i",
-          "start": 1396,
+          "start": 1676,
           "text": "Detergents"
         },
         {
-          "end": 1417,
+          "end": 1991,
           "kind": "i",
-          "start": 1407,
-          "text": "Detergents"
-        },
-        {
-          "end": 1552,
-          "kind": "i",
-          "start": 1542,
-          "text": "detergents"
-        },
-        {
-          "end": 1711,
-          "kind": "i",
-          "start": 1668,
+          "start": 1948,
           "text": "Detergents for household cleaning purposes."
         },
         {
-          "end": 1711,
-          "kind": "strong",
-          "start": 1679,
-          "text": "for household cleaning purposes."
+          "end": 2249,
+          "kind": "i",
+          "start": 2215,
+          "text": "Detergents, including for cleaning"
         }
       ],
       "fragment": null,
@@ -2017,16 +2079,22 @@
           "extraction": "regex",
           "id": "TMA1995/s44",
           "mention": "section 44"
+        },
+        {
+          "certainty": "default",
+          "extraction": "regex",
+          "id": "TMR1995/r4.4(3)",
+          "mention": "reg 4.4(3)"
         }
       ],
       "tables": [],
-      "text": "In the case of applications where the goods and/or services are correctly classified but could also fall in classes not included in the application, these items should be queried only if they appear in the List of terms too broad for classification. If they do not, they should be taken to be correctly classified, and no action should be taken in the first report. It should be assumed, in the absence of any further information, that only the goods and/or services in the nominated class(es) were intended to be covered. List of terms too broad for classification The List of terms too broad for classification is a predefined list of common terms that are broad in nature and could be correctly classified in several different classes. The purpose of this list is to: better define the scope of protection of a trade mark’s goods or services, prevent cluttering on the register, reducing barriers for new entrants, reduce section 44 grounds for rejection based on notional conflicts between specifications align with international practice, reducing irregularities for the benefit of Australian holders seeking international registrations. The applicant will be asked to provide further information if they claim an unqualified term appearing in this list. The examiner will provide more precise terminology for the applicant to consider. For example, if an application is filed for: Class 3: Detergents Detergents appear in classes 1, 3 and 5, and are classified according to purpose. It is not clear which class an unqualified claim for detergents falls in without further information, and it should therefore be queried. A suitable suggestion might be: Class 3: Detergents for household cleaning purposes."
+      "text": "In the case of broad but clear claims for goods and/or services which can fall within the class they are claimed in, but could also fall in other classes, these claims should be queried only if they appear in the List of Terms Too Broad for Classification. If they do not, they should be taken to be correctly classified, and no action should be taken in the first report. It should be assumed, in the absence of any further information, that only the goods and/or services in the nominated class(es) were intended to be covered. For example, a broad claim for magazines is acceptable in class 16, even though electronic magazines are classified in class 9 and magazines for firearms are classified in class 13. List of Terms Too Broad for Classification The List of Terms Too Broad for Classification is a predefined list of common terms that are broad in nature and could be correctly classified in several different classes. The purpose of this list is to: ensure goods are grouped according to the appropriate classes for the purposes of reg 4.4(3) better define the scope of protection of a trade mark’s goods or services prevent cluttering on the register, reducing barriers for new entrants reduce section 44 grounds for rejection based on notional conflicts between specifications align with international practice, reducing irregularities for the benefit of Australian holders seeking international registrations. The applicant will be asked to provide further information if they claim an unqualified term appearing in this list. The examiner will provide more precise terminology for the applicant to consider. For example, if an application is filed for: Class 3: Detergents Detergents appear in classes 1, 3 and 5, and are classified according to purpose. It is not clear which class an unqualified claim for detergents falls in without further information, and it should therefore be queried. A suitable suggestion might be: Class 3: Detergents for household cleaning purposes. Where a term from the list is qualified in some way, it can usually be accepted. The exception is where the additional wording in the claim does not limit the term in any meaningful way. For example, a claim in Class 3 for Detergents, including for cleaning may be queried on the basis that it is essentially a claim for the broad term detergents."
     },
     {
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "As indicated previously it is possible to add a class or classes to cover goods and/or services specified in an application but not in any way covered by the class(es) originally nominated. This is a matter which should be raised in the first report. It is also possible to add a class or classes if the applicant has supplied, at a later stage of examination, further information on what was intended to be encompassed by general or generic terms such as detergents or accessories or information services or items identified in the NICE classification with an asterisk, appearing in the original specification. A class or classes can only be added if the necessary fee has been paid. In all cases, once a class or classes have been added, and if they were not covered in the Examiner’s initial search, a further search must be done covering these additional classes and the classes associated with them."
+          "text": "As indicated previously it is possible to add a class or classes to cover goods and/or services specified in an application but not in any way covered by the class(es) originally nominated. This is a matter which should be raised in the first report. It is also possible to add a class or classes if the applicant has supplied, at a later stage of examination, further information on what was intended to be encompassed by broad or vague terms appearing in the original specification. A class or classes can only be added if the necessary fee has been paid. In all cases, once a class or classes have been added, and if they were not covered in the examiner’s initial search, a further search must be done covering these additional classes and the classes associated with them."
         },
         {
           "kind": "paragraph",
@@ -2040,7 +2108,7 @@
         {
           "depth": 1,
           "kind": "list_item",
-          "text": "Classes may only be added to correct an error in the classification of a specification, including when unqualified general or generic terms have been used and further information has been supplied on the applicant’s use or intended use of the trade mark. If an applicant has claimed specific goods and/or services which are properly classified in the class or classes specified, no extension to other classes can be considered. Similarly, if an applicant has specifically limited their claim by the use of phrases such as “in this class” or “not falling in other classes”, no extension to other classes can be considered unless the claimed items clearly do not fall in the nominated class(es). Extensions to other classes in these circumstances could only be considered if the provisions of section 65A were applied."
+          "text": "Classes may only be added to correct an error in the classification of a specificationor when unqualified broad or vague terms have been used and further information has been supplied on the applicant’s use or intended use of the trade mark. If an applicant has claimed specific goods and/or services which are properly classified only in the class or classes specified, no extension to other classes can be considered. Similarly, if an applicant has specifically limited their claim by the use of phrases such as “in this class” or “not falling in other classes”, no extension to other classes can be considered unless the claimed items clearly do not fall in the nominated class(es). Extensions to other classes in these circumstances could only be considered if the provisions of section 65A were applied."
         },
         {
           "depth": 1,
@@ -2050,7 +2118,7 @@
       ],
       "cases": [],
       "chunk_ref": "TMM/Part14/4/4/8/1",
-      "content_hash": "sha256:5c476cbd9fee10f47e3f8bb2dbafd0849f0e514d6c624b77e9f8387eec81070e",
+      "content_hash": "sha256:69a9f7ae4b73e43c5ec2a97b415d638cc34aa5d5bd3e54a9b1573e187a117dc6",
       "emphasis": [
         {
           "end": 105,
@@ -2065,82 +2133,64 @@
           "text": "but not in any way covered"
         },
         {
-          "end": 466,
+          "end": 890,
           "kind": "i",
-          "start": 456,
-          "text": "detergents"
-        },
-        {
-          "end": 481,
-          "kind": "i",
-          "start": 470,
-          "text": "accessories"
-        },
-        {
-          "end": 505,
-          "kind": "i",
-          "start": 485,
-          "text": "information services"
-        },
-        {
-          "end": 904,
-          "kind": "i",
-          "start": 612,
-          "text": "A class or classes can only be added if the necessary fee has been paid. In all cases, once a class or classes have been added, and if they were not covered in the Examiner’s initial search, a further search must be done covering these additional classes and the classes associated with them."
-        },
-        {
-          "end": 1017,
-          "kind": "i",
-          "start": 974,
+          "start": 847,
           "text": "the following criteria must be kept in mind"
         },
         {
-          "end": 1017,
+          "end": 890,
           "kind": "strong",
-          "start": 974,
+          "start": 847,
           "text": "the following criteria must be kept in mind"
         },
         {
-          "end": 1018,
+          "end": 891,
           "kind": "strong",
-          "start": 1017,
+          "start": 890,
           "text": ":"
         },
         {
-          "end": 1122,
+          "end": 995,
           "kind": "i",
-          "start": 1120,
+          "start": 993,
           "text": "is"
         },
         {
-          "end": 1144,
+          "end": 1017,
           "kind": "i",
-          "start": 1123,
+          "start": 996,
           "text": "generally not allowed"
         },
         {
-          "end": 1736,
-          "kind": "i",
-          "start": 1689,
-          "text": "no extension to other classes can be considered"
+          "end": 1100,
+          "kind": "u",
+          "start": 1090,
+          "text": "section 30"
         },
         {
-          "end": 2100,
-          "kind": "i",
-          "start": 1886,
-          "text": "extension to other classes can be considered unless the claimed items clearly do not fall in the nominated class(es). Extensions to other classes in these circumstances could only be considered if the provisions of"
-        },
-        {
-          "end": 2112,
-          "kind": "i",
-          "start": 2101,
+          "end": 1121,
+          "kind": "u",
+          "start": 1110,
           "text": "section 65A"
         },
         {
-          "end": 2125,
+          "end": 1601,
           "kind": "i",
-          "start": 2113,
-          "text": "were applied"
+          "start": 1554,
+          "text": "no extension to other classes can be considered"
+        },
+        {
+          "end": 1750,
+          "kind": "i",
+          "start": 1748,
+          "text": "no"
+        },
+        {
+          "end": 1977,
+          "kind": "u",
+          "start": 1966,
+          "text": "section 65A"
         }
       ],
       "fragment": null,
@@ -2167,21 +2217,21 @@
       "kind": "body",
       "links": [
         {
-          "end": 1227,
+          "end": 1100,
           "href": "https://austlii.edu.au/cgi-bin/viewdb/au/legis/cth/consol_act/tma1995121/s30.html",
-          "start": 1217,
+          "start": 1090,
           "text": "section 30"
         },
         {
-          "end": 1248,
+          "end": 1121,
           "href": "https://austlii.edu.au/cgi-bin/viewdb/au/legis/cth/consol_act/tma1995121/s65a.html",
-          "start": 1237,
+          "start": 1110,
           "text": "section 65A"
         },
         {
-          "end": 2112,
+          "end": 1977,
           "href": "https://austlii.edu.au/cgi-bin/viewdb/au/legis/cth/consol_act/tma1995121/s65a.html",
-          "start": 2101,
+          "start": 1966,
           "text": "section 65A"
         }
       ],
@@ -2200,7 +2250,7 @@
         }
       ],
       "tables": [],
-      "text": "As indicated previously it is possible to add a class or classes to cover goods and/or services specified in an application but not in any way covered by the class(es) originally nominated. This is a matter which should be raised in the first report. It is also possible to add a class or classes if the applicant has supplied, at a later stage of examination, further information on what was intended to be encompassed by general or generic terms such as detergents or accessories or information services or items identified in the NICE classification with an asterisk, appearing in the original specification. A class or classes can only be added if the necessary fee has been paid. In all cases, once a class or classes have been added, and if they were not covered in the Examiner’s initial search, a further search must be done covering these additional classes and the classes associated with them. The addition of a class or classes will not always be permitted, and the following criteria must be kept in mind: The widening of a specification to add goods or services not encompassed by the application as filed is generally not allowed after the particulars of an application have been published in terms of section 30. However section 65A amendments may result in an extension of the owner’s rights. Classes may only be added to correct an error in the classification of a specification, including when unqualified general or generic terms have been used and further information has been supplied on the applicant’s use or intended use of the trade mark. If an applicant has claimed specific goods and/or services which are properly classified in the class or classes specified, no extension to other classes can be considered. Similarly, if an applicant has specifically limited their claim by the use of phrases such as “in this class” or “not falling in other classes”, no extension to other classes can be considered unless the claimed items clearly do not fall in the nominated class(es). Extensions to other classes in these circumstances could only be considered if the provisions of section 65A were applied. Fees must always be paid before any classes are added, and an additional search must always be done if the added class or classes were not covered by the original search."
+      "text": "As indicated previously it is possible to add a class or classes to cover goods and/or services specified in an application but not in any way covered by the class(es) originally nominated. This is a matter which should be raised in the first report. It is also possible to add a class or classes if the applicant has supplied, at a later stage of examination, further information on what was intended to be encompassed by broad or vague terms appearing in the original specification. A class or classes can only be added if the necessary fee has been paid. In all cases, once a class or classes have been added, and if they were not covered in the examiner’s initial search, a further search must be done covering these additional classes and the classes associated with them. The addition of a class or classes will not always be permitted, and the following criteria must be kept in mind: The widening of a specification to add goods or services not encompassed by the application as filed is generally not allowed after the particulars of an application have been published in terms of section 30. However section 65A amendments may result in an extension of the owner’s rights. Classes may only be added to correct an error in the classification of a specificationor when unqualified broad or vague terms have been used and further information has been supplied on the applicant’s use or intended use of the trade mark. If an applicant has claimed specific goods and/or services which are properly classified only in the class or classes specified, no extension to other classes can be considered. Similarly, if an applicant has specifically limited their claim by the use of phrases such as “in this class” or “not falling in other classes”, no extension to other classes can be considered unless the claimed items clearly do not fall in the nominated class(es). Extensions to other classes in these circumstances could only be considered if the provisions of section 65A were applied. Fees must always be paid before any classes are added, and an additional search must always be done if the added class or classes were not covered by the original search."
     },
     {
       "blocks": [
@@ -2214,7 +2264,7 @@
         },
         {
           "kind": "paragraph",
-          "text": "Class 3 : Detergents for household purposes or detergents in this class or detergents not falling in other classes."
+          "text": "Class 3: Detergents for household purposes or detergents in this class or detergents not falling in other classes."
         },
         {
           "kind": "paragraph",
@@ -2230,7 +2280,7 @@
         },
         {
           "kind": "paragraph",
-          "text": "The application could be extended to cover an additional class, because class 5 goods are specified and are intended to be covered by the application. The separation of the goods into the added class would not widen the specification. The Examiner should do a search based on classes 3 and 5. The Examiner should then inform the applicant in the first report that two classes are appropriate and ask whether both classes are required, in which case payment for the additional class is needed before the application can proceed. Alternatively, the applicant can delete one of the sets of goods. In both cases the applicant will need to consent to an appropriate amendment of the specification."
+          "text": "The application could be extended to cover an additional class, because class 5 goods are specified and are intended to be covered by the application. The separation of the goods into the added class would not widen the specification. The examiner should do a search based on classes 3 and 5. The examiner should then inform the applicant in the first report that two classes are appropriate and ask whether both classes are required, in which case payment for the additional class is needed before the application can proceed. Alternatively, the applicant can delete one of the sets of goods. In both cases the applicant will need to consent to an appropriate amendment of the specification."
         },
         {
           "kind": "paragraph",
@@ -2243,7 +2293,7 @@
       ],
       "cases": [],
       "chunk_ref": "TMM/Part14/4/4/8/2~1",
-      "content_hash": "sha256:db403302c3c07a1e50904fe1e73c48325eba9eb94b8358bb5047ed172d365069",
+      "content_hash": "sha256:930471c306c49d9f4cdb74eaf9ba04616891e40c3c7debe2fa264a4796ee165c",
       "emphasis": [
         {
           "end": 67,
@@ -2288,118 +2338,142 @@
           "text": "be added"
         },
         {
-          "end": 242,
+          "end": 169,
           "kind": "i",
-          "start": 137,
-          "text": "Detergents for household purposes or detergents in this class or detergents not falling in other classes."
+          "start": 136,
+          "text": "Detergents for household purposes"
         },
         {
-          "end": 1037,
+          "end": 197,
           "kind": "i",
-          "start": 1030,
-          "text": "A class"
+          "start": 173,
+          "text": "detergents in this class"
         },
         {
-          "end": 1037,
-          "kind": "strong",
-          "start": 1030,
-          "text": "A class"
-        },
-        {
-          "end": 1043,
+          "end": 241,
           "kind": "i",
-          "start": 1038,
-          "text": "could"
+          "start": 201,
+          "text": "detergents not falling in other classes."
         },
         {
-          "end": 1043,
-          "kind": "strong",
-          "start": 1038,
-          "text": "could"
-        },
-        {
-          "end": 1043,
+          "end": 302,
           "kind": "u",
-          "start": 1038,
+          "start": 292,
+          "text": "section 30"
+        },
+        {
+          "end": 1036,
+          "kind": "i",
+          "start": 1029,
+          "text": "A class"
+        },
+        {
+          "end": 1036,
+          "kind": "strong",
+          "start": 1029,
+          "text": "A class"
+        },
+        {
+          "end": 1042,
+          "kind": "i",
+          "start": 1037,
           "text": "could"
         },
         {
-          "end": 1052,
-          "kind": "i",
-          "start": 1044,
-          "text": "be added"
-        },
-        {
-          "end": 1052,
+          "end": 1042,
           "kind": "strong",
-          "start": 1044,
+          "start": 1037,
+          "text": "could"
+        },
+        {
+          "end": 1042,
+          "kind": "u",
+          "start": 1037,
+          "text": "could"
+        },
+        {
+          "end": 1051,
+          "kind": "i",
+          "start": 1043,
           "text": "be added"
         },
         {
-          "end": 1149,
+          "end": 1051,
+          "kind": "strong",
+          "start": 1043,
+          "text": "be added"
+        },
+        {
+          "end": 1148,
           "kind": "i",
-          "start": 1095,
+          "start": 1094,
           "text": "Detergents for household use and for medical purposes."
         },
         {
-          "end": 1439,
+          "end": 1438,
           "kind": "i",
-          "start": 1436,
+          "start": 1435,
           "text": "and"
         },
         {
-          "end": 1439,
+          "end": 1438,
           "kind": "strong",
-          "start": 1436,
+          "start": 1435,
           "text": "and"
         },
         {
-          "end": 1861,
+          "end": 1860,
           "kind": "i",
-          "start": 1843,
+          "start": 1842,
           "text": "A class or classes"
         },
         {
-          "end": 1861,
+          "end": 1860,
           "kind": "strong",
-          "start": 1843,
+          "start": 1842,
           "text": "A class or classes"
         },
         {
-          "end": 1867,
+          "end": 1866,
           "kind": "i",
-          "start": 1862,
+          "start": 1861,
           "text": "could"
         },
         {
-          "end": 1867,
+          "end": 1866,
           "kind": "strong",
-          "start": 1862,
+          "start": 1861,
           "text": "could"
         },
         {
-          "end": 1867,
+          "end": 1866,
           "kind": "u",
-          "start": 1862,
+          "start": 1861,
           "text": "could"
         },
         {
-          "end": 1876,
+          "end": 1875,
           "kind": "i",
-          "start": 1868,
+          "start": 1867,
           "text": "be added"
         },
         {
-          "end": 1876,
+          "end": 1875,
           "kind": "strong",
-          "start": 1868,
+          "start": 1867,
           "text": "be added"
         },
         {
-          "end": 1972,
+          "end": 1941,
           "kind": "i",
-          "start": 1919,
-          "text": "Detergents of all kinds or Detergents in all classes."
+          "start": 1918,
+          "text": "Detergents of all kinds"
+        },
+        {
+          "end": 1971,
+          "kind": "i",
+          "start": 1945,
+          "text": "Detergents in all classes."
         }
       ],
       "fragment": {
@@ -2429,9 +2503,9 @@
       "kind": "body",
       "links": [
         {
-          "end": 303,
+          "end": 302,
           "href": "https://austlii.edu.au/cgi-bin/viewdb/au/legis/cth/consol_act/tma1995121/s30.html",
-          "start": 293,
+          "start": 292,
           "text": "section 30"
         }
       ],
@@ -2445,13 +2519,13 @@
         }
       ],
       "tables": [],
-      "text": "The following examples are a guide to examination practice: A class could not be added if an application was filed for any of: Class 3 : Detergents for household purposes or detergents in this class or detergents not falling in other classes. It would not be possible (after publication under section 30) to add a class or classes to cover the other classes in which detergents fall (classes 1 and 5). This is because the application is clearly made with the intention of covering only detergents for household use, and not those for medical purposes or for use in industrial or manufacturing processes, or is clearly made with the intention of covering only detergents classified in class 3, and not those in other classes. An additional class or classes would therefore widen the specification. Similarly, if an application was filed for detergents for household purposes without a class number the class would have to be entered as class 3, as it would not be possible to widen the specification to cover goods for other uses. A class could be added if an application was filed for: Class 3: Detergents for household use and for medical purposes. The application could be extended to cover an additional class, because class 5 goods are specified and are intended to be covered by the application. The separation of the goods into the added class would not widen the specification. The Examiner should do a search based on classes 3 and 5. The Examiner should then inform the applicant in the first report that two classes are appropriate and ask whether both classes are required, in which case payment for the additional class is needed before the application can proceed. Alternatively, the applicant can delete one of the sets of goods. In both cases the applicant will need to consent to an appropriate amendment of the specification. A class or classes could be added if an application was filed for: Class 3: Detergents of all kinds or Detergents in all classes."
+      "text": "The following examples are a guide to examination practice: A class could not be added if an application was filed for any of: Class 3: Detergents for household purposes or detergents in this class or detergents not falling in other classes. It would not be possible (after publication under section 30) to add a class or classes to cover the other classes in which detergents fall (classes 1 and 5). This is because the application is clearly made with the intention of covering only detergents for household use, and not those for medical purposes or for use in industrial or manufacturing processes, or is clearly made with the intention of covering only detergents classified in class 3, and not those in other classes. An additional class or classes would therefore widen the specification. Similarly, if an application was filed for detergents for household purposes without a class number the class would have to be entered as class 3, as it would not be possible to widen the specification to cover goods for other uses. A class could be added if an application was filed for: Class 3: Detergents for household use and for medical purposes. The application could be extended to cover an additional class, because class 5 goods are specified and are intended to be covered by the application. The separation of the goods into the added class would not widen the specification. The examiner should do a search based on classes 3 and 5. The examiner should then inform the applicant in the first report that two classes are appropriate and ask whether both classes are required, in which case payment for the additional class is needed before the application can proceed. Alternatively, the applicant can delete one of the sets of goods. In both cases the applicant will need to consent to an appropriate amendment of the specification. A class or classes could be added if an application was filed for: Class 3: Detergents of all kinds or Detergents in all classes."
     },
     {
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "The application could be amended to include all of classes 1, 3 and 5 since the full range of goods has been claimed. The allocation of the goods to their proper classes would not widen the specification. The Examiner should do a search based on classes 1 and 3 and 5 (and associated classes). The Examiner should then inform the applicant in the first report that the claim covers two additional classes and ask whether these additional classes are required, in which case payment for the additional classes is needed before the application can proceed. The appropriate wording in each class would be detergents. Alternatively, the applicant can amend the claim to read detergents and continue solely in class 3, or transfer the amended claim to one or both of the other two classes and delete the original claim in class 3."
+          "text": "The application could be amended to include all of classes 1, 3 and 5 since the full range of goods has been claimed. The allocation of the goods to their proper classes would not widen the specification. The examiner should do a search based on classes 1 and 3 and 5 (and associated classes). The examiner should then inform the applicant in the first report that the claim covers two additional classes and ask whether these additional classes are required, in which case payment for the additional classes is needed before the application can proceed. The appropriate wording in each class would be limited to the kinds of detergents that are properly classified in that class, for example detergents for medical purposes in class 5. Alternatively, the applicant can amend the claim to limit the claim to detergents which are classified in class 3 (for example detergents for household purposes) and continue solely in class 3, or transfer a suitably amended claim to one or both of the other two classes and delete the original claim in class 3."
         },
         {
           "kind": "paragraph",
@@ -2459,28 +2533,24 @@
         },
         {
           "kind": "paragraph",
-          "text": "Class 3: Detergents."
+          "text": "Class 32: Non-alcoholic beverages."
         },
         {
           "kind": "paragraph",
-          "text": "Without any qualification or intended purpose for their use being indicated, it will be assumed that protection is only required for detergents in class 3, and the scope of the application should not be queried in the first report, and an additional class or classes should not be suggested."
+          "text": "Without any qualification or intended purpose for their use being indicated, it will be assumed that protection is only required for non-alcoholic beverages in class 32.The scope of the application should not be queried in the first report, and an additional class or classes should not be suggested."
         },
         {
           "kind": "paragraph",
-          "text": "But if the applicant then submits that the goods to be covered actually fall in, say, class 5, or if evidence of use shows that this is the case, the error in classification can be corrected by transferring the application to class 5."
+          "text": "But if the applicant then submits that the goods to be covered are actually tea-based beverages that are properly classified in class 30, or if evidence of use shows that this is the case, the error in classification can be corrected by transferring an appropriately amended claim to class 30."
         },
         {
           "kind": "paragraph",
-          "text": "Alternatively, if the applicant submits that the goods to be covered actually fall in both classes 3 and 5, or if evidence of use shows that this is the case, the error in classification can be corrected by adding class 5 and retaining class 3."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Alternatively, if the applicant submits that the goods to be covered actually fall in all of classes 1, 3 and 5, or if evidence of use shows that this is the case, the error in classification can be corrected by adding classes 1 and 5 and retaining class 3."
+          "text": "Alternatively, if submissions and/or evidence establish that the goods to be covered actually fall in all of classes 29, 30 and 32, the applicant may add classes 29 and 30 and retaini class 32 (after paying the appropriate fee)."
         }
       ],
       "cases": [],
       "chunk_ref": "TMM/Part14/4/4/8/2~2",
-      "content_hash": "sha256:0942c16b29bdee4a5b9158a1be0265a50d3f8b4f6a288f696a3ab553584b23e0",
+      "content_hash": "sha256:591976c4d822061b0510bece5f1bafec88f61885837c361c022348ae252ea5a4",
       "emphasis": [
         {
           "end": 259,
@@ -2507,64 +2577,64 @@
           "text": "and"
         },
         {
-          "end": 612,
+          "end": 724,
           "kind": "i",
-          "start": 602,
-          "text": "detergents"
+          "start": 693,
+          "text": "detergents for medical purposes"
         },
         {
-          "end": 681,
+          "end": 897,
           "kind": "i",
-          "start": 671,
-          "text": "detergents"
+          "start": 864,
+          "text": "detergents for household purposes"
         },
         {
-          "end": 844,
+          "end": 1068,
           "kind": "i",
-          "start": 826,
+          "start": 1050,
           "text": "A class or classes"
         },
         {
-          "end": 844,
+          "end": 1068,
           "kind": "strong",
-          "start": 826,
+          "start": 1050,
           "text": "A class or classes"
         },
         {
-          "end": 850,
+          "end": 1074,
           "kind": "i",
-          "start": 845,
+          "start": 1069,
           "text": "could"
         },
         {
-          "end": 850,
+          "end": 1074,
           "kind": "strong",
-          "start": 845,
+          "start": 1069,
           "text": "could"
         },
         {
-          "end": 850,
+          "end": 1074,
           "kind": "u",
-          "start": 845,
+          "start": 1069,
           "text": "could"
         },
         {
-          "end": 859,
+          "end": 1083,
           "kind": "i",
-          "start": 851,
+          "start": 1075,
           "text": "be added"
         },
         {
-          "end": 859,
+          "end": 1083,
           "kind": "strong",
-          "start": 851,
+          "start": 1075,
           "text": "be added"
         },
         {
-          "end": 913,
+          "end": 1151,
           "kind": "i",
-          "start": 902,
-          "text": "Detergents."
+          "start": 1127,
+          "text": "Non-alcoholic beverages."
         }
       ],
       "fragment": {
@@ -2597,7 +2667,7 @@
       "page_ref": "TMM/Part14/4",
       "provisions": [],
       "tables": [],
-      "text": "The application could be amended to include all of classes 1, 3 and 5 since the full range of goods has been claimed. The allocation of the goods to their proper classes would not widen the specification. The Examiner should do a search based on classes 1 and 3 and 5 (and associated classes). The Examiner should then inform the applicant in the first report that the claim covers two additional classes and ask whether these additional classes are required, in which case payment for the additional classes is needed before the application can proceed. The appropriate wording in each class would be detergents. Alternatively, the applicant can amend the claim to read detergents and continue solely in class 3, or transfer the amended claim to one or both of the other two classes and delete the original claim in class 3. A class or classes could be added if an application was filed for: Class 3: Detergents. Without any qualification or intended purpose for their use being indicated, it will be assumed that protection is only required for detergents in class 3, and the scope of the application should not be queried in the first report, and an additional class or classes should not be suggested. But if the applicant then submits that the goods to be covered actually fall in, say, class 5, or if evidence of use shows that this is the case, the error in classification can be corrected by transferring the application to class 5. Alternatively, if the applicant submits that the goods to be covered actually fall in both classes 3 and 5, or if evidence of use shows that this is the case, the error in classification can be corrected by adding class 5 and retaining class 3. Alternatively, if the applicant submits that the goods to be covered actually fall in all of classes 1, 3 and 5, or if evidence of use shows that this is the case, the error in classification can be corrected by adding classes 1 and 5 and retaining class 3."
+      "text": "The application could be amended to include all of classes 1, 3 and 5 since the full range of goods has been claimed. The allocation of the goods to their proper classes would not widen the specification. The examiner should do a search based on classes 1 and 3 and 5 (and associated classes). The examiner should then inform the applicant in the first report that the claim covers two additional classes and ask whether these additional classes are required, in which case payment for the additional classes is needed before the application can proceed. The appropriate wording in each class would be limited to the kinds of detergents that are properly classified in that class, for example detergents for medical purposes in class 5. Alternatively, the applicant can amend the claim to limit the claim to detergents which are classified in class 3 (for example detergents for household purposes) and continue solely in class 3, or transfer a suitably amended claim to one or both of the other two classes and delete the original claim in class 3. A class or classes could be added if an application was filed for: Class 32: Non-alcoholic beverages. Without any qualification or intended purpose for their use being indicated, it will be assumed that protection is only required for non-alcoholic beverages in class 32.The scope of the application should not be queried in the first report, and an additional class or classes should not be suggested. But if the applicant then submits that the goods to be covered are actually tea-based beverages that are properly classified in class 30, or if evidence of use shows that this is the case, the error in classification can be corrected by transferring an appropriately amended claim to class 30. Alternatively, if submissions and/or evidence establish that the goods to be covered actually fall in all of classes 29, 30 and 32, the applicant may add classes 29 and 30 and retaini class 32 (after paying the appropriate fee)."
     },
     {
       "blocks": [
@@ -2643,12 +2713,12 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Care must be taken to ensure that amendments are not made if they would widen the scope of the goods and/or services covered by the application immediately prior to the amendment (an exception being amendments made under section 65A which may result in an extension of the applicant’s rights). It should be noted in relation to this that a class heading provides a general indication of the goods or services within a class and does not encompass all the goods or services belonging in the class. An application that contains a specification comprising the class heading is considered only to cover the goods or services encompassed by the heading and will not necessarily, for example, cover parts and fittings, or accessories (see also paragraph 6.5). This also needs to be borne in mind if international priority claims need to be verified."
+          "text": "Care must be taken to ensure that amendments are not made if they would widen the scope of the goods and/or services covered by the application immediately prior to the amendment (an exception being amendments made under section 64 or section 65A which may result in an extension of the applicant’s rights). It should be noted that a class heading provides a general indication of the goods or services within a class and does not encompass all the goods or services belonging in the class. An application claiming the class heading is considered only to cover the goods or services encompassed by the heading and will not necessarily, for example, cover parts and fittings, or accessories (see also paragraph 6.5). This may also be relevant if convention priority claims need to be verified."
         }
       ],
       "cases": [],
       "chunk_ref": "TMM/Part14/4/4/8/4",
-      "content_hash": "sha256:60f820e810c5520e01e71d6076e7bfcac3793be1a325e118e85662bee7804407",
+      "content_hash": "sha256:a0dc1ab313039b37196876ddd8d81b2179c92def14c369c3f0a0f8fc1fe2cb71",
       "emphasis": [
         {
           "end": 178,
@@ -2663,10 +2733,22 @@
           "text": "immediately prior to the amendment"
         },
         {
-          "end": 450,
+          "end": 326,
+          "kind": "u",
+          "start": 235,
+          "text": "section 65A which may result in an extension of the applicant’s rights). It should be noted"
+        },
+        {
+          "end": 444,
           "kind": "i",
-          "start": 447,
+          "start": 441,
           "text": "all"
+        },
+        {
+          "end": 720,
+          "kind": "u",
+          "start": 710,
+          "text": "6.5). This"
         }
       ],
       "fragment": null,
@@ -2689,45 +2771,33 @@
           "source": "emphasis"
         }
       ],
-      "internal_refs": [
-        {
-          "extraction": "href",
-          "mention": "6.5",
-          "ref": "TMM/Part14/6/6/5"
-        }
-      ],
+      "internal_refs": [],
       "kind": "body",
-      "links": [
-        {
-          "end": 232,
-          "href": "https://austlii.edu.au/cgi-bin/viewdb/au/legis/cth/consol_act/tma1995121/s65a.html",
-          "start": 221,
-          "text": "section 65A"
-        },
-        {
-          "end": 751,
-          "href": "/trademark/6.-wording-of-the-specification#6.5-the-scope-of-class-headings",
-          "start": 748,
-          "text": "6.5"
-        }
-      ],
+      "links": [],
       "ordinal": 25,
       "page_ref": "TMM/Part14/4",
       "provisions": [
         {
-          "extraction": "href",
+          "certainty": "default",
+          "extraction": "regex",
+          "id": "TMA1995/s64",
+          "mention": "section 64"
+        },
+        {
+          "certainty": "default",
+          "extraction": "regex",
           "id": "TMA1995/s65A",
           "mention": "section 65A"
         }
       ],
       "tables": [],
-      "text": "Care must be taken to ensure that amendments are not made if they would widen the scope of the goods and/or services covered by the application immediately prior to the amendment (an exception being amendments made under section 65A which may result in an extension of the applicant’s rights). It should be noted in relation to this that a class heading provides a general indication of the goods or services within a class and does not encompass all the goods or services belonging in the class. An application that contains a specification comprising the class heading is considered only to cover the goods or services encompassed by the heading and will not necessarily, for example, cover parts and fittings, or accessories (see also paragraph 6.5). This also needs to be borne in mind if international priority claims need to be verified."
+      "text": "Care must be taken to ensure that amendments are not made if they would widen the scope of the goods and/or services covered by the application immediately prior to the amendment (an exception being amendments made under section 64 or section 65A which may result in an extension of the applicant’s rights). It should be noted that a class heading provides a general indication of the goods or services within a class and does not encompass all the goods or services belonging in the class. An application claiming the class heading is considered only to cover the goods or services encompassed by the heading and will not necessarily, for example, cover parts and fittings, or accessories (see also paragraph 6.5). This may also be relevant if convention priority claims need to be verified."
     },
     {
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "If there are goods or services in a multi-class application which are incorrectly classified it is possible to transfer those goods or services to the appropriate class if this is also nominated on the application. For example if the application as filed claims:"
+          "text": "If there are goods or services in a multi-class application which are incorrectly classified it is possible to transfer those goods or services to the appropriate class without incurring a fee if this is also nominated on the application. For example if the application as filed claims:"
         },
         {
           "kind": "paragraph",
@@ -2743,41 +2813,41 @@
         },
         {
           "kind": "paragraph",
-          "text": "the room deodorants are wrongly classified in class 3 and need to be deleted from the class 3 specification. They could however be transferred to the class 5 specification which could be amended to read Air freshening preparations; room deodorants."
+          "text": "The room deodorants are wrongly classified in class 3 and need to be deleted from the class 3 specification. They could however be transferred to the class 5 specification which could be amended to read Air freshening preparations; room deodorants."
         }
       ],
       "cases": [],
       "chunk_ref": "TMM/Part14/4/4/9/1",
-      "content_hash": "sha256:c5bf279cab56764ce42f097bca0962534c13e0322b8d2cb575b75130510bc656",
+      "content_hash": "sha256:f8b9b23f2c4aae02612137df02c524cb023fe13a3f9db4d11a2a4e7977eecef4",
       "emphasis": [
         {
-          "end": 327,
+          "end": 351,
           "kind": "i",
-          "start": 272,
+          "start": 296,
           "text": "Deodorants for personal use; room deodorants; perfumes."
         },
         {
-          "end": 364,
+          "end": 388,
           "kind": "i",
-          "start": 337,
+          "start": 361,
           "text": "Air freshening preparations"
         },
         {
-          "end": 401,
+          "end": 425,
           "kind": "i",
-          "start": 376,
+          "start": 400,
           "text": "Air deodorising apparatus"
         },
         {
-          "end": 422,
+          "end": 446,
           "kind": "i",
-          "start": 407,
+          "start": 431,
           "text": "room deodorants"
         },
         {
-          "end": 650,
+          "end": 674,
           "kind": "i",
-          "start": 606,
+          "start": 630,
           "text": "Air freshening preparations; room deodorants"
         }
       ],
@@ -2808,7 +2878,7 @@
       "page_ref": "TMM/Part14/4",
       "provisions": [],
       "tables": [],
-      "text": "If there are goods or services in a multi-class application which are incorrectly classified it is possible to transfer those goods or services to the appropriate class if this is also nominated on the application. For example if the application as filed claims: Class 3: Deodorants for personal use; room deodorants; perfumes. Class 5: Air freshening preparations. Class 11: Air deodorising apparatus. the room deodorants are wrongly classified in class 3 and need to be deleted from the class 3 specification. They could however be transferred to the class 5 specification which could be amended to read Air freshening preparations; room deodorants."
+      "text": "If there are goods or services in a multi-class application which are incorrectly classified it is possible to transfer those goods or services to the appropriate class without incurring a fee if this is also nominated on the application. For example if the application as filed claims: Class 3: Deodorants for personal use; room deodorants; perfumes. Class 5: Air freshening preparations. Class 11: Air deodorising apparatus. The room deodorants are wrongly classified in class 3 and need to be deleted from the class 3 specification. They could however be transferred to the class 5 specification which could be amended to read Air freshening preparations; room deodorants."
     },
     {
       "blocks": [
@@ -2830,12 +2900,12 @@
         },
         {
           "kind": "paragraph",
-          "text": "the room deodorants could be transferred to the class 5 specification, but deodorising apparatus for personal use falls in class 21 and this class is not nominated in the application. The Examiner should inform the applicant in the first report that the goods room deodorants may be transferred and that the applicant may make a request to add class 21 to the application for deodorising apparatus for personal use. The class can only be added once the extra fee has been paid, and a search for class 21 and classes associated with it must be done in the Examiners original search. Alternatively, the applicant may delete deodorising apparatus for personal use from the specification."
+          "text": "the room deodorants could be transferred to the class 5 specification, but deodorising apparatus for personal use falls in class 21 and this class is not nominated in the application. The examiner should inform the applicant in the first report that the goods room deodorants may be transferred and that the applicant may make a request to add class 21 to the application for deodorising apparatus for personal use. The class can only be added once the extra fee has been paid, and a search for class 21 and classes associated with it must be done in the examiner’s original search. Alternatively, the applicant may delete deodorising apparatus for personal use from the specification."
         }
       ],
       "cases": [],
       "chunk_ref": "TMM/Part14/4/4/9/2",
-      "content_hash": "sha256:13b27b4cfc352f14c495b5e4478961d45d843a25ee7805b2ffdb5516a3ed2d86",
+      "content_hash": "sha256:42141e5af26219ade2f98f30e4e7df6d302d8c67d2dd9cd4456c2780a9cfaefa",
       "emphasis": [
         {
           "end": 314,
@@ -2892,15 +2962,15 @@
           "text": "a search for class 21 and classes associated with it must be done"
         },
         {
-          "end": 1012,
+          "end": 1013,
           "kind": "i",
           "start": 986,
-          "text": "Examiners original search."
+          "text": "examiner’s original search."
         },
         {
-          "end": 1091,
+          "end": 1092,
           "kind": "i",
-          "start": 1053,
+          "start": 1054,
           "text": "deodorising apparatus for personal use"
         }
       ],
@@ -2931,13 +3001,134 @@
       "page_ref": "TMM/Part14/4",
       "provisions": [],
       "tables": [],
-      "text": "If there are insufficient classes nominated to allow transfer of all the mis-classified items in an application, it may be possible to transfer some goods or services and add classes to cover the remaining goods or services. If an application claims: Class 3: Deodorants for personal use; perfumes; room deodorants. Class 5: Air freshening preparations. Class 11: Air deodorising apparatus; deodorising apparatus for personal use. the room deodorants could be transferred to the class 5 specification, but deodorising apparatus for personal use falls in class 21 and this class is not nominated in the application. The Examiner should inform the applicant in the first report that the goods room deodorants may be transferred and that the applicant may make a request to add class 21 to the application for deodorising apparatus for personal use. The class can only be added once the extra fee has been paid, and a search for class 21 and classes associated with it must be done in the Examiners original search. Alternatively, the applicant may delete deodorising apparatus for personal use from the specification."
+      "text": "If there are insufficient classes nominated to allow transfer of all the mis-classified items in an application, it may be possible to transfer some goods or services and add classes to cover the remaining goods or services. If an application claims: Class 3: Deodorants for personal use; perfumes; room deodorants. Class 5: Air freshening preparations. Class 11: Air deodorising apparatus; deodorising apparatus for personal use. the room deodorants could be transferred to the class 5 specification, but deodorising apparatus for personal use falls in class 21 and this class is not nominated in the application. The examiner should inform the applicant in the first report that the goods room deodorants may be transferred and that the applicant may make a request to add class 21 to the application for deodorising apparatus for personal use. The class can only be added once the extra fee has been paid, and a search for class 21 and classes associated with it must be done in the examiner’s original search. Alternatively, the applicant may delete deodorising apparatus for personal use from the specification."
     },
     {
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "If the Examiner or the owner finds that an application has been filed in the wrong class it may be necessary to transfer it to another class. If the goods or services have been correctly and clearly stated on the application form but do not fall in the class as filed, amendment of the class number can be allowed. For example, a single class application filed for:"
+          "text": "When moving claims between classes, any qualifications must usually remain. For example, for the following specification that needs to be divided into two classes:"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Class 29: Preserved fruits and vegetables; Vegetable based pasta; All of the foregoing being made from organic vegetables"
+        },
+        {
+          "kind": "paragraph",
+          "text": "The appropriate amendment would retain the limitation in both classes:"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Class 29: Preserved fruits and vegetables; All of the foregoing being made from organic vegetables"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Class 30: Vegetable based pasta; All of the foregoing being made from organic vegetables"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Beware of transferring the word 'including' between classes. For example, a claim in class 21 for tableware including knives. Knives fall in class 8. It would therefore be appropriate to transfer either knives OR tableware being knives to class 8. Do NOT transfer tableware including knives to class 8 as this increases the scope of the claim."
+        }
+      ],
+      "cases": [],
+      "chunk_ref": "TMM/Part14/4/4/9/3",
+      "content_hash": "sha256:035c45dce4dd9296e0523bef1287cc45823bdea99891d6db2e78a6e960e67188",
+      "emphasis": [
+        {
+          "end": 285,
+          "kind": "i",
+          "start": 174,
+          "text": "Preserved fruits and vegetables; Vegetable based pasta; All of the foregoing being made from organic vegetables"
+        },
+        {
+          "end": 455,
+          "kind": "i",
+          "start": 367,
+          "text": "Preserved fruits and vegetables; All of the foregoing being made from organic vegetables"
+        },
+        {
+          "end": 544,
+          "kind": "i",
+          "start": 466,
+          "text": "Vegetable based pasta; All of the foregoing being made from organic vegetables"
+        },
+        {
+          "end": 669,
+          "kind": "i",
+          "start": 643,
+          "text": "tableware including knives"
+        },
+        {
+          "end": 754,
+          "kind": "i",
+          "start": 748,
+          "text": "knives"
+        },
+        {
+          "end": 780,
+          "kind": "i",
+          "start": 758,
+          "text": "tableware being knives"
+        },
+        {
+          "end": 818,
+          "kind": "i",
+          "start": 809,
+          "text": "tableware"
+        },
+        {
+          "end": 828,
+          "kind": "i",
+          "start": 819,
+          "text": "including"
+        },
+        {
+          "end": 828,
+          "kind": "strong",
+          "start": 819,
+          "text": "including"
+        },
+        {
+          "end": 835,
+          "kind": "i",
+          "start": 829,
+          "text": "knives"
+        }
+      ],
+      "fragment": null,
+      "heading_path": [
+        "Part 14 Classification of Goods and Services",
+        "14.4. Classification procedures in examination",
+        "4.9 Transfer of goods and services where an application covers more than one class",
+        "4.9.3"
+      ],
+      "heading_source": "emphasis",
+      "headings": [
+        {
+          "level": 3,
+          "ref": null,
+          "source": "markup"
+        },
+        {
+          "level": 4,
+          "ref": "TMM/Part14/4/4/9/3",
+          "source": "emphasis"
+        }
+      ],
+      "internal_refs": [],
+      "kind": "body",
+      "links": [],
+      "ordinal": 28,
+      "page_ref": "TMM/Part14/4",
+      "provisions": [],
+      "tables": [],
+      "text": "When moving claims between classes, any qualifications must usually remain. For example, for the following specification that needs to be divided into two classes: Class 29: Preserved fruits and vegetables; Vegetable based pasta; All of the foregoing being made from organic vegetables The appropriate amendment would retain the limitation in both classes: Class 29: Preserved fruits and vegetables; All of the foregoing being made from organic vegetables Class 30: Vegetable based pasta; All of the foregoing being made from organic vegetables Beware of transferring the word 'including' between classes. For example, a claim in class 21 for tableware including knives. Knives fall in class 8. It would therefore be appropriate to transfer either knives OR tableware being knives to class 8. Do NOT transfer tableware including knives to class 8 as this increases the scope of the claim."
+    },
+    {
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "If the examiner or the owner finds that an application has been filed in the wrong class it may be necessary to transfer it to another class. If the goods or services have been correctly and clearly stated on the application form but do not fall in the class as filed, amendment of the class number can be allowed. For example, a single class application filed for:"
         },
         {
           "kind": "paragraph",
@@ -2945,7 +3136,7 @@
         },
         {
           "kind": "paragraph",
-          "text": "clearly indicates a service, even though the application claims a goods class, and the claimed services should be transferred to class 42. In this case no adjustment to the fee which has been paid is needed. The Examiner’s initial search should be for class 42 and associated classes, and should not be limited to class 9 and associated classes."
+          "text": "clearly indicates a service, even though the application claims a goods class, and the claimed services should be transferred to class 42. In this example no extra fee is needed, because there is still only one class in the application after the amendment. The examiner’s initial search should be for class 42 and associated classes, and should not be limited to class 9 and associated classes."
         },
         {
           "kind": "paragraph",
@@ -2966,7 +3157,7 @@
       ],
       "cases": [],
       "chunk_ref": "TMM/Part14/4/4/10/1",
-      "content_hash": "sha256:a23d97fdbb76769d03caf457a938c91aa92d61787aa831cbca8bfa411aec90e9",
+      "content_hash": "sha256:7761c7e6382492e528ef10c1df5b1744ab380b9b1ba195ddd8aa55e33f07ffe8",
       "emphasis": [
         {
           "end": 205,
@@ -2987,21 +3178,21 @@
           "text": "Computer programming services"
         },
         {
-          "end": 750,
+          "end": 799,
           "kind": "i",
-          "start": 618,
-          "text": "Examiner’s initial search should be for class 42 and associated classes, and should not be limited to class 9 and associated classes"
+          "start": 667,
+          "text": "examiner’s initial search should be for class 42 and associated classes, and should not be limited to class 9 and associated classes"
         },
         {
-          "end": 884,
+          "end": 933,
           "kind": "i",
-          "start": 855,
+          "start": 904,
           "text": "Computer programming services"
         },
         {
-          "end": 929,
+          "end": 978,
           "kind": "i",
-          "start": 895,
+          "start": 944,
           "text": "Scientific and industrial research"
         }
       ],
@@ -3028,11 +3219,11 @@
       "internal_refs": [],
       "kind": "body",
       "links": [],
-      "ordinal": 28,
+      "ordinal": 29,
       "page_ref": "TMM/Part14/4",
       "provisions": [],
       "tables": [],
-      "text": "If the Examiner or the owner finds that an application has been filed in the wrong class it may be necessary to transfer it to another class. If the goods or services have been correctly and clearly stated on the application form but do not fall in the class as filed, amendment of the class number can be allowed. For example, a single class application filed for: Class 9: Computer programming services. clearly indicates a service, even though the application claims a goods class, and the claimed services should be transferred to class 42. In this case no adjustment to the fee which has been paid is needed. The Examiner’s initial search should be for class 42 and associated classes, and should not be limited to class 9 and associated classes. If the application had been a multi-class application already claiming class 42, for example: Class 9: Computer programming services Class 42: Scientific and industrial research then the transfer of the item from class 9 to the pre-existing class 42 would leave no items in class 9. In this case the filing fee for class 9 will not be refunded."
+      "text": "If the examiner or the owner finds that an application has been filed in the wrong class it may be necessary to transfer it to another class. If the goods or services have been correctly and clearly stated on the application form but do not fall in the class as filed, amendment of the class number can be allowed. For example, a single class application filed for: Class 9: Computer programming services. clearly indicates a service, even though the application claims a goods class, and the claimed services should be transferred to class 42. In this example no extra fee is needed, because there is still only one class in the application after the amendment. The examiner’s initial search should be for class 42 and associated classes, and should not be limited to class 9 and associated classes. If the application had been a multi-class application already claiming class 42, for example: Class 9: Computer programming services Class 42: Scientific and industrial research then the transfer of the item from class 9 to the pre-existing class 42 would leave no items in class 9. In this case the filing fee for class 9 will not be refunded."
     },
     {
       "blocks": [
@@ -3074,6 +3265,12 @@
           "kind": "i",
           "start": 344,
           "text": "retailing services"
+        },
+        {
+          "end": 415,
+          "kind": "u",
+          "start": 405,
+          "text": "section 65"
         }
       ],
       "fragment": null,
@@ -3106,7 +3303,7 @@
           "text": "section 65"
         }
       ],
-      "ordinal": 29,
+      "ordinal": 30,
       "page_ref": "TMM/Part14/4",
       "provisions": [
         {
@@ -3152,7 +3349,7 @@
       "internal_refs": [],
       "kind": "body",
       "links": [],
-      "ordinal": 30,
+      "ordinal": 31,
       "page_ref": "TMM/Part14/4",
       "provisions": [],
       "tables": [],
@@ -3186,7 +3383,7 @@
       "internal_refs": [],
       "kind": "body",
       "links": [],
-      "ordinal": 31,
+      "ordinal": 32,
       "page_ref": "TMM/Part14/4",
       "provisions": [],
       "tables": [],
@@ -3251,7 +3448,7 @@
       "internal_refs": [],
       "kind": "body",
       "links": [],
-      "ordinal": 32,
+      "ordinal": 33,
       "page_ref": "TMM/Part14/4",
       "provisions": [],
       "tables": [],
@@ -3261,12 +3458,12 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "The second category is not as clear cut, and concerns issues which often arise after evidence showing actual use of the trade mark has been submitted. This category covers claims such as children’s rides and games in class 28. On the face of it this claim is valid, and should not be questioned in the first report. Significantly however, the wording does not strictly specify that the claim is for goods or limits or qualifies the claim in any way. That is, the claim is not along the lines of goods being children’s rides and games or children's rides and games in this class. In some instances it will become clear during the course of examination, including perhaps consideration of evidence of use of the trade mark, that the intended coverage was actually for services and not for goods. An example of such an instance would be for provision of children’s rides and games in class 41. In such instances the applicant should be allowed to transfer their application to the appropriate class and amend their specification to clarify their claim. The guidelines given in paragraphs 4.7 to 4.10 will apply."
+          "text": "The second category is not as clear cut, and concerns issues which often arise after evidence showing actual use of the trade mark has been submitted. This category covers claims such as children’s rides and games in class 28. On the face of it this claim is valid, and should not be questioned in the first report. Significantly however, the wording does not strictly specify that the claim is for goods or limits or qualifies the claim in any way. That is, the claim is not along the lines of goods being children’s rides and games or children's rides and games in this class. In some instances it will become clear during examination, including perhaps consideration of evidence of use of the trade mark, that the intended coverage was actually for services and not for goods. An example of a suitable amendment in such an instance would be provision of children’s rides and games in class 41. In such instances the applicant should be allowed to transfer their application to the appropriate class and amend their specification to clarify their claim. The guidelines given in paragraphs 4.7 to 4.10 will apply."
         }
       ],
       "cases": [],
       "chunk_ref": "TMM/Part14/4/4/11/2",
-      "content_hash": "sha256:c6fae4fbf8a890bb2de935c94cd1c025ec9de4f9db82fd40352bc9d6bdbd5534",
+      "content_hash": "sha256:0afe5587008f65a93857df69a3af40a8f4a24e9bf87d208c73643ca6ed3593f0",
       "emphasis": [
         {
           "end": 213,
@@ -3287,27 +3484,33 @@
           "text": "children's rides and games in this class"
         },
         {
-          "end": 877,
+          "end": 883,
           "kind": "i",
-          "start": 838,
+          "start": 844,
           "text": "provision of children’s rides and games"
         },
         {
-          "end": 1107,
+          "end": 856,
+          "kind": "strong",
+          "start": 844,
+          "text": "provision of"
+        },
+        {
+          "end": 1113,
           "kind": "i",
-          "start": 1050,
+          "start": 1056,
           "text": "The guidelines given in paragraphs 4.7 to 4.10 will apply"
         },
         {
-          "end": 1107,
+          "end": 1113,
           "kind": "strong",
-          "start": 1050,
+          "start": 1056,
           "text": "The guidelines given in paragraphs 4.7 to 4.10 will apply"
         },
         {
-          "end": 1108,
+          "end": 1114,
           "kind": "strong",
-          "start": 1107,
+          "start": 1113,
           "text": "."
         }
       ],
@@ -3334,16 +3537,171 @@
       "internal_refs": [],
       "kind": "body",
       "links": [],
-      "ordinal": 33,
+      "ordinal": 34,
       "page_ref": "TMM/Part14/4",
       "provisions": [],
       "tables": [],
-      "text": "The second category is not as clear cut, and concerns issues which often arise after evidence showing actual use of the trade mark has been submitted. This category covers claims such as children’s rides and games in class 28. On the face of it this claim is valid, and should not be questioned in the first report. Significantly however, the wording does not strictly specify that the claim is for goods or limits or qualifies the claim in any way. That is, the claim is not along the lines of goods being children’s rides and games or children's rides and games in this class. In some instances it will become clear during the course of examination, including perhaps consideration of evidence of use of the trade mark, that the intended coverage was actually for services and not for goods. An example of such an instance would be for provision of children’s rides and games in class 41. In such instances the applicant should be allowed to transfer their application to the appropriate class and amend their specification to clarify their claim. The guidelines given in paragraphs 4.7 to 4.10 will apply."
+      "text": "The second category is not as clear cut, and concerns issues which often arise after evidence showing actual use of the trade mark has been submitted. This category covers claims such as children’s rides and games in class 28. On the face of it this claim is valid, and should not be questioned in the first report. Significantly however, the wording does not strictly specify that the claim is for goods or limits or qualifies the claim in any way. That is, the claim is not along the lines of goods being children’s rides and games or children's rides and games in this class. In some instances it will become clear during examination, including perhaps consideration of evidence of use of the trade mark, that the intended coverage was actually for services and not for goods. An example of a suitable amendment in such an instance would be provision of children’s rides and games in class 41. In such instances the applicant should be allowed to transfer their application to the appropriate class and amend their specification to clarify their claim. The guidelines given in paragraphs 4.7 to 4.10 will apply."
+    },
+    {
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "If typos, spelling or punctuation errors do not have any effect on the scope of the goods or services being claimed, the examiner should change them on the system, and make a record in their working notes that this has been done. This should only be done where there is no ambiguity regarding what the correct spelling or punctuation should have been."
+        },
+        {
+          "kind": "paragraph",
+          "text": "If these do affect the scope of the claim (and punctuation often will), then the matters need to be raised. If you are examining an IRDA, please consult your team leader only if the IRDA contains serious typographical errors that affect the scope of the claim."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Punctuation which is clear should not be queried or changed merely to fit in with an examiner's particular style (e.g. there is no need to delete a comma before the word \"and\")."
+        },
+        {
+          "kind": "paragraph",
+          "text": "The presence of identical, duplicated claims in the same class does not affect the scope of the claim. As such, there is no need to request the removal of duplications."
+        }
+      ],
+      "cases": [],
+      "chunk_ref": "TMM/Part14/4/4/12",
+      "content_hash": "sha256:cc01a0ccd4a21f4d38d890b448807e3c184e169271b15a945b0232255f6d4763",
+      "emphasis": [
+        {
+          "end": 47,
+          "kind": "strong",
+          "start": 41,
+          "text": "do not"
+        },
+        {
+          "end": 363,
+          "kind": "strong",
+          "start": 361,
+          "text": "do"
+        }
+      ],
+      "fragment": null,
+      "heading_path": [
+        "Part 14 Classification of Goods and Services",
+        "14.4. Classification procedures in examination",
+        "4.12 Application includes obvious typos, spelling or punctuation errors or duplicate items"
+      ],
+      "heading_source": "emphasis",
+      "headings": [
+        {
+          "level": 3,
+          "ref": "TMM/Part14/4/4/12",
+          "source": "emphasis"
+        }
+      ],
+      "internal_refs": [],
+      "kind": "body",
+      "links": [],
+      "ordinal": 35,
+      "page_ref": "TMM/Part14/4",
+      "provisions": [],
+      "tables": [],
+      "text": "If typos, spelling or punctuation errors do not have any effect on the scope of the goods or services being claimed, the examiner should change them on the system, and make a record in their working notes that this has been done. This should only be done where there is no ambiguity regarding what the correct spelling or punctuation should have been. If these do affect the scope of the claim (and punctuation often will), then the matters need to be raised. If you are examining an IRDA, please consult your team leader only if the IRDA contains serious typographical errors that affect the scope of the claim. Punctuation which is clear should not be queried or changed merely to fit in with an examiner's particular style (e.g. there is no need to delete a comma before the word \"and\"). The presence of identical, duplicated claims in the same class does not affect the scope of the claim. As such, there is no need to request the removal of duplications."
+    },
+    {
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Classification procedures for IRDAs differ somewhat from national applications. Regulation 4.4 does not apply to IRDAs, and instead regulation 17A.14 prescribes the reasons why the Registrar may object to the specification of an IRDA. Because of these differences in practice, examiners should be especially cautious about treating terms that have been accepted in IRDAs as relevant precedent for whether similar terms should be accepted for a national application."
+        },
+        {
+          "kind": "paragraph",
+          "text": "The classification of IRDAs is checked by WIPO’s International Bureau (IB) before the IRDA is filed with IP Australia. The Madrid Protocol (Article 3(2)) stipulates that the IB exercises control as to the classification of goods and services and in the event of a dispute between an Office of origin and the IB, the opinion of the latter shall prevail."
+        },
+        {
+          "kind": "paragraph",
+          "text": "For this reason, while the Registrar may still object to terms which are too vague for the purposes of classification, incomprehensible, or linguistically incorrect (either in the opinion of the Registrar, or where the terms have already been identified as such by the IB), examiners should be cautious not to raise unnecessary or borderline classification objections. Examiners should consult with their team leader before raising an issue if they are uncertain."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Terms which are on the List of Terms Too Broad for Classification will not always be objectionable when claimed in an IRDA. Objections should only be raised in relation to such terms to the extent that they are too vague for the purposes of classification. For example, an objection may be raised in relation to claims for computer services or electronic goods, because this terminology on its own is too vague to allow proper classification in any class. However, an objection should not be raised for an IRDA claiming detergents in class 3 or nuts in class 31, because while these claims are considered too broad for national applications, they are sufficiently clear to meet WIPO’s examination standards."
+        },
+        {
+          "kind": "paragraph",
+          "text": "IP Australia cannot transfer goods or services to a different class within an IRDA, even if that class is already included in the IRDA."
+        },
+        {
+          "kind": "paragraph",
+          "text": "For more information on IRDA classification practice, see the IR Issues and Guidelines document."
+        }
+      ],
+      "cases": [],
+      "chunk_ref": "TMM/Part14/4/4/13",
+      "content_hash": "sha256:e6a2da0af4584d337e3c54d1496594d1b0e42c203a34e4540c8a61e2f802e8d6",
+      "emphasis": [
+        {
+          "end": 1623,
+          "kind": "i",
+          "start": 1606,
+          "text": "computer services"
+        },
+        {
+          "end": 1644,
+          "kind": "i",
+          "start": 1627,
+          "text": "electronic goods,"
+        },
+        {
+          "end": 1813,
+          "kind": "i",
+          "start": 1803,
+          "text": "detergents"
+        },
+        {
+          "end": 1832,
+          "kind": "i",
+          "start": 1828,
+          "text": "nuts"
+        }
+      ],
+      "fragment": null,
+      "heading_path": [
+        "Part 14 Classification of Goods and Services",
+        "14.4. Classification procedures in examination",
+        "4.13 IRDA classification"
+      ],
+      "heading_source": "emphasis",
+      "headings": [
+        {
+          "level": 3,
+          "ref": "TMM/Part14/4/4/13",
+          "source": "emphasis"
+        }
+      ],
+      "internal_refs": [],
+      "kind": "body",
+      "links": [],
+      "ordinal": 36,
+      "page_ref": "TMM/Part14/4",
+      "provisions": [
+        {
+          "certainty": "default",
+          "extraction": "regex",
+          "id": "TMR1995/r17A.14",
+          "mention": "regulation 17A.14"
+        },
+        {
+          "certainty": "default",
+          "extraction": "regex",
+          "id": "TMR1995/r4.4",
+          "mention": "Regulation 4.4"
+        }
+      ],
+      "tables": [],
+      "text": "Classification procedures for IRDAs differ somewhat from national applications. Regulation 4.4 does not apply to IRDAs, and instead regulation 17A.14 prescribes the reasons why the Registrar may object to the specification of an IRDA. Because of these differences in practice, examiners should be especially cautious about treating terms that have been accepted in IRDAs as relevant precedent for whether similar terms should be accepted for a national application. The classification of IRDAs is checked by WIPO’s International Bureau (IB) before the IRDA is filed with IP Australia. The Madrid Protocol (Article 3(2)) stipulates that the IB exercises control as to the classification of goods and services and in the event of a dispute between an Office of origin and the IB, the opinion of the latter shall prevail. For this reason, while the Registrar may still object to terms which are too vague for the purposes of classification, incomprehensible, or linguistically incorrect (either in the opinion of the Registrar, or where the terms have already been identified as such by the IB), examiners should be cautious not to raise unnecessary or borderline classification objections. Examiners should consult with their team leader before raising an issue if they are uncertain. Terms which are on the List of Terms Too Broad for Classification will not always be objectionable when claimed in an IRDA. Objections should only be raised in relation to such terms to the extent that they are too vague for the purposes of classification. For example, an objection may be raised in relation to claims for computer services or electronic goods, because this terminology on its own is too vague to allow proper classification in any class. However, an objection should not be raised for an IRDA claiming detergents in class 3 or nuts in class 31, because while these claims are considered too broad for national applications, they are sufficiently clear to meet WIPO’s examination standards. IP Australia cannot transfer goods or services to a different class within an IRDA, even if that class is already included in the IRDA. For more information on IRDA classification practice, see the IR Issues and Guidelines document."
     }
   ],
   "page": {
-    "amendment_note": "Terminology updated to reflect legislative changes.",
+    "amendment_note": "Part 14 has recently been reviewed and updated, including changes to Part 14.4.",
     "amendments": [
+      {
+        "date": "2026-11-25",
+        "reason": "Part 14 has recently been reviewed and updated, including changes to Part 14.4."
+      },
       {
         "date": "2024-05-16",
         "reason": "Terminology updated to reflect legislative changes."
@@ -3366,13 +3724,13 @@
       }
     ],
     "archived": false,
-    "content_hash": "sha256:9716d7a22bc9fdc623de60b06e2497df8e4cefb6d03af38e11627db6aa228d02",
-    "crawled_at": "2026-08-03T09:26:04Z",
-    "date_published": "2024-05-16",
+    "content_hash": "sha256:1d98c2a621b02fa4eb189fba37ffd642e1224fc6e338515ed7322b00ba091293",
+    "crawled_at": "2026-11-30T01:08:42Z",
+    "date_published": "2026-11-25",
     "extractor_version": "ingest/0.11.0",
     "h1": "14.4. Classification procedures in examination",
     "images": [],
-    "last_amended": "2024-05-16",
+    "last_amended": "2026-11-25",
     "nav_title": "4. Classification procedures in examination",
     "page_ref": "TMM/Part14/4",
     "part_id": "Part14",

@@ -4,17 +4,42 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Please see Annex A5 for information on using the Goods and Services Search Engine."
+          "text": "The Nice Classification can be accessed via the WIPO website. On this site you can find the alphabetical lists, class headings, explanatory notes, and general remarks."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Past editions and versions of the Nice Classification can be found using the sidebar."
+        },
+        {
+          "kind": "paragraph",
+          "text": "The information files can be particularly helpful when attempting to classify novel goods or services. These files provide additional explanation and background for why certain goods or services are classified in each class. They can be accessed by clicking the ‘i’ icon next to the class number or next to some goods or services entries in the class or alphabetical lists."
+        },
+        {
+          "kind": "paragraph",
+          "text": "All Nice terms are also found within the IP Australia picklist, although they are not specifically marked as Nice terms in IP Australia’s systems. Please see Annex A5 for information on using the Goods and Services Search Engine to search the picklist."
         }
       ],
       "cases": [],
       "chunk_ref": "TMM/Part14/x-annex-a4---searching-the-nice-classification#1",
-      "content_hash": "sha256:cd4f064e5dc7871af9472ebea2c13d8ef685cb3ebff0360cfaa3445d086a011b",
-      "emphasis": [],
+      "content_hash": "sha256:496f6dfecfb5f0ea8b2c52d1534d43b2ff64329e184e6ae7e8880bd018e9ab43",
+      "emphasis": [
+        {
+          "end": 60,
+          "kind": "u",
+          "start": 48,
+          "text": "WIPO website"
+        },
+        {
+          "end": 794,
+          "kind": "u",
+          "start": 786,
+          "text": "Annex A5"
+        }
+      ],
       "fragment": null,
       "heading_path": [
         "Part 14 Classification of Goods and Services",
-        "14. Annex A4 - Searching the NICE classification"
+        "14. Annex A4 - Searching the Nice Classification"
       ],
       "heading_source": null,
       "headings": [],
@@ -28,9 +53,15 @@
       "kind": "annex",
       "links": [
         {
-          "end": 19,
+          "end": 60,
+          "href": "https://www.wipo.int/classifications/nice/nclpub/en/fr/",
+          "start": 48,
+          "text": "WIPO website"
+        },
+        {
+          "end": 794,
           "href": "/trademark/annex-a5---using-the-trade-marks-classification-search",
-          "start": 11,
+          "start": 786,
           "text": "Annex A5"
         }
       ],
@@ -38,12 +69,16 @@
       "page_ref": "TMM/Part14/x-annex-a4---searching-the-nice-classification",
       "provisions": [],
       "tables": [],
-      "text": "Please see Annex A5 for information on using the Goods and Services Search Engine."
+      "text": "The Nice Classification can be accessed via the WIPO website. On this site you can find the alphabetical lists, class headings, explanatory notes, and general remarks. Past editions and versions of the Nice Classification can be found using the sidebar. The information files can be particularly helpful when attempting to classify novel goods or services. These files provide additional explanation and background for why certain goods or services are classified in each class. They can be accessed by clicking the ‘i’ icon next to the class number or next to some goods or services entries in the class or alphabetical lists. All Nice terms are also found within the IP Australia picklist, although they are not specifically marked as Nice terms in IP Australia’s systems. Please see Annex A5 for information on using the Goods and Services Search Engine to search the picklist."
     }
   ],
   "page": {
-    "amendment_note": "Update hyperlinks",
+    "amendment_note": "Part 14 has recently been reviewed and updated, including changes to Annex A4.",
     "amendments": [
+      {
+        "date": "2026-11-25",
+        "reason": "Part 14 has recently been reviewed and updated, including changes to Annex A4."
+      },
       {
         "date": "2022-04-20",
         "reason": "Update hyperlinks"
@@ -54,13 +89,13 @@
       }
     ],
     "archived": false,
-    "content_hash": "sha256:53af9588235f5bc9122dfa4daecc76d2cf2ae91e393aa7f97b19ee61d12bf99a",
-    "crawled_at": "2026-08-03T09:26:04Z",
-    "date_published": "2022-04-20",
+    "content_hash": "sha256:079ace79b8568b8671c950f2902bb540136be40cca216d724f859f6a68e9a234",
+    "crawled_at": "2026-11-30T01:08:42Z",
+    "date_published": "2026-11-25",
     "extractor_version": "ingest/0.11.0",
-    "h1": "14. Annex A4 - Searching the NICE classification",
+    "h1": "14. Annex A4 - Searching the Nice Classification",
     "images": [],
-    "last_amended": "2022-04-20",
+    "last_amended": "2026-11-25",
     "nav_title": "Annex A4 - Searching the NICE classification",
     "page_ref": "TMM/Part14/x-annex-a4---searching-the-nice-classification",
     "part_id": "Part14",
