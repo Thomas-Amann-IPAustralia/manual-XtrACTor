@@ -8,21 +8,36 @@
         },
         {
           "kind": "paragraph",
-          "text": "The Trade Marks Classification Search searches a database of over 200,000 pre-approved goods and services in the 45 classes."
+          "text": "The Trade Marks Classification Search searches a database of over 120,000 pre-approved goods and services in the 45 classes."
         },
         {
           "kind": "paragraph",
           "text": "The Trade Marks Classification Search is available to examiners via RIO Dashboard > Register Search, under the heading ‘Classification search’ accessible from the drop-down menu in the top right corner of the screen."
         },
         {
+          "kind": "image",
+          "src": "/sites/default/files/trademark/image/4237864964.png"
+        },
+        {
           "kind": "paragraph",
           "text": "For external users, the Trade Marks Classification Search is also available from the Advanced Search screen of the Australian Trade Mark Search."
+        },
+        {
+          "kind": "image",
+          "src": "/sites/default/files/trademark/image/624755884.png"
         }
       ],
       "cases": [],
       "chunk_ref": "TMM/Part14/x-annex-a5---using-the-trade-marks-classification-search/searching-for-goods-and-services",
-      "content_hash": "sha256:bd98382afd7529186027218c5d9c4ac73a6513b032782dc654f0efbac5373424",
-      "emphasis": [],
+      "content_hash": "sha256:114f90c1be821eb0e8ebc97da91d756614e6fba9dc8bec26a00c3298ca96ce22",
+      "emphasis": [
+        {
+          "end": 72,
+          "kind": "u",
+          "start": 39,
+          "text": "Trade Marks Classification Search"
+        }
+      ],
       "fragment": null,
       "heading_path": [
         "Part 14 Classification of Goods and Services",
@@ -51,7 +66,7 @@
       "page_ref": "TMM/Part14/x-annex-a5---using-the-trade-marks-classification-search",
       "provisions": [],
       "tables": [],
-      "text": "This document describes how to use the Trade Marks Classification Search. The Trade Marks Classification Search searches a database of over 200,000 pre-approved goods and services in the 45 classes. The Trade Marks Classification Search is available to examiners via RIO Dashboard > Register Search, under the heading ‘Classification search’ accessible from the drop-down menu in the top right corner of the screen. For external users, the Trade Marks Classification Search is also available from the Advanced Search screen of the Australian Trade Mark Search."
+      "text": "This document describes how to use the Trade Marks Classification Search. The Trade Marks Classification Search searches a database of over 120,000 pre-approved goods and services in the 45 classes. The Trade Marks Classification Search is available to examiners via RIO Dashboard > Register Search, under the heading ‘Classification search’ accessible from the drop-down menu in the top right corner of the screen. For external users, the Trade Marks Classification Search is also available from the Advanced Search screen of the Australian Trade Mark Search."
     },
     {
       "blocks": [
@@ -78,6 +93,10 @@
           "depth": 1,
           "kind": "list_item",
           "text": "Can access complete class lists and read a description of the class by clicking on the Class Number heading under the ‘Goods’ and ‘Services’ tabs"
+        },
+        {
+          "kind": "image",
+          "src": "/sites/default/files/trademark/image/3022397202.png"
         }
       ],
       "cases": [],
@@ -137,6 +156,10 @@
           "depth": 1,
           "kind": "list_item",
           "text": "Can access complete class lists and read a description of the class by clicking on the Class Number heading"
+        },
+        {
+          "kind": "image",
+          "src": "/sites/default/files/trademark/image/3142683356.png"
         }
       ],
       "cases": [],
@@ -196,6 +219,10 @@
           "depth": 1,
           "kind": "list_item",
           "text": "Can access complete class lists and read a description of the class by clicking on the Class Number heading"
+        },
+        {
+          "kind": "image",
+          "src": "/sites/default/files/trademark/image/2384542095.png"
         }
       ],
       "cases": [],
@@ -255,6 +282,10 @@
           "depth": 1,
           "kind": "list_item",
           "text": "Searching for CARD* AND IDENT* will find IDENTITY CARDS, IDENTIFICATION CARDS, CARDS FOR IDENTIFICATION PURPOSES etc"
+        },
+        {
+          "kind": "image",
+          "src": "/sites/default/files/trademark/image/552679536.png"
         }
       ],
       "cases": [],
@@ -304,6 +335,10 @@
           "depth": 1,
           "kind": "list_item",
           "text": "You may conduct this search with AND in capitals or lowercase"
+        },
+        {
+          "kind": "image",
+          "src": "/sites/default/files/trademark/image/4224557618.png"
         }
       ],
       "cases": [],
@@ -358,6 +393,10 @@
           "depth": 1,
           "kind": "list_item",
           "text": "The complete class lists are for information only and should not be copied directly into applications"
+        },
+        {
+          "kind": "image",
+          "src": "/sites/default/files/trademark/image/3637239046.png"
         }
       ],
       "cases": [],
@@ -389,8 +428,12 @@
     }
   ],
   "page": {
-    "amendment_note": "Updated to remove references to AU determinations, updated search tool screenshots and instructions to reflect new semantic search tool.",
+    "amendment_note": "Minor formatting update.",
     "amendments": [
+      {
+        "date": "2026-11-25",
+        "reason": "Minor formatting update."
+      },
       {
         "date": "2024-08-19",
         "reason": "Updated to remove references to AU determinations, updated search tool screenshots and instructions to reflect new semantic search tool."
@@ -409,13 +452,46 @@
       }
     ],
     "archived": false,
-    "content_hash": "sha256:df80d9c2d5cc34d7ccdd00d166b9643dd6c2a1eb1e464a66f90391990ae265d1",
-    "crawled_at": "2026-08-03T09:26:04Z",
-    "date_published": "2024-08-19",
+    "content_hash": "sha256:21e9e2236be8684d15010a6bbba75b16b1f81a10e993728739ad17228323e809",
+    "crawled_at": "2026-12-14T08:34:23Z",
+    "date_published": "2026-11-25",
     "extractor_version": "ingest/0.11.0",
     "h1": "14. Annex A5 - Using the Trade Marks Classification Search",
-    "images": [],
-    "last_amended": "2024-08-19",
+    "images": [
+      {
+        "alt": null,
+        "src": "/sites/default/files/trademark/image/2384542095.png"
+      },
+      {
+        "alt": null,
+        "src": "/sites/default/files/trademark/image/3022397202.png"
+      },
+      {
+        "alt": null,
+        "src": "/sites/default/files/trademark/image/3142683356.png"
+      },
+      {
+        "alt": null,
+        "src": "/sites/default/files/trademark/image/3637239046.png"
+      },
+      {
+        "alt": null,
+        "src": "/sites/default/files/trademark/image/4224557618.png"
+      },
+      {
+        "alt": null,
+        "src": "/sites/default/files/trademark/image/4237864964.png"
+      },
+      {
+        "alt": null,
+        "src": "/sites/default/files/trademark/image/552679536.png"
+      },
+      {
+        "alt": null,
+        "src": "/sites/default/files/trademark/image/624755884.png"
+      }
+    ],
+    "last_amended": "2026-11-25",
     "nav_title": "Annex A5 - Using the Trade Marks Classification Search",
     "page_ref": "TMM/Part14/x-annex-a5---using-the-trade-marks-classification-search",
     "part_id": "Part14",
