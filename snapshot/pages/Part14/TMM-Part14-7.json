@@ -4,11 +4,19 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "The interpretation of specifications of goods and services is a question of construction of that statement, and specifications will be strictly construed. This means that it will be the ordinary meaning conveyed by the wording of the claim itself rather than the applicant’s subjective intentions that determines the scope of a claim (for guidance, see Nikkken Wellness Pty Ltd v van Voorst [2003] FCA 816, [40], [44]; Daiquiri Rum Trade Mark [1969] RPC 600)."
+          "text": "The interpretation of specifications of goods and services is a question of construction of that statement. The Register is intended to speak for itself, and specifications will be strictly construed. This means that it will be the ordinary meaning conveyed by the wording of the claim itself rather than the applicant’s subjective intentions or their actual use of their trade mark that determines the scope of a claim (for guidance, see Killer Queen, LLC v Taylor [2024] FCAFC 149, [57]; Nikken Wellness Pty Ltd v van Voorst [2003] FCA 816, [40], [44]; Daiquiri Rum Trade Mark [1969] RPC 600)."
         },
         {
           "kind": "paragraph",
-          "text": "The terminology of claims is therefore important in determining the scope of a particular application or registration. When in doubt, dictionary definitions should be utilised to assist an examiner in interpreting the scope of a particular claim. Internet research may also be utilised to identify the meaning of terms which are not found in the dictionary, such as specialised trade terms. It is also permissible to give some regard to extrinsic materials such as the NICE Classification where there is ambiguity in the meaning of a claim (see Trident Seafoods Corporation v Trident Foods Pty Limited [2018] FCA 1490, [48]-[61], Flexopack S.A. Plastics Industry v Flexopack Australia Pty Ltd [2016] FCA 235, [74]). Each specification must however be read and interpreted on its individual merit."
+          "text": "The terminology of claims is therefore important in determining the scope of a particular application or registration. Words should normally be given their ordinary English meaning, which may be established through dictionary definitions. Specifications should be interpreted according to how they would be understood by others in the same field, which may sometimes differ from the ordinary English meaning, and so internet research may also be utilised to identify the meaning of specialised trade terms."
+        },
+        {
+          "kind": "paragraph",
+          "text": "A broad claim will encompass any more specific subset of goods or services that would notionally fall within the scope of the broad claim. For example, a broad claim for retail and wholesale services will notionally encompass retail or wholesale services provided in relation to any particular good, no matter how specific (see Enagic Co Ltd v Horizons (Asia) Pty Ltd (No 3) [2021] FCA 1512)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "The meaning and scope of a claim is not dictated by the class within which it is classified. The classification system is purely administrative in nature. This means that a broad claim may effectively cover goods or services which properly fall in multiple classes (Killer Queen, LLC v Taylor [2024] FCAFC 149). For example, a claim in class 32 for non-alcoholic beverages will cover not just those beverages that are classified in class 32, but also those in other classes, such as coffee beverages in class 30 (Energy Beverages LLC v Cantarella Bros Pty Ltd [2023] FCAFC 44)."
         }
       ],
       "cases": [
@@ -21,43 +29,80 @@
           "id": "CASE/2003/FCA/816"
         },
         {
-          "citation": "[2016] FCA 235",
-          "id": "CASE/2016/FCA/235"
+          "citation": "[2021] FCA 1512",
+          "id": "CASE/2021/FCA/1512"
         },
         {
-          "citation": "[2018] FCA 1490",
-          "id": "CASE/2018/FCA/1490"
+          "citation": "[2023] FCAFC 44",
+          "id": "CASE/2023/FCAFC/44"
+        },
+        {
+          "citation": "[2024] FCAFC 149",
+          "id": "CASE/2024/FCAFC/149"
         }
       ],
-      "chunk_ref": "TMM/Part14/7/7/1",
-      "content_hash": "sha256:9cbd8d41bb52a918b69a815b952d9d5e9dc367fa5abf8db4a2e716a85a625e0b",
+      "chunk_ref": "TMM/Part14/7/7/1~1",
+      "content_hash": "sha256:646f2ceaf3fcff14dd958c5ee2771aab20e59d41464c0ca8d4346fac5842ddf2",
       "emphasis": [
         {
-          "end": 390,
+          "end": 465,
           "kind": "i",
-          "start": 353,
-          "text": "Nikkken Wellness Pty Ltd v van Voorst"
+          "start": 439,
+          "text": "Killer Queen, LLC v Taylor"
         },
         {
-          "end": 442,
+          "end": 526,
           "kind": "i",
-          "start": 419,
+          "start": 490,
+          "text": "Nikken Wellness Pty Ltd v van Voorst"
+        },
+        {
+          "end": 578,
+          "kind": "i",
+          "start": 555,
           "text": "Daiquiri Rum Trade Mark"
         },
         {
-          "end": 1061,
+          "end": 1302,
           "kind": "i",
-          "start": 1005,
-          "text": "Trident Seafoods Corporation v Trident Foods Pty Limited"
+          "start": 1273,
+          "text": "retail and wholesale services"
         },
         {
-          "end": 1152,
+          "end": 1477,
           "kind": "i",
-          "start": 1090,
-          "text": "Flexopack S.A. Plastics Industry v Flexopack Australia Pty Ltd"
+          "start": 1431,
+          "text": "Enagic Co Ltd v Horizons (Asia) Pty Ltd (No 3)"
+        },
+        {
+          "end": 1787,
+          "kind": "i",
+          "start": 1761,
+          "text": "Killer Queen, LLC v Taylor"
+        },
+        {
+          "end": 1867,
+          "kind": "i",
+          "start": 1844,
+          "text": "non-alcoholic beverages"
+        },
+        {
+          "end": 1994,
+          "kind": "i",
+          "start": 1978,
+          "text": "coffee beverages"
+        },
+        {
+          "end": 2054,
+          "kind": "i",
+          "start": 2008,
+          "text": "Energy Beverages LLC v Cantarella Bros Pty Ltd"
         }
       ],
-      "fragment": null,
+      "fragment": {
+        "count": 2,
+        "index": 1
+      },
       "heading_path": [
         "Part 14 Classification of Goods and Services",
         "14.7. Interpretation of specifications",
@@ -67,7 +112,7 @@
       "headings": [
         {
           "level": 3,
-          "ref": "TMM/Part14/7/7/1",
+          "ref": "TMM/Part14/7/7/1~1",
           "source": "markup"
         }
       ],
@@ -78,53 +123,117 @@
       "page_ref": "TMM/Part14/7",
       "provisions": [],
       "tables": [],
-      "text": "The interpretation of specifications of goods and services is a question of construction of that statement, and specifications will be strictly construed. This means that it will be the ordinary meaning conveyed by the wording of the claim itself rather than the applicant’s subjective intentions that determines the scope of a claim (for guidance, see Nikkken Wellness Pty Ltd v van Voorst [2003] FCA 816, [40], [44]; Daiquiri Rum Trade Mark [1969] RPC 600). The terminology of claims is therefore important in determining the scope of a particular application or registration. When in doubt, dictionary definitions should be utilised to assist an examiner in interpreting the scope of a particular claim. Internet research may also be utilised to identify the meaning of terms which are not found in the dictionary, such as specialised trade terms. It is also permissible to give some regard to extrinsic materials such as the NICE Classification where there is ambiguity in the meaning of a claim (see Trident Seafoods Corporation v Trident Foods Pty Limited [2018] FCA 1490, [48]-[61], Flexopack S.A. Plastics Industry v Flexopack Australia Pty Ltd [2016] FCA 235, [74]). Each specification must however be read and interpreted on its individual merit."
+      "text": "The interpretation of specifications of goods and services is a question of construction of that statement. The Register is intended to speak for itself, and specifications will be strictly construed. This means that it will be the ordinary meaning conveyed by the wording of the claim itself rather than the applicant’s subjective intentions or their actual use of their trade mark that determines the scope of a claim (for guidance, see Killer Queen, LLC v Taylor [2024] FCAFC 149, [57]; Nikken Wellness Pty Ltd v van Voorst [2003] FCA 816, [40], [44]; Daiquiri Rum Trade Mark [1969] RPC 600). The terminology of claims is therefore important in determining the scope of a particular application or registration. Words should normally be given their ordinary English meaning, which may be established through dictionary definitions. Specifications should be interpreted according to how they would be understood by others in the same field, which may sometimes differ from the ordinary English meaning, and so internet research may also be utilised to identify the meaning of specialised trade terms. A broad claim will encompass any more specific subset of goods or services that would notionally fall within the scope of the broad claim. For example, a broad claim for retail and wholesale services will notionally encompass retail or wholesale services provided in relation to any particular good, no matter how specific (see Enagic Co Ltd v Horizons (Asia) Pty Ltd (No 3) [2021] FCA 1512) The meaning and scope of a claim is not dictated by the class within which it is classified. The classification system is purely administrative in nature. This means that a broad claim may effectively cover goods or services which properly fall in multiple classes (Killer Queen, LLC v Taylor [2024] FCAFC 149). For example, a claim in class 32 for non-alcoholic beverages will cover not just those beverages that are classified in class 32, but also those in other classes, such as coffee beverages in class 30 (Energy Beverages LLC v Cantarella Bros Pty Ltd [2023] FCAFC 44)."
     },
     {
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "The section titled Guidance for the User in the NICE Classification provides information on the function and scope of the class headings. The opening sentence states “The class headings indicate in a general manner the fields to which the goods and services in principle belong.” This heavily qualified statement makes it clear that a claim for a class heading does not equate to a specific claim for all the particular goods or services placed in that class."
-        },
-        {
-          "kind": "paragraph",
-          "text": "An application which claims a class heading covers only the goods or services actually specified in the heading, or clearly encompassed by the heading. Such a claim does not cover all the items in the class, and is not equivalent to a claim for all goods or all services. This is particularly relevant if an amendment is requested which mentions goods or services not specifically referred to in the class heading. Such an amendment should be considered carefully as it may in fact increase the scope of the application (paragraph 4.8.4 gives an example of this) and therefore may not be acceptable under section 65 of the Act (see paragraph 4.2)."
+          "text": "This will not be the case where the applicant has specifically used wording like ‘in this class’ or ‘not in other classes’ to limit their claims. In such cases, the claim will only cover the relevant goods or services that were properly classified in that class according to the edition of the Nice Classification that was in force at the time of filing."
         }
       ],
       "cases": [],
-      "chunk_ref": "TMM/Part14/7/7/2",
-      "content_hash": "sha256:de9ba0f47ae3503cd5aefe26b0b4c93601fb8332253b28b9457b8d8e7471f229",
-      "emphasis": [
+      "chunk_ref": "TMM/Part14/7/7/1~2",
+      "content_hash": "sha256:e0853be0be020a97e7ee671f0af354250732bf56465de03b962295580735e796",
+      "emphasis": [],
+      "fragment": {
+        "count": 2,
+        "index": 2
+      },
+      "heading_path": [
+        "Part 14 Classification of Goods and Services",
+        "14.7. Interpretation of specifications",
+        "7.1 General Guidance"
+      ],
+      "heading_source": "markup",
+      "headings": [
         {
-          "end": 40,
-          "kind": "i",
-          "start": 19,
-          "text": "Guidance for the User"
-        },
-        {
-          "end": 279,
-          "kind": "i",
-          "start": 166,
-          "text": "“The class headings indicate in a general manner the fields to which the goods and services in principle belong.”"
-        },
-        {
-          "end": 610,
-          "kind": "i",
-          "start": 460,
-          "text": "An application which claims a class heading covers only the goods or services actually specified in the heading, or clearly encompassed by the heading"
-        },
-        {
-          "end": 610,
-          "kind": "strong",
-          "start": 460,
-          "text": "An application which claims a class heading covers only the goods or services actually specified in the heading, or clearly encompassed by the heading"
+          "level": 3,
+          "ref": "TMM/Part14/7/7/1~1",
+          "source": "markup"
         }
       ],
+      "internal_refs": [],
+      "kind": "body",
+      "links": [],
+      "ordinal": 2,
+      "page_ref": "TMM/Part14/7",
+      "provisions": [],
+      "tables": [],
+      "text": "This will not be the case where the applicant has specifically used wording like ‘in this class’ or ‘not in other classes’ to limit their claims. In such cases, the claim will only cover the relevant goods or services that were properly classified in that class according to the edition of the Nice Classification that was in force at the time of filing."
+    },
+    {
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Extrinsic materials may be used to help identify the meaning that the specification would ordinarily convey to others in the same field. Standard English dictionaries should be the starting point, with wider internet research and specialised trade definitions used where it appears that those more specialised meanings are how other traders in the same field would understand the words. Where there are competing definitions or interpretations of a claim, the meaning that would be most likely to be understood by persons engaged in the relevant trade should be preferred."
+        },
+        {
+          "kind": "paragraph",
+          "text": "The Nice Classification should not normally be used to interpret the meaning of the specification or the scope of claims. As the classification system is administrative in nature, the class in which a claim is made is not determinative of its scope. Further, as a specification should be interpreted according to how an interested trader in the relevant field would interpret it, the Explanatory Notes, General Remarks and Information Files should not be relied on to interpret a claim except so far as they help to confirm the ordinary English meaning of a term."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Exceptions include where an applicant has explicitly referred to the Nice Classification system as part of their claim, for example by limiting it to goods or services ‘in this class’ or ‘not included in other classes’. In this case, the scope may be determined by the edition of the Nice Classification that was in force at the application’s priority date."
+        }
+      ],
+      "cases": [],
+      "chunk_ref": "TMM/Part14/7/7/1/1",
+      "content_hash": "sha256:5aab71a688613a7a58091fa9323bfcb4d35a25896d525246597ac98964d70871",
+      "emphasis": [],
       "fragment": null,
       "heading_path": [
         "Part 14 Classification of Goods and Services",
         "14.7. Interpretation of specifications",
-        "7.2 The scope of class headings"
+        "7.1 General Guidance",
+        "7.1.1 Use of extrinsic materials"
+      ],
+      "heading_source": "emphasis",
+      "headings": [
+        {
+          "level": 3,
+          "ref": "TMM/Part14/7/7/1~1",
+          "source": "markup"
+        },
+        {
+          "level": 4,
+          "ref": "TMM/Part14/7/7/1/1",
+          "source": "emphasis"
+        }
+      ],
+      "internal_refs": [],
+      "kind": "body",
+      "links": [],
+      "ordinal": 3,
+      "page_ref": "TMM/Part14/7",
+      "provisions": [],
+      "tables": [],
+      "text": "Extrinsic materials may be used to help identify the meaning that the specification would ordinarily convey to others in the same field. Standard English dictionaries should be the starting point, with wider internet research and specialised trade definitions used where it appears that those more specialised meanings are how other traders in the same field would understand the words. Where there are competing definitions or interpretations of a claim, the meaning that would be most likely to be understood by persons engaged in the relevant trade should be preferred. The Nice Classification should not normally be used to interpret the meaning of the specification or the scope of claims. As the classification system is administrative in nature, the class in which a claim is made is not determinative of its scope. Further, as a specification should be interpreted according to how an interested trader in the relevant field would interpret it, the Explanatory Notes, General Remarks and Information Files should not be relied on to interpret a claim except so far as they help to confirm the ordinary English meaning of a term. Exceptions include where an applicant has explicitly referred to the Nice Classification system as part of their claim, for example by limiting it to goods or services ‘in this class’ or ‘not included in other classes’. In this case, the scope may be determined by the edition of the Nice Classification that was in force at the application’s priority date."
+    },
+    {
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Homonyms are words which share the same spelling with another word (or words) but have a completely different meaning. For example, ‘nuts’ could refer to edible plant matter or to metal hardware. ‘Glasses’ could refer to eyeglasses or to glassware for drinking."
+        },
+        {
+          "kind": "paragraph",
+          "text": "In such cases, it would be unreasonable to interpret the meaning and scope of the claim as extending across multiple categories of completely different goods simply because the words are spelled the same way. Instead, to determine the scope of homonyms, regard should be given first to the context of the surrounding claims. For example, in a specification for ‘metal materials for building and construction; screws; nuts;’, the context makes it clear that the applicant is claiming nuts in the nature of hardware."
+        },
+        {
+          "kind": "paragraph",
+          "text": "In rare cases where a homonymous claim appears alone and may indicate goods in more than one class (e.g. ‘nuts’), it should be queried."
+        }
+      ],
+      "cases": [],
+      "chunk_ref": "TMM/Part14/7/7/2",
+      "content_hash": "sha256:b004d5cf24172b006d364b0a68b03a6bfab7bd3ab12a11b5ad2b1cfba9c7fdf2",
+      "emphasis": [],
+      "fragment": null,
+      "heading_path": [
+        "Part 14 Classification of Goods and Services",
+        "14.7. Interpretation of specifications",
+        "7.2 Homonyms"
       ],
       "heading_source": "markup",
       "headings": [
@@ -137,35 +246,45 @@
       "internal_refs": [],
       "kind": "body",
       "links": [],
-      "ordinal": 2,
+      "ordinal": 4,
       "page_ref": "TMM/Part14/7",
-      "provisions": [
-        {
-          "certainty": "default",
-          "extraction": "regex",
-          "id": "TMA1995/s65",
-          "mention": "section 65"
-        }
-      ],
+      "provisions": [],
       "tables": [],
-      "text": "The section titled Guidance for the User in the NICE Classification provides information on the function and scope of the class headings. The opening sentence states “The class headings indicate in a general manner the fields to which the goods and services in principle belong.” This heavily qualified statement makes it clear that a claim for a class heading does not equate to a specific claim for all the particular goods or services placed in that class. An application which claims a class heading covers only the goods or services actually specified in the heading, or clearly encompassed by the heading. Such a claim does not cover all the items in the class, and is not equivalent to a claim for all goods or all services. This is particularly relevant if an amendment is requested which mentions goods or services not specifically referred to in the class heading. Such an amendment should be considered carefully as it may in fact increase the scope of the application (paragraph 4.8.4 gives an example of this) and therefore may not be acceptable under section 65 of the Act (see paragraph 4.2)."
+      "text": "Homonyms are words which share the same spelling with another word (or words) but have a completely different meaning. For example, ‘nuts’ could refer to edible plant matter or to metal hardware. ‘Glasses’ could refer to eyeglasses or to glassware for drinking. In such cases, it would be unreasonable to interpret the meaning and scope of the claim as extending across multiple categories of completely different goods simply because the words are spelled the same way. Instead, to determine the scope of homonyms, regard should be given first to the context of the surrounding claims. For example, in a specification for ‘metal materials for building and construction; screws; nuts;’, the context makes it clear that the applicant is claiming nuts in the nature of hardware. In rare cases where a homonymous claim appears alone and may indicate goods in more than one class (e.g. ‘nuts’), it should be queried."
     },
     {
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "The following guidance should provide some assistance in interpreting wording commonly found in specifications of goods/services that may or may not limit a claim. Please note that these are only guidelines, and the terms should always be interpreted in the context of the claim as a whole, which may affect the extent to which they limit the claim."
+          "text": "As noted above, applicants may use entire class headings in their specification of goods or services."
+        },
+        {
+          "kind": "paragraph",
+          "text": "An application which claims a class heading covers only the goods or services actually specified in the heading, or clearly encompassed by the heading. Such a claim does not cover all the items in the class, and is not equivalent to a claim for all goods or all services. This is particularly relevant if an amendment is requested which mentions goods or services not specifically referred to in the class heading. Such an amendment should be considered carefully as it may in fact increase the scope of the application (paragraph 4.8.4 gives an example of this) and therefore may not be acceptable under section 65 of the Act (see paragraph 4.2)."
         }
       ],
       "cases": [],
       "chunk_ref": "TMM/Part14/7/7/3",
-      "content_hash": "sha256:298400ff03f5aff79930a03d99bf1c801ba36819d37714b5ac76e0241b3d1cba",
-      "emphasis": [],
+      "content_hash": "sha256:f2d7176a4c2eeb8ae67f6b9d58e3f17a2255edac9ffe38503a98af506dd27d97",
+      "emphasis": [
+        {
+          "end": 252,
+          "kind": "i",
+          "start": 102,
+          "text": "An application which claims a class heading covers only the goods or services actually specified in the heading, or clearly encompassed by the heading"
+        },
+        {
+          "end": 252,
+          "kind": "strong",
+          "start": 102,
+          "text": "An application which claims a class heading covers only the goods or services actually specified in the heading, or clearly encompassed by the heading"
+        }
+      ],
       "fragment": null,
       "heading_path": [
         "Part 14 Classification of Goods and Services",
         "14.7. Interpretation of specifications",
-        "7.3 Limiting and Non-Limiting Words"
+        "7.3 The scope of class headings"
       ],
       "heading_source": "markup",
       "headings": [
@@ -178,11 +297,52 @@
       "internal_refs": [],
       "kind": "body",
       "links": [],
-      "ordinal": 3,
+      "ordinal": 5,
+      "page_ref": "TMM/Part14/7",
+      "provisions": [
+        {
+          "certainty": "default",
+          "extraction": "regex",
+          "id": "TMA1995/s65",
+          "mention": "section 65"
+        }
+      ],
+      "tables": [],
+      "text": "As noted above, applicants may use entire class headings in their specification of goods or services. An application which claims a class heading covers only the goods or services actually specified in the heading, or clearly encompassed by the heading. Such a claim does not cover all the items in the class, and is not equivalent to a claim for all goods or all services. This is particularly relevant if an amendment is requested which mentions goods or services not specifically referred to in the class heading. Such an amendment should be considered carefully as it may in fact increase the scope of the application (paragraph 4.8.4 gives an example of this) and therefore may not be acceptable under section 65 of the Act (see paragraph 4.2)."
+    },
+    {
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "The following guidance assists in interpreting wording commonly found in specifications of goods/services that may or may not limit a claim. Please note that these are only guidelines, and the terms should always be interpreted in the context of the claim as a whole, which may affect the extent to which they limit the claim."
+        }
+      ],
+      "cases": [],
+      "chunk_ref": "TMM/Part14/7/7/4",
+      "content_hash": "sha256:da7b2731b3a475c613aa8a43624671ddf53cb36950559b4d92e2ca39ef4b28c0",
+      "emphasis": [],
+      "fragment": null,
+      "heading_path": [
+        "Part 14 Classification of Goods and Services",
+        "14.7. Interpretation of specifications",
+        "7.4 Limiting and Non-Limiting Words"
+      ],
+      "heading_source": "markup",
+      "headings": [
+        {
+          "level": 3,
+          "ref": "TMM/Part14/7/7/4",
+          "source": "markup"
+        }
+      ],
+      "internal_refs": [],
+      "kind": "body",
+      "links": [],
+      "ordinal": 6,
       "page_ref": "TMM/Part14/7",
       "provisions": [],
       "tables": [],
-      "text": "The following guidance should provide some assistance in interpreting wording commonly found in specifications of goods/services that may or may not limit a claim. Please note that these are only guidelines, and the terms should always be interpreted in the context of the claim as a whole, which may affect the extent to which they limit the claim."
+      "text": "The following guidance assists in interpreting wording commonly found in specifications of goods/services that may or may not limit a claim. Please note that these are only guidelines, and the terms should always be interpreted in the context of the claim as a whole, which may affect the extent to which they limit the claim."
     },
     {
       "blocks": [
@@ -256,7 +416,7 @@
         }
       ],
       "cases": [],
-      "chunk_ref": "TMM/Part14/7/7/3/1",
+      "chunk_ref": "TMM/Part14/7/7/4/1",
       "content_hash": "sha256:06bbe88c5834a7a949fb7d3ea88ba0392614f7ce1ec49715ee27648fa005b8c3",
       "emphasis": [
         {
@@ -270,26 +430,26 @@
       "heading_path": [
         "Part 14 Classification of Goods and Services",
         "14.7. Interpretation of specifications",
-        "7.3 Limiting and Non-Limiting Words",
-        "7.3.1 Wording that limits a claim:"
+        "7.4 Limiting and Non-Limiting Words",
+        "7.4.1 Wording that limits a claim:"
       ],
       "heading_source": "emphasis",
       "headings": [
         {
           "level": 3,
-          "ref": "TMM/Part14/7/7/3",
+          "ref": "TMM/Part14/7/7/4",
           "source": "markup"
         },
         {
           "level": 4,
-          "ref": "TMM/Part14/7/7/3/1",
+          "ref": "TMM/Part14/7/7/4/1",
           "source": "emphasis"
         }
       ],
       "internal_refs": [],
       "kind": "body",
       "links": [],
-      "ordinal": 4,
+      "ordinal": 7,
       "page_ref": "TMM/Part14/7",
       "provisions": [],
       "tables": [],
@@ -346,7 +506,7 @@
         }
       ],
       "cases": [],
-      "chunk_ref": "TMM/Part14/7/7/3/2",
+      "chunk_ref": "TMM/Part14/7/7/4/2",
       "content_hash": "sha256:0b0b93916d9001c701e7205a44ff539a89bec09fe9655fd22b397098ad9fac08",
       "emphasis": [
         {
@@ -354,6 +514,12 @@
           "kind": "i",
           "start": 95,
           "text": "computer software"
+        },
+        {
+          "end": 145,
+          "kind": "i",
+          "start": 113,
+          "text": "including computer game software"
         },
         {
           "end": 122,
@@ -378,26 +544,26 @@
       "heading_path": [
         "Part 14 Classification of Goods and Services",
         "14.7. Interpretation of specifications",
-        "7.3 Limiting and Non-Limiting Words",
-        "7.3.2 Wording that does not limit a claim"
+        "7.4 Limiting and Non-Limiting Words",
+        "7.4.2 Wording that does not limit a claim"
       ],
       "heading_source": "emphasis",
       "headings": [
         {
           "level": 3,
-          "ref": "TMM/Part14/7/7/3",
+          "ref": "TMM/Part14/7/7/4",
           "source": "markup"
         },
         {
           "level": 4,
-          "ref": "TMM/Part14/7/7/3/2",
+          "ref": "TMM/Part14/7/7/4/2",
           "source": "emphasis"
         }
       ],
       "internal_refs": [],
       "kind": "body",
       "links": [],
-      "ordinal": 5,
+      "ordinal": 8,
       "page_ref": "TMM/Part14/7",
       "provisions": [],
       "tables": [],
@@ -411,11 +577,11 @@
         },
         {
           "kind": "paragraph",
-          "text": "Computer software featuring architecture software"
+          "text": "Computer software featuring architectural design functions"
         },
         {
           "kind": "paragraph",
-          "text": "Although the term featuring does not definitively limit the scope of the claim, it does impose a practical limitation on the scope as the software must possess that feature. An integral part of the software featuring architecture software would be to have the ability/functionality to design and draw. The term featuring in this case indicates that architecture software is a prominent attribute or aspect of the claimed software. Although this type of software may have other functionality or purposes, there will be practical limits to the scope of the claim. For example, it would be nothing to do with gaming. No software that can be used for architecture purposes can also be used for gaming."
+          "text": "Although the term featuring does not definitively limit the scope of the claim, it does impose a practical limitation on the scope as the software must possess that feature. An integral part of the software featuring architectural design functions would be to have the ability/functionality to design and draw. The term featuring in this case indicates that architecture software is a prominent attribute or aspect of the claimed software. Although this type of software may have other functionality or purposes, there will be practical limits to the scope of the claim. For example, it would be nothing to do with music recording. It is unlikely that software that can be used for architectural design could also be used for recording music."
         },
         {
           "kind": "paragraph",
@@ -477,14 +643,14 @@
         }
       ],
       "cases": [],
-      "chunk_ref": "TMM/Part14/7/7/3/3",
-      "content_hash": "sha256:ef32dc4b1f57b87acd0763beaacc9e380197203bb60acb8f237448797e7ea0aa",
+      "chunk_ref": "TMM/Part14/7/7/4/3",
+      "content_hash": "sha256:fa99baa19b39fbdc38f3e59f0bf62102c137042211bc85b31fd633585950889f",
       "emphasis": [
         {
-          "end": 333,
+          "end": 342,
           "kind": "i",
           "start": 284,
-          "text": "Computer software featuring architecture software"
+          "text": "Computer software featuring architectural design functions"
         },
         {
           "end": 311,
@@ -493,21 +659,21 @@
           "text": "featuring"
         },
         {
-          "end": 361,
+          "end": 370,
           "kind": "i",
-          "start": 352,
+          "start": 361,
           "text": "featuring"
         },
         {
-          "end": 572,
+          "end": 590,
           "kind": "i",
-          "start": 532,
-          "text": "software featuring architecture software"
+          "start": 541,
+          "text": "software featuring architectural design functions"
         },
         {
-          "end": 1212,
+          "end": 1266,
           "kind": "i",
-          "start": 1203,
+          "start": 1257,
           "text": "Examples:"
         }
       ],
@@ -515,35 +681,314 @@
       "heading_path": [
         "Part 14 Classification of Goods and Services",
         "14.7. Interpretation of specifications",
-        "7.3 Limiting and Non-Limiting Words",
-        "7.3.3 Wording that may somewhat limits a claim by indicating a particular area of interest or specialisation."
+        "7.4 Limiting and Non-Limiting Words",
+        "7.4.3 Wording that may somewhat limits a claim by indicating a particular area of interest or specialisation."
       ],
       "heading_source": "emphasis",
       "headings": [
         {
           "level": 3,
-          "ref": "TMM/Part14/7/7/3",
+          "ref": "TMM/Part14/7/7/4",
           "source": "markup"
         },
         {
           "level": 4,
-          "ref": "TMM/Part14/7/7/3/3",
+          "ref": "TMM/Part14/7/7/4/3",
           "source": "emphasis"
         }
       ],
       "internal_refs": [],
       "kind": "body",
       "links": [],
-      "ordinal": 6,
+      "ordinal": 9,
       "page_ref": "TMM/Part14/7",
       "provisions": [],
       "tables": [],
-      "text": "These words do not specifically limit a claim in the same way as restrictive words like ‘being’ or ‘namely’ do. They do however indicate a field or area of interest related to those particular goods/services, which may place a practical limit on the scope of the claim. For instance: Computer software featuring architecture software Although the term featuring does not definitively limit the scope of the claim, it does impose a practical limitation on the scope as the software must possess that feature. An integral part of the software featuring architecture software would be to have the ability/functionality to design and draw. The term featuring in this case indicates that architecture software is a prominent attribute or aspect of the claimed software. Although this type of software may have other functionality or purposes, there will be practical limits to the scope of the claim. For example, it would be nothing to do with gaming. No software that can be used for architecture purposes can also be used for gaming. When considering claims containing these words, the context will be vital to determine to what extent, if any, the term places a limit on the possible scope of the claim. Examples: Containing Especially Featuring In particular/particularly In the field of Mainly Mostly Predominantly Primarily Principally"
+      "text": "These words do not specifically limit a claim in the same way as restrictive words like ‘being’ or ‘namely’ do. They do however indicate a field or area of interest related to those particular goods/services, which may place a practical limit on the scope of the claim. For instance: Computer software featuring architectural design functions Although the term featuring does not definitively limit the scope of the claim, it does impose a practical limitation on the scope as the software must possess that feature. An integral part of the software featuring architectural design functions would be to have the ability/functionality to design and draw. The term featuring in this case indicates that architecture software is a prominent attribute or aspect of the claimed software. Although this type of software may have other functionality or purposes, there will be practical limits to the scope of the claim. For example, it would be nothing to do with music recording. It is unlikely that software that can be used for architectural design could also be used for recording music. When considering claims containing these words, the context will be vital to determine to what extent, if any, the term places a limit on the possible scope of the claim. Examples: Containing Especially Featuring In particular/particularly In the field of Mainly Mostly Predominantly Primarily Principally"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Precise punctuation is important to ensure clarity in a specification."
+        },
+        {
+          "kind": "paragraph",
+          "text": "In specifications which list a number of goods or services without uses or other qualifications, either commas or semi-colons may be used between the goods/services e.g."
+        },
+        {
+          "depth": 1,
+          "kind": "list_item",
+          "text": "Coffee, tea, rice, bread, salt OR"
+        },
+        {
+          "depth": 1,
+          "kind": "list_item",
+          "text": "Coffee; tea; rice; bread; salt."
+        },
+        {
+          "kind": "paragraph",
+          "text": "or combinations of the two e.g."
+        },
+        {
+          "depth": 1,
+          "kind": "list_item",
+          "text": "Coffee, tea, rice; bread; salt. OR"
+        },
+        {
+          "depth": 1,
+          "kind": "list_item",
+          "text": "Coffee; tea; rice, bread and salt"
+        },
+        {
+          "kind": "paragraph",
+          "text": "In the above examples the meaning would not be altered if any or all of the commas were replaced by semi-colons. In many other situations the correct use of commas and semi-colons is of great importance e.g."
+        },
+        {
+          "depth": 1,
+          "kind": "list_item",
+          "text": "Ingredients for food; hydrocarbon preparations and resins, all for use in the manufacture of paints; unprocessed plastics and fertilizers"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Any alteration to the punctuation of the above specification would result in a change in the way the specification could be interpreted. The \"all for use in the manufacture of paints\" is only intended to apply to the \"hydrocarbon preparations and resins\" and the semi-colons around this item and the comma before \"all for use in the manufacture etc.\" achieve this."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Qualifications which follow a comma only refer to those goods or services which follow the previous semi-colon e.g."
+        },
+        {
+          "depth": 1,
+          "kind": "list_item",
+          "text": "Pharmaceutical preparations; plasters and bandages, all for surgical use"
+        },
+        {
+          "kind": "paragraph",
+          "text": "the qualification \"all for surgical use\", refers only to plasters and bandages;"
+        },
+        {
+          "kind": "paragraph",
+          "text": "and in:"
+        },
+        {
+          "depth": 1,
+          "kind": "list_item",
+          "text": "Meat; fish, poultry and game; jams; fruit and vegetables, all being preserved"
+        },
+        {
+          "kind": "paragraph",
+          "text": "the qualification \"all being preserved\" refers only to \"fruit and vegetables\" because these are the only goods which follow the previous semi-colon."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Qualifications which follow a semi-colon refer to all the preceding goods or services, e.g. in specifications reading:"
+        },
+        {
+          "depth": 1,
+          "kind": "list_item",
+          "text": "Bleaching preparations, detergents and fabric softeners; all for laundry use;"
+        },
+        {
+          "depth": 1,
+          "kind": "list_item",
+          "text": "Education services; training; instruction services; all the aforementioned being provided in relation to fitness and fitness club services"
+        },
+        {
+          "kind": "paragraph",
+          "text": "The qualifications “all for laundry use” and “all the aforementioned being provided in relation to fitness and fitness club services” apply to all the preceding goods."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Where goods or services are to be qualified by a number of items or uses, the qualifications should be separated by commas and the last item worded so as to relate all the items in the qualification to the goods or services being qualified."
+        },
+        {
+          "kind": "paragraph",
+          "text": "For example:"
+        }
+      ],
+      "cases": [],
+      "chunk_ref": "TMM/Part14/7/7/5~1",
+      "content_hash": "sha256:698cfe2b28ee37fe07bbb9f1a082eb1ad3c8f74f97ed15af1cba7ae26c1017c4",
+      "emphasis": [
+        {
+          "end": 271,
+          "kind": "i",
+          "start": 241,
+          "text": "Coffee, tea, rice, bread, salt"
+        },
+        {
+          "end": 305,
+          "kind": "i",
+          "start": 275,
+          "text": "Coffee; tea; rice; bread; salt"
+        },
+        {
+          "end": 369,
+          "kind": "i",
+          "start": 339,
+          "text": "Coffee, tea, rice; bread; salt"
+        },
+        {
+          "end": 407,
+          "kind": "i",
+          "start": 374,
+          "text": "Coffee; tea; rice, bread and salt"
+        },
+        {
+          "end": 753,
+          "kind": "i",
+          "start": 616,
+          "text": "Ingredients for food; hydrocarbon preparations and resins, all for use in the manufacture of paints; unprocessed plastics and fertilizers"
+        },
+        {
+          "end": 1307,
+          "kind": "i",
+          "start": 1235,
+          "text": "Pharmaceutical preparations; plasters and bandages, all for surgical use"
+        },
+        {
+          "end": 1473,
+          "kind": "i",
+          "start": 1396,
+          "text": "Meat; fish, poultry and game; jams; fruit and vegetables, all being preserved"
+        },
+        {
+          "end": 1819,
+          "kind": "i",
+          "start": 1742,
+          "text": "Bleaching preparations, detergents and fabric softeners; all for laundry use;"
+        },
+        {
+          "end": 1958,
+          "kind": "i",
+          "start": 1820,
+          "text": "Education services; training; instruction services; all the aforementioned being provided in relation to fitness and fitness club services"
+        }
+      ],
+      "fragment": {
+        "count": 2,
+        "index": 1
+      },
+      "heading_path": [
+        "Part 14 Classification of Goods and Services",
+        "14.7. Interpretation of specifications",
+        "7.5 Punctuation"
+      ],
+      "heading_source": "emphasis",
+      "headings": [
+        {
+          "level": 3,
+          "ref": "TMM/Part14/7/7/5~1",
+          "source": "emphasis"
+        }
+      ],
+      "internal_refs": [],
+      "kind": "body",
+      "links": [],
+      "ordinal": 10,
+      "page_ref": "TMM/Part14/7",
+      "provisions": [],
+      "tables": [],
+      "text": "Precise punctuation is important to ensure clarity in a specification. In specifications which list a number of goods or services without uses or other qualifications, either commas or semi-colons may be used between the goods/services e.g. Coffee, tea, rice, bread, salt OR Coffee; tea; rice; bread; salt. or combinations of the two e.g. Coffee, tea, rice; bread; salt. OR Coffee; tea; rice, bread and salt In the above examples the meaning would not be altered if any or all of the commas were replaced by semi-colons. In many other situations the correct use of commas and semi-colons is of great importance e.g. Ingredients for food; hydrocarbon preparations and resins, all for use in the manufacture of paints; unprocessed plastics and fertilizers Any alteration to the punctuation of the above specification would result in a change in the way the specification could be interpreted. The \"all for use in the manufacture of paints\" is only intended to apply to the \"hydrocarbon preparations and resins\" and the semi-colons around this item and the comma before \"all for use in the manufacture etc.\" achieve this. Qualifications which follow a comma only refer to those goods or services which follow the previous semi-colon e.g. Pharmaceutical preparations; plasters and bandages, all for surgical use the qualification \"all for surgical use\", refers only to plasters and bandages; and in: Meat; fish, poultry and game; jams; fruit and vegetables, all being preserved the qualification \"all being preserved\" refers only to \"fruit and vegetables\" because these are the only goods which follow the previous semi-colon. Qualifications which follow a semi-colon refer to all the preceding goods or services, e.g. in specifications reading: Bleaching preparations, detergents and fabric softeners; all for laundry use; Education services; training; instruction services; all the aforementioned being provided in relation to fitness and fitness club services The qualifications “all for laundry use” and “all the aforementioned being provided in relation to fitness and fitness club services” apply to all the preceding goods. Where goods or services are to be qualified by a number of items or uses, the qualifications should be separated by commas and the last item worded so as to relate all the items in the qualification to the goods or services being qualified. For example:"
+    },
+    {
+      "blocks": [
+        {
+          "depth": 1,
+          "kind": "list_item",
+          "text": "Banking, life insurance and consultancy and advisory services relating to the aforesaid services"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Both the consultancy and advisory services relate to banking and life insurance."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Similarly, in:"
+        },
+        {
+          "depth": 1,
+          "kind": "list_item",
+          "text": "Retail services, including retail store services and mail order services, of clothing, hats, scarves and toiletries"
+        },
+        {
+          "kind": "paragraph",
+          "text": "the qualification “clothing, hats, scarves and toiletries” applies to all the preceding services due to the use of commas."
+        },
+        {
+          "kind": "paragraph",
+          "text": "In these examples it is clear that the qualifications are meant to apply to all the services or goods (i.e. the items \"read through\" to the qualification). Where the claim can be clearly understood, the punctuation should not be queried, even if an alternative form would be preferable￼.￼"
+        },
+        {
+          "kind": "paragraph",
+          "text": "It will be necessary to query the punctuation in a specification where it makes the claim(s) unclear or nonsensical. For example:"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Fruit juice: herbal and vitamin supplements; with beetroot; caffeine; blackberries; raspberries; wheat germ; with blackcurrant"
+        },
+        {
+          "kind": "paragraph",
+          "text": "The punctuation of the above claim makes it unclear whether the applicant intended to claim these items as separate goods or whether these goods were intended to be related to one another (e.g. as part of the fruit juice or the supplements?). In such circumstances the examiner should query what goods and/or services the applicant intended to claim."
+        }
+      ],
+      "cases": [],
+      "chunk_ref": "TMM/Part14/7/7/5~2",
+      "content_hash": "sha256:17f31eeac30639fe804df714e6cfa67461b899557e9faa9dfa6f3ef3bc0fb26b",
+      "emphasis": [
+        {
+          "end": 96,
+          "kind": "i",
+          "start": 0,
+          "text": "Banking, life insurance and consultancy and advisory services relating to the aforesaid services"
+        },
+        {
+          "end": 308,
+          "kind": "i",
+          "start": 193,
+          "text": "Retail services, including retail store services and mail order services, of clothing, hats, scarves and toiletries"
+        },
+        {
+          "end": 977,
+          "kind": "i",
+          "start": 851,
+          "text": "Fruit juice: herbal and vitamin supplements; with beetroot; caffeine; blackberries; raspberries; wheat germ; with blackcurrant"
+        }
+      ],
+      "fragment": {
+        "count": 2,
+        "index": 2
+      },
+      "heading_path": [
+        "Part 14 Classification of Goods and Services",
+        "14.7. Interpretation of specifications",
+        "7.5 Punctuation"
+      ],
+      "heading_source": "emphasis",
+      "headings": [
+        {
+          "level": 3,
+          "ref": "TMM/Part14/7/7/5~1",
+          "source": "emphasis"
+        }
+      ],
+      "internal_refs": [],
+      "kind": "body",
+      "links": [],
+      "ordinal": 11,
+      "page_ref": "TMM/Part14/7",
+      "provisions": [],
+      "tables": [],
+      "text": "Banking, life insurance and consultancy and advisory services relating to the aforesaid services Both the consultancy and advisory services relate to banking and life insurance. Similarly, in: Retail services, including retail store services and mail order services, of clothing, hats, scarves and toiletries the qualification “clothing, hats, scarves and toiletries” applies to all the preceding services due to the use of commas. In these examples it is clear that the qualifications are meant to apply to all the services or goods (i.e. the items \"read through\" to the qualification). Where the claim can be clearly understood, the punctuation should not be queried, even if an alternative form would be preferable￼.￼ It will be necessary to query the punctuation in a specification where it makes the claim(s) unclear or nonsensical. For example: Fruit juice: herbal and vitamin supplements; with beetroot; caffeine; blackberries; raspberries; wheat germ; with blackcurrant The punctuation of the above claim makes it unclear whether the applicant intended to claim these items as separate goods or whether these goods were intended to be related to one another (e.g. as part of the fruit juice or the supplements?). In such circumstances the examiner should query what goods and/or services the applicant intended to claim."
     }
   ],
   "page": {
-    "amendment_note": "Accessibility fix - remove empty headings",
+    "amendment_note": "Part 14 has recently been reviewed and updated, including changes to Part 14.7.",
     "amendments": [
+      {
+        "date": "2026-11-25",
+        "reason": "Part 14 has recently been reviewed and updated, including changes to Part 14.7."
+      },
       {
         "date": "2025-10-24",
         "reason": "Accessibility fix - remove empty headings"
@@ -566,13 +1011,13 @@
       }
     ],
     "archived": false,
-    "content_hash": "sha256:4dcb0f2d621842feeefb4e89ff99c26d63e340aa35d24f3df8f2102fd1fdc8ea",
-    "crawled_at": "2026-08-03T09:26:04Z",
-    "date_published": "2025-10-24",
+    "content_hash": "sha256:2f3be3fde20a0a90e8a646e7c70a8fd8d61df5f1ea69ce838d9de0364916bff6",
+    "crawled_at": "2026-12-20T22:12:24Z",
+    "date_published": "2026-11-25",
     "extractor_version": "ingest/0.11.0",
     "h1": "14.7. Interpretation of specifications",
     "images": [],
-    "last_amended": "2025-10-24",
+    "last_amended": "2026-11-25",
     "nav_title": "7. Interpretation of specifications",
     "page_ref": "TMM/Part14/7",
     "part_id": "Part14",

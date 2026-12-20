@@ -27,28 +27,28 @@
           "text": "not"
         },
         {
-          "end": 74,
+          "end": 540,
+          "kind": "u",
+          "start": 517,
+          "text": "4. Convention documents"
+        },
+        {
+          "end": 1053,
           "kind": "i",
-          "start": 71,
-          "text": "not"
+          "start": 927,
+          "text": "the class number(s) listed on the earlier application need not be the same as the numbers listed on the Australian application"
+        },
+        {
+          "end": 1053,
+          "kind": "strong",
+          "start": 927,
+          "text": "the class number(s) listed on the earlier application need not be the same as the numbers listed on the Australian application"
         },
         {
           "end": 1054,
           "kind": "strong",
-          "start": 927,
-          "text": "the class number(s) listed on the earlier application need not be the same as the numbers listed on the Australian application."
-        },
-        {
-          "end": 1053,
-          "kind": "i",
-          "start": 927,
-          "text": "the class number(s) listed on the earlier application need not be the same as the numbers listed on the Australian application"
-        },
-        {
-          "end": 1053,
-          "kind": "i",
-          "start": 927,
-          "text": "the class number(s) listed on the earlier application need not be the same as the numbers listed on the Australian application"
+          "start": 1053,
+          "text": "."
         }
       ],
       "fragment": null,
@@ -82,8 +82,12 @@
     }
   ],
   "page": {
-    "amendment_note": "Update hyperlinks",
+    "amendment_note": "Minor formatting update.",
     "amendments": [
+      {
+        "date": "2026-11-25",
+        "reason": "Minor formatting update."
+      },
       {
         "date": "2022-04-20",
         "reason": "Update hyperlinks"
@@ -102,13 +106,13 @@
       }
     ],
     "archived": false,
-    "content_hash": "sha256:aaffc85529a65628ca6d64e81f67f8f38cf50ce530c16798d5787704225d4744",
-    "crawled_at": "2026-08-03T09:26:04Z",
-    "date_published": "2022-04-20",
+    "content_hash": "sha256:b400ea44cdfabf47c0e2e28c33e1fed77bcdf508801cd6e33fb4fc0aefe4e534",
+    "crawled_at": "2026-12-20T22:12:24Z",
+    "date_published": "2026-11-25",
     "extractor_version": "ingest/0.11.0",
     "h1": "14.8. International Convention Documents",
     "images": [],
-    "last_amended": "2022-04-20",
+    "last_amended": "2026-11-25",
     "nav_title": "8. International Convention Documents",
     "page_ref": "TMM/Part14/8",
     "part_id": "Part14",
